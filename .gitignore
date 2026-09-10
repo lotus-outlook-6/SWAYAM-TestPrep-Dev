@@ -28,7 +28,15 @@ yarn-debug.log*
 yarn-error.log*
 
 # Python cache (if any)
+# Large PDF resources (excluded from repo)
+Sustainable Happiness/*.pdf
+Retail Marketing Strategy/*.pdf
+
 __pycache__/
+*.py[cod]
+
+# Antigravity IDE internal data (optional)
+.gemini/
 *.py[cod]
 
 # Antigravity IDE internal data (optional)
