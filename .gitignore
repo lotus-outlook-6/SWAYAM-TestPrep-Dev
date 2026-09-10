@@ -1,0 +1,35 @@
+# Git ignore for the NPTEL MCQ project (Vite + React)
+# ----------------------------------------------------
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Vite dev server cache
+.vite/
+
+# Environment variable files (keep them local)
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE / editor settings
+.idea/
+.vscode/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python cache (if any)
+__pycache__/
+*.py[cod]
+
+# Antigravity IDE internal data (optional)
+.gemini/
