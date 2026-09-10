@@ -1,0 +1,909 @@
+=== Mock Exam 1 ===
+
+Q1. According to the lecture, what is the origin of the term 'retailing'?
+A) The Latin word 'retailus', meaning to sell again
+B) The Greek word 'retos', meaning small transaction
+C) The French word 'retaillier', meaning to cut a piece off or break bulk >>> CORRECT ANSWER <
+D) The German word 'ritailen', meaning to display goods
+
+Q2. Which of the following best defines the shopping behavior known as 'showrooming'?
+A) Researching products online and then purchasing them in a physical store.
+B) Inspecting products in a physical store and then purchasing them online. >>> CORRECT ANSWER <
+C) Purchasing products exclusively from a brand's flagship showroom.
+D) Buying products from a temporary pop-up store.
+
+Q3. What is a private label brand?
+A) A brand that is sold exclusively through private, invitation-only events.
+B) A brand owned by a well-known national manufacturer.
+C) A brand that is owned and manufactured by the retailer itself. >>> CORRECT ANSWER <
+D) A luxury brand with a very high price point.
+
+Q4. In Kahn's Retailing Success Matrix, which strategy focuses on achieving operational excellence to offer the lowest possible prices?
+A) Lead on Brand
+B) Lead on Experience
+C) Lead on Price >>> CORRECT ANSWER <
+D) Lead on Frictionless
+
+Q5. According to Maslow's Hierarchy of Needs, which of the following is the most basic level of need that must be satisfied first?
+A) Esteem Needs
+B) Safety and Security Needs
+C) Social Needs
+D) Physiological Needs >>> CORRECT ANSWER <
+
+Q6. What is a key characteristic of a corporate chain store?
+A) Each outlet is owned by a different individual franchisee.
+B) Multiple outlets operate under a single, common ownership with centralized decision-making. >>> CORRECT ANSWER <
+C) It is owned and run by consumers to provide products at reasonable prices.
+D) It is a single, independently run store with no other branches.
+
+Q7. The lecture defines a retail strategy as a statement identifying which three core elements?
+A) Product, Price, and Promotion
+B) Target Market, Retail Format, and Sustainable Competitive Advantage >>> CORRECT ANSWER <
+C) Location, Employees, and Technology
+D) Online Presence, Physical Store, and Mobile App
+
+Q8. What is the primary aim of the recruitment process in Human Resource Management?
+A) To hire the first person who applies for the job.
+B) To minimize the number of applicants to save time.
+C) To attract a large pool of qualified candidates to apply for job openings. >>> CORRECT ANSWER <
+D) To only hire candidates from within the organization.
+
+Q9. According to the lecture on value creation, what are the two main types of benefits a customer receives from a product or service?
+A) Primary and Secondary
+B) Tangible and Intangible
+C) Utilitarian and Hedonic >>> CORRECT ANSWER <
+D) Economic and Social
+
+Q10. What is the term for the process of managing feelings and expressions to fulfill the emotional requirements of a job, which is crucial in customer-facing retail roles?
+A) Emotional Labor >>> CORRECT ANSWER <
+B) Customer Service
+C) Workforce Planning
+D) Experiential Retailing
+
+Q11. What is the primary difference between multi-channel and omni-channel retailing?
+A) Multi-channel uses only physical stores, while omni-channel uses only online stores.
+B) Multi-channel focuses on customer acquisition, while omni-channel focuses on customer retention.
+C) Multi-channel offers multiple standalone touchpoints, while omni-channel provides a seamlessly integrated and synergistic experience. >>> CORRECT ANSWER <
+D) Multi-channel is for products, while omni-channel is for services.
+
+Q12. According to the lecture, which of the following is a *more* sustainable source of competitive advantage for a retailer?
+A) Having more employees than competitors.
+B) Offering lower prices through temporary discounts.
+C) Employing committed and knowledgeable staff who build customer relationships. >>> CORRECT ANSWER <
+D) Having extended hours of operation.
+
+Q13. In Herzberg's Two-Factor Theory, an element like a 'no questions asked' return policy in a physical store, which actively encourages a customer to buy, would be considered a:
+A) Hygiene Factor
+B) Motivation Factor >>> CORRECT ANSWER <
+C) Physiological Need
+D) Safety Need
+
+Q14. A company launches a new, innovative gaming console at a very high price to target early adopters, with plans to lower the price over time. Which pricing strategy is being used?
+A) Penetration Pricing
+B) Price Skimming >>> CORRECT ANSWER <
+C) Competitive Pricing
+D) Value-Based Pricing
+
+Q15. When a grocery retailer like Tesco introduces smaller 'Tesco Express' stores with a different merchandise mix (like ready-to-eat meals) for its existing customer base, what growth strategy is it employing?
+A) Market Penetration
+B) Market Expansion
+C) Retail Format Development >>> CORRECT ANSWER <
+D) Diversification
+
+Q16. A small, independent bookstore that relies entirely on the customer traffic generated by a large, well-known supermarket in the same shopping center is known as a:
+A) Anchor Store
+B) Parasite Store >>> CORRECT ANSWER <
+C) Destination Store
+D) Flagship Store
+
+Q17. A private label brand that is designed to closely resemble a national brand's packaging and aesthetics but is sold at a lower price is known as a:
+A) Generic Private Label
+B) Premium Store Brand
+C) Copycat Brand >>> CORRECT ANSWER <
+D) Value Innovator
+
+Q18. In ABC Analysis for merchandise management, which category of items typically accounts for the largest percentage of SKUs but contributes the least to overall sales?
+A) A Items
+B) B Items
+C) C Items >>> CORRECT ANSWER <
+D) D Items
+
+Q19. According to the tenets of a customer-centric approach, what is the primary goal of engaging in 'situational conversations' with a retail customer?
+A) To quickly close the sale by highlighting product features.
+B) To build a personal friendship with the customer.
+C) To understand the customer's specific circumstances and problems before recommending a product. >>> CORRECT ANSWER <
+D) To determine the customer's budget immediately.
+
+Q20. The economic reforms of Liberalization, Privatization, and Globalization (LPG) in India post-1990s were a major catalyst for the emergence of which retail format?
+A) Shandy Markets
+B) Kirana Stores
+C) Public Distribution Systems (PDS)
+D) Departmental stores and shopping malls >>> CORRECT ANSWER <
+
+Q21. A consumer is aware of a particular brand of laptop but evaluates it negatively due to poor reviews and has no interest in considering it for purchase. This brand falls into the consumer's:
+A) Consideration Set
+B) Awareness Set
+C) Inert Set
+D) Inept Set >>> CORRECT ANSWER <
+
+Q22. The '3 R's' framework for systematically building customer loyalty consists of Rewards, Relevance, and:
+A) Retention
+B) Relationship
+C) Recognize >>> CORRECT ANSWER <
+D) Reach
+
+Q23. A shopper intends to buy a new phone in a physical store but is forced to purchase it online because the store is out of stock of the desired color. This behavior is a specific example of:
+A) Intentional Showrooming
+B) Situational Showrooming >>> CORRECT ANSWER <
+C) Intentional Webrooming
+D) Situational Webrooming
+
+Q24. According to Kahn's Retailing Success Matrix, a retailer like Amazon, which excels in both seamless one-click ordering and competitive pricing, demonstrates leadership in which two quadrants?
+A) Lead on Brand and Lead on Experience
+B) Lead on Experience and Lead on Price
+C) Lead on Frictionless and Lead on Price >>> CORRECT ANSWER <
+D) Lead on Brand and Lead on Frictionless
+
+Q25. A company's marketing team prematurely dismisses a new product idea. A year later, a competitor launches a very similar product that becomes a massive success. According to the lecture, what type of strategic mistake has the first company made?
+A) Go Error
+B) Drop Error >>> CORRECT ANSWER <
+C) Marketing Myopia
+D) Scrambled Assortment
+
+Q26. The emergence of 'click-and-collect' services, which combine the convenience of online ordering with the immediacy of in-store pickup, is a perfect real-world example of which theory of retail evolution?
+A) Wheel Retailing Theory
+B) Retail Accordion Theory
+C) Dialectic Theory >>> CORRECT ANSWER <
+D) Natural Selection Theory
+
+Q27. A telecom company strategically decides to terminate the service contracts for a segment of customers who are identified as being unprofitable due to their excessive use of customer service resources for minor issues. This practice is known as:
+A) Customer Segmentation
+B) A/B Testing
+C) Firing Customers >>> CORRECT ANSWER <
+D) Churn Management
+
+Q28. What was the key strategic purpose of Canada Goose's in-store 'snowstorm experience' where customers could test jackets in a cold room with actual snow?
+A) To create a fun, sensational experience that would go viral on social media.
+B) To provide useful and relevant product validation that simulates real-world conditions. >>> CORRECT ANSWER <
+C) To reduce the store's heating costs by maintaining a cold environment.
+D) To compete with online retailers by offering a unique form of entertainment.
+
+Q29. When a retail salesperson guides a customer away from their initial product choice towards a more suitable alternative by providing collaborative explanations and additional information, they are primarily engaging in which tenet of customer-centric selling?
+A) Targeting Deciders
+B) Focusing on Solutions
+C) Empowering Buyers >>> CORRECT ANSWER <
+D) Relating Product Usage
+
+Q30. A brand's unique security features (like Apple's) that differentiate it from competitors are considered a Point of Difference (PoD). In contrast, basic functionalities common to all similar products (like making calls on a smartphone) are considered:
+A) Points of Contention (PoC)
+B) Points of Parity (PoP) >>> CORRECT ANSWER <
+C) Points of Association (Po A)
+D) Points of Perception (PoP)
+
+=== Mock Exam 2 ===
+
+Q31. What is the primary purpose of a 'loss leader' in retail pricing strategy?
+A) To sell off obsolete products at any price
+B) To attract customers into the store with a below-cost item, hoping they buy other profitable items >>> CORRECT ANSWER <
+C) To create a premium image by setting an unusually low price for a luxury item
+D) To directly compete with a competitor's flagship product by permanently lowering a price
+
+Q32. In the context of merchandise management, which term refers to the number of different merchandise categories a retailer offers?
+A) Assortment (Depth)
+B) Variety (Breadth) >>> CORRECT ANSWER <
+C) Stock Keeping Unit (SKU)
+D) Classification
+
+Q33. According to the lecture on the evolution of retailing in India, what are 'Kirana Stores'?
+A) Large, government-sponsored hypermarkets
+B) Small, family-owned retail shops in residential areas >>> CORRECT ANSWER <
+C) Temporary markets set up for festivals
+D) Exclusive branded stores in shopping malls
+
+Q34. What is the primary goal of a 'penetration pricing' strategy?
+A) To maximize initial profits from early adopters
+B) To set a high price to signal premium quality
+C) To quickly capture a large market share with a low initial price >>> CORRECT ANSWER <
+D) To match the prices of all major competitors
+
+Q35. What is the definition of 'Showrooming'?
+A) Researching products online and then purchasing them in a physical store
+B) Inspecting products in a physical store and then purchasing them online >>> CORRECT ANSWER <
+C) Buying products exclusively from a retailer's catalog showroom
+D) A retailer displaying products in a virtual showroom using AR/VR
+
+Q36. In Human Resource Management, what is the process of attracting a pool of qualified candidates to apply for job openings called?
+A) Selection
+B) Workforce Planning
+C) Recruitment >>> CORRECT ANSWER <
+D) Job Analysis
+
+Q37. What is a 'Private Label Brand'?
+A) A brand that is sold exclusively through private, invitation-only events
+B) A brand owned and manufactured by a well-known national company
+C) A brand owned and manufactured by the retailer itself >>> CORRECT ANSWER <
+D) A luxury brand with a very high price point
+
+Q38. What is the defining characteristic of a 'self-service' retail environment?
+A) Extensive staff assistance is available at every stage of shopping
+B) Customers can ask for assistance if needed, but primarily select products themselves
+C) Minimal or no staff assistance is provided, common in discount operations >>> CORRECT ANSWER <
+D) A dedicated sales associate is assigned to each customer
+
+Q39. What does the French term 'retaillier', the origin of the word 'retailing', mean?
+A) To create an experience
+B) To build a relationship
+C) To cut a piece off or break bulk >>> CORRECT ANSWER <
+D) To offer a service
+
+Q40. In the context of India's economic reforms, what does the acronym 'LPG' stand for?
+A) Local Product Generation
+B) Liberalization, Privatization, Globalization >>> CORRECT ANSWER <
+C) Low Price Guarantee
+D) Logistical Planning Group
+
+Q41. According to Kahn's Retailing Success Matrix, a retailer like DMart, which focuses on operational excellence and cost efficiencies to offer the lowest prices, is employing which strategy?
+A) Lead on Brand
+B) Lead on Experience
+C) Lead on Price >>> CORRECT ANSWER <
+D) Lead on Frictionless
+
+Q42. Which of the following best describes the 'Input' stage of the consumer decision-making process as per the lecture notes?
+A) The actual purchase and subsequent post-purchase behavior
+B) The cognitive steps of need recognition and information search
+C) The evaluation of a product based on its performance after use
+D) Marketing communications and socio-cultural influences that inform and persuade consumers >>> CORRECT ANSWER <
+
+Q43. In Herzberg's Two-Factor Theory, what is the key difference between Hygiene Factors and Motivation Factors?
+A) Hygiene factors lead to satisfaction, while motivation factors prevent dissatisfaction.
+B) The absence of hygiene factors causes dissatisfaction, while the presence of motivation factors leads to satisfaction. >>> CORRECT ANSWER <
+C) Hygiene factors are related to personal growth, while motivation factors are related to salary and work conditions.
+D) Both factors have an equal impact on motivating an employee to perform better.
+
+Q44. What is the primary strategic benefit for a retailer in developing a successful private label brand?
+A) It allows them to sell products from a wide variety of national manufacturers.
+B) It reduces the need for any in-store marketing or promotion.
+C) It fosters store loyalty because the product is exclusively available at that retailer. >>> CORRECT ANSWER <
+D) It guarantees that the promotional costs will be borne by an external manufacturer.
+
+Q45. What is a key difference between a franchisee and a corporate chain store based on the lecture?
+A) Franchisees have one owner for all outlets, while chain stores have different owners.
+B) In a franchise, profits are split with the franchisor, while a chain store owner retains all profits. >>> CORRECT ANSWER <
+C) Chain stores have shared risk, while a franchisee bears all the risk.
+D) Franchisees offer less consistency than chain stores in all cases.
+
+Q46. According to the lecture, what is the main distinction between multi-channel and omni-channel retailing?
+A) Multi-channel uses only online platforms, while omni-channel uses only physical stores.
+B) Multi-channel focuses on customer acquisition, while omni-channel focuses on customer retention.
+C) Multi-channel offers multiple standalone touchpoints, while omni-channel provides a seamlessly integrated experience across all touchpoints. >>> CORRECT ANSWER <
+D) Multi-channel is more expensive to implement than omni-channel.
+
+Q47. What is the primary purpose of a 'planogram' in a retail store?
+A) To schedule employee shifts and manage payroll.
+B) To create a floor plan for emergency evacuations.
+C) To provide a financial forecast for the upcoming quarter.
+D) To create a visual diagram showing how products should be positioned on shelves to optimize sales. >>> CORRECT ANSWER <
+
+Q48. In the context of new product development, what is a 'Go Error'?
+A) When a good product idea is prematurely dismissed or abandoned.
+B) When a marketing campaign fails to reach its target audience.
+C) When a poor product idea is allowed to proceed into development and commercialization. >>> CORRECT ANSWER <
+D) When a product launch is delayed due to supply chain issues.
+
+Q49. According to Tauber's model of shopping motives, which of the following is an example of a 'social motive'?
+A) Buying something to make oneself feel good (self-gratification).
+B) Seeking a break from routine (diversion).
+C) Enjoying the excitement of trying new products (sensory stimulation).
+D) Seeking a place for gathering and social interaction outside the home. >>> CORRECT ANSWER <
+
+Q50. What is the primary purpose of conducting a 'Sell Through Analysis' in merchandise management?
+A) To determine the best location for a new store.
+B) To compare actual sales against planned sales to determine inventory adjustments. >>> CORRECT ANSWER <
+C) To evaluate the performance of the sales staff.
+D) To analyze the effectiveness of a recent advertising campaign.
+
+Q51. What is the main advantage of using an 'Endless Aisle' in a physical retail store?
+A) It reduces the need for any sales staff.
+B) It allows customers to browse and order products not physically present in the store, expanding selection. >>> CORRECT ANSWER <
+C) It eliminates the need for a store to have an online presence.
+D) It is a system for managing employee schedules and tasks.
+
+Q52. According to the lecture, what is the primary purpose of creating a 'Customer Journey Map'?
+A) To create a geographical map of all store locations.
+B) To design the physical layout of a retail store.
+C) To visualize all interactions a customer has with a brand to identify pain points and opportunities. >>> CORRECT ANSWER <
+D) To track the delivery route of an online order.
+
+Q53. A retailer offers a private label product that is packaged to look very similar to a leading national brand, is sold at a lower price, and adheres to all legal provisions. What type of private label is this?
+A) Generic Private Label
+B) Premium Store Brand
+C) Value Innovator
+D) Copycat Brand >>> CORRECT ANSWER <
+
+Q54. A consumer researches a product on Company X's website, gets information from their chatbot, but then purchases the product from Company Y's physical store. This behavior is best described as:
+A) Loyal Webrooming
+B) Situational Showrooming
+C) Cross-Channel Free Riding >>> CORRECT ANSWER <
+D) Impulse Shopping
+
+Q55. According to Kahn's Retailing Success Matrix, a retailer like Amazon, which is known for its seamless one-click ordering and also offers competitive pricing, is likely leading on which two quadrants?
+A) Lead on Brand and Lead on Experience
+B) Lead on Price and Lead on Frictionless >>> CORRECT ANSWER <
+C) Lead on Experience and Lead on Price
+D) Lead on Brand and Lead on Frictionless
+
+Q56. A grocery retailer, Tesco, introduced 'Tesco Express' stores, which are smaller formats in residential areas focusing on ready-to-eat meals for its existing customer base. Which growth strategy does this exemplify?
+A) Market Penetration
+B) Market Expansion
+C) Retail Format Development >>> CORRECT ANSWER <
+D) Unrelated Diversification
+
+Q57. In the context of the 'asset test' for a target market, what does the 'actionable' criterion imply?
+A) The segment must be large enough to be profitable.
+B) The retailer must be able to reach and serve the segment effectively.
+C) The characteristics of the segment must be quantifiable.
+D) The retailer must be able to formulate and implement effective programs tailored for that segment. >>> CORRECT ANSWER <
+
+Q58. The 'Dialectic Theory of Retail Evolution' suggests a 'synthesis' emerges from the conflict between a 'thesis' and an 'anti-thesis'. Which of the following best represents a 'synthesis' in modern retail?
+A) A traditional physical store with no online presence (Thesis).
+B) A pure-play online retailer with no physical stores (Anti-thesis).
+C) A retailer offering a 'click and collect' service, combining online ordering with in-store pickup. >>> CORRECT ANSWER <
+D) A retailer closing all its physical stores to focus solely on e-commerce.
+
+Q59. A retailer's sales staff is trained to collaboratively guide customers through overwhelming product information, helping them identify key parameters and simplify their choice, rather than just 'telling' them what to buy. This sophisticated approach is best described as:
+A) Retailtainment
+B) Upselling
+C) Sense-making >>> CORRECT ANSWER <
+D) Scrambled Merchandising
+
+Q60. A telecom company identifies a segment of customers who frequently call customer service for minor issues, consuming significant resources without generating proportional profit. The strategic decision to terminate their service agreements is known as:
+A) Customer Churn
+B) Firing Customers >>> CORRECT ANSWER <
+C) A/B Testing
+D) Downselling
+
+=== Mock Exam 3 ===
+
+Q61. According to the lecture notes, what is the definition of 'Consumer Behavior'?
+A) The study of how retailers price their products and services.
+B) The study of consumer actions during the process of searching for, purchasing, using, evaluating, and disposing of products. >>> CORRECT ANSWER <
+C) The analysis of marketing communications and their impact on sales.
+D) The process of creating a brand image in the minds of consumers.
+
+Q62. Which of the following best describes 'Utilitarian Motives' for shopping?
+A) Motivations driven by desires for pleasure, happiness, and fantasy.
+B) A sudden and powerful urge to buy something immediately.
+C) Goal-driven, mission-critical, rational, and task-oriented motivations. >>> CORRECT ANSWER <
+D) Internal, individual reasons for shopping, such as diversion or self-gratification.
+
+Q63. In the context of Human Resource Management, what is the primary focus of 'Training'?
+A) Preparing employees for future roles and career advancement.
+B) Attracting a pool of qualified candidates to apply for job openings.
+C) Enhancing employees' current skills and competencies for their existing roles. >>> CORRECT ANSWER <
+D) Assessing employee performance against set targets.
+
+Q64. What is the definition of 'Customer Loyalty' as described in the lecture?
+A) A customer's habit of buying from a store due to a lack of other options.
+B) A customer's commitment to repeatedly purchase from a specific retailer over time, even when competitors offer incremental benefits. >>> CORRECT ANSWER <
+C) The act of a customer recommending a brand to their friends and family.
+D) A customer's willingness to try a new product from their favorite retailer.
+
+Q65. What does 'Customer Lifetime Value (CLV)' represent?
+A) The total revenue a retailer generates in a single year from all its customers.
+B) The value of a customer's first purchase at a retail store.
+C) The total revenue a retailer can expect from a single customer over the entire duration of their relationship. >>> CORRECT ANSWER <
+D) The cost of acquiring a new customer through marketing efforts.
+
+Q66. Which growth strategy involves increasing sales of existing products to existing customers within the current target market?
+A) Market Expansion
+B) Diversification
+C) Market Penetration >>> CORRECT ANSWER <
+D) Retail Format Development
+
+Q67. When a manufacturer like Ralph Lauren undertakes retailing activities by opening its own stores, this is an example of:
+A) Backward Integration
+B) Forward Integration >>> CORRECT ANSWER <
+C) Horizontal Integration
+D) Scrambled Merchandising
+
+Q68. According to Sam Walton's lessons for successful retailing, what does the principle 'Swim upstream' encourage retailers to do?
+A) Follow established industry practices to ensure stability.
+B) Challenge conventional wisdom and find unique niches to outsmart competitors. >>> CORRECT ANSWER <
+C) Focus solely on controlling expenses better than the competition.
+D) Always listen to the most senior members of the company.
+
+Q69. What is the key difference between Virtual Reality (VR) and Augmented Reality (AR) as explained in the notes?
+A) VR is only used for gaming, while AR is used for retail.
+B) VR replaces the actual world with a virtual one, while AR overlays digital content onto the real world. >>> CORRECT ANSWER <
+C) AR requires a headset, while VR works on a smartphone.
+D) VR is an older technology, while AR is a recent invention.
+
+Q70. In new product development, what is a 'Go Error'?
+A) When a good product idea is prematurely dismissed.
+B) When a poor product idea is allowed to proceed into development and commercialization. >>> CORRECT ANSWER <
+C) When a product launch is delayed due to marketing issues.
+D) When a product fails to achieve its sales targets after launch.
+
+Q71. According to the lecture, what is the primary role of a retailer when a consumer is engaged in 'Extensive Problem Solving'?
+A) To offer the lowest possible price to close the sale quickly.
+B) To act as a consultant, providing comprehensive information and building trust. >>> CORRECT ANSWER <
+C) To ensure the store is part of the consumer's consideration set through heavy advertising.
+D) To encourage an impulse purchase through promotional displays.
+
+Q72. A consumer visits a store to discover new products and offerings. According to Tauber's motives, this behavior is best described as which type of personal motive?
+A) Role Playing
+B) Diversion
+C) Self-Gratification
+D) Learning about New Trends (Idea Shopping) >>> CORRECT ANSWER <
+
+Q73. The lecture describes the selection process as a 'negative process' primarily because it is designed to:
+A) Discourage too many people from applying for a job.
+B) Focus on the negative aspects of a candidate's personality.
+C) Meticulously filter out unsuitable candidates from a large applicant pool. >>> CORRECT ANSWER <
+D) Create a stressful environment to test a candidate's composure.
+
+Q74. Based on the lecture, how does the brand positioning of Dmart differ from that of Nature's Basket?
+A) Dmart focuses on premium, imported goods, while Nature's Basket focuses on daily savings.
+B) Dmart positions itself on 'daily savings' and value, while Nature's Basket positions itself as a provider of exotic and gourmet products. >>> CORRECT ANSWER <
+C) Both retailers position themselves as providers of high-end, luxury grocery items.
+D) Dmart targets a youth-driven market, while Nature's Basket targets office professionals.
+
+Q75. The lecture describes Amazon's Proteus robots as a prime example of automation in which part of the retail operation?
+A) In-store customer service
+B) AI-powered chatbot support
+C) Warehouse operations and order fulfillment >>> CORRECT ANSWER <
+D) Contactless payment systems
+
+Q76. According to the lecture notes, what is a significant disadvantage of using 'Mystery Shopping' for evaluation?
+A) It is always biased and provides no useful information.
+B) It is illegal to use for competitor analysis.
+C) It provides only a subjective snapshot and can be influenced by the shopper's personal bias. >>> CORRECT ANSWER <
+D) It is only effective for evaluating online retailers.
+
+Q77. What is a key advantage for a retailer in creating its own private label brands through backward integration?
+A) It allows them to sell national brands at a lower price.
+B) It fosters customer loyalty to the store as the products are exclusive. >>> CORRECT ANSWER <
+C) It eliminates the need for any marketing or promotional activities.
+D) It guarantees support from national brand manufacturers for promotions.
+
+Q78. The behavior where a customer researches a product online but ultimately makes the purchase in a physical, offline store is known as:
+A) Showrooming
+B) Hybrid Shopping
+C) Webrooming >>> CORRECT ANSWER <
+D) Cross-Channel Free Riding
+
+Q79. The lecture notes state that the post-1990s era in Indian retail evolution, marked by the emergence of departmental stores and shopping malls, was heavily influenced by which government policies?
+A) The Green Revolution
+B) The establishment of Public Distribution Systems (PDS)
+C) The rise of Khadi stores
+D) Liberalization, Privatization, and Globalization (LPG) policies >>> CORRECT ANSWER <
+
+Q80. According to the AIDA(S) model applied to a retail store, what is the primary goal of the 'Interest' stage?
+A) To attract people in the vicinity with launch day events.
+B) To encourage customers to make a purchase immediately.
+C) To develop interest by sharing information about exclusive brands or unique benefits. >>> CORRECT ANSWER <
+D) To ensure post-purchase satisfaction to encourage repeat business.
+
+Q81. A shopper intends to buy a product in a physical store but is forced to purchase it online because the desired size is unavailable. This is an example of:
+A) Intentional Showrooming
+B) Situational Showrooming >>> CORRECT ANSWER <
+C) Intentional Webrooming
+D) Situational Webrooming
+
+Q82. According to Kahn's Retailing Success Matrix, a retailer like DMart that focuses on operational excellence and cost efficiencies to offer the lowest prices is primarily employing which strategy?
+A) Lead on Brand
+B) Lead on Experience
+C) Lead on Price >>> CORRECT ANSWER <
+D) Lead on Frictionless
+
+Q83. A consumer is aware of a retailer but evaluates it negatively and has no interest in considering it for purchase. According to the lecture, this retailer falls into which set in the consumer's mind?
+A) Consideration Set
+B) Awareness Set
+C) Inert Set
+D) Inept Set >>> CORRECT ANSWER <
+
+Q84. A customer uses Lenskart's AR technology to virtually try on eyeglass frames before buying them online. This technological application primarily helps overcome the traditional challenges associated with which type of product?
+A) Search Products
+B) Experience Products >>> CORRECT ANSWER <
+C) Utilitarian Products
+D) Private Label Products
+
+Q85. According to Aaker's model described in the notes, a brand like Volvo, known for its focus on safety and dependability, would primarily be associated with which brand personality trait?
+A) Sincerity
+B) Excitement
+C) Competence >>> CORRECT ANSWER <
+D) Ruggedness
+
+Q86. A grocery retailer, to better serve its existing customer base, introduces smaller, conveniently located stores that focus on selling ready-to-eat meals. Based on the Tesco example in the notes, which growth strategy does this represent?
+A) Market Penetration
+B) Market Expansion
+C) Retail Format Development >>> CORRECT ANSWER <
+D) Diversification
+
+Q87. A consumer gathers information from Company X's website but then purchases the product from a competing Company Y's physical store. The lecture notes define this specific behavior as an example of what?
+A) Showrooming
+B) Webrooming
+C) Research Shopping
+D) Cross-Channel Free Riding >>> CORRECT ANSWER <
+
+Q88. A retailer segments its customers based on the total revenue they are expected to generate over their entire relationship with the business. This approach is known as segmenting by:
+A) Demographic data
+B) Psychographic profiles
+C) Customer Lifetime Value (CLV) >>> CORRECT ANSWER <
+D) Behavioral usage rate
+
+Q89. The lecture mentions the Infosys VR Store, which integrates front-end experiences with back-end systems like SAP ERP and uses blockchain. This comprehensive integration is primarily designed to achieve what goal for the retailer?
+A) To offer the lowest possible prices on all products.
+B) To provide VR analytics for understanding shopping behavior and layout effectiveness. >>> CORRECT ANSWER <
+C) To replace all human staff with automated systems.
+D) To limit the product assortment to only high-margin items.
+
+Q90. A customer tries on shoes at a Bata store and then purchases the same pair from the Bata website. According to the lecture, this behavior is best classified as:
+A) Competitive Showrooming
+B) Loyal Showrooming >>> CORRECT ANSWER <
+C) Situational Webrooming
+D) Cross-Channel Free Riding
+
+=== Mock Exam 4 ===
+
+Q91. According to the lecture, what is the fundamental role of a retailer, as derived from the French word 'retaillier'?
+A) To create luxury experiences
+B) To break bulk or cut a piece off >>> CORRECT ANSWER <
+C) To manufacture goods
+D) To manage advertising campaigns
+
+Q92. What is the defining characteristic of 'showrooming' behavior?
+A) Researching products online and buying them in a physical store.
+B) Inspecting products in a physical store and purchasing them online. >>> CORRECT ANSWER <
+C) Buying products exclusively from a retailer's mobile app.
+D) Purchasing products from a pop-up store.
+
+Q93. What is a private label brand?
+A) A brand that is sold globally by a manufacturer.
+B) A brand that is owned and sold exclusively by a retailer. >>> CORRECT ANSWER <
+C) A brand that only sells products through online channels.
+D) A luxury brand with a high price point.
+
+Q94. In Human Resource Management, what is the primary goal of workforce planning in a retail context?
+A) To minimize employee salaries.
+B) To ensure the right number of skilled people are available to prevent understaffing. >>> CORRECT ANSWER <
+C) To hire only from external sources to bring in new ideas.
+D) To conduct annual performance reviews.
+
+Q95. According to Maslow's Hierarchy of Needs, which of the following is considered the most basic physiological need for an employee?
+A) Opportunities for career advancement.
+B) Recognition for achievements.
+C) A salary sufficient to cover basic living expenses. >>> CORRECT ANSWER <
+D) A strong sense of belonging in a team.
+
+Q96. What is the main purpose of A/B testing in retail marketing?
+A) To analyze a company's annual financial performance.
+B) To compare two versions of a single variable to determine which performs better. >>> CORRECT ANSWER <
+C) To set the final price for a new product.
+D) To train new employees on customer service protocols.
+
+Q97. What is the key difference between multi-channel and omni-channel retailing?
+A) Multi-channel uses only physical stores, while omni-channel uses only online stores.
+B) Multi-channel focuses on customer acquisition, while omni-channel focuses on retention.
+C) Omni-channel ensures seamless integration and synergy between channels, while multi-channel does not. >>> CORRECT ANSWER <
+D) Omni-channel is cheaper to implement than multi-channel.
+
+Q98. In merchandise management, what does the term 'Variety' (or breadth) refer to?
+A) The number of items within a single product category.
+B) The number of different merchandise categories a retailer offers. >>> CORRECT ANSWER <
+C) The price range of the products sold.
+D) The number of stores a retailer operates.
+
+Q99. What is the primary objective of a penetration pricing strategy?
+A) To maximize initial profits from early adopters.
+B) To quickly capture a large market share with a low initial price. >>> CORRECT ANSWER <
+C) To set prices based on the perceived value to the customer.
+D) To match the prices of all competitors exactly.
+
+Q100. The 'Input' stage of the consumer decision-making process primarily encompasses which two types of influences?
+A) Purchase behavior and post-purchase evaluation.
+B) Need recognition and information search.
+C) Marketing communications and socio-cultural influences. >>> CORRECT ANSWER <
+D) Product disposal and customer loyalty.
+
+Q101. In Kahn's Retailing Success Matrix, how does a 'Lead on Experience' strategy primarily help a physical retailer compete with online stores?
+A) By offering the lowest possible prices on all products.
+B) By creating a pleasurable, fun, and exciting shopping environment that online channels cannot replicate. >>> CORRECT ANSWER <
+C) By stocking only well-known national brands.
+D) By ensuring the fastest possible checkout process.
+
+Q102. What is the main advantage for a large retail establishment to have a 'store-within-a-store'?
+A) It reduces the need for any sales staff.
+B) It can act as an anchor, drawing more footfall to the main establishment. >>> CORRECT ANSWER <
+C) It allows the main retailer to close on weekends.
+D) It eliminates the need for a marketing budget.
+
+Q103. According to Herzberg's Two-Factor Theory, which of the following is an example of a 'Hygiene Factor' in a retail job?
+A) Recognition for high sales performance.
+B) Opportunities for career advancement.
+C) A sense of achievement from solving a customer's problem.
+D) Job security and a comfortable work environment. >>> CORRECT ANSWER <
+
+Q104. What is the primary purpose of a 'loss leader' pricing strategy?
+A) To sell off obsolete inventory at any price.
+B) To attract customers into the store with a below-cost item, hoping they buy other profitable goods. >>> CORRECT ANSWER <
+C) To set a high price to signal premium quality.
+D) To ensure every item sold generates a minimum profit.
+
+Q105. In the context of the AIDA(S) model, what is a retailer's primary goal during the 'Interest' stage?
+A) To make the final sale and process the payment.
+B) To ensure the customer is satisfied after the purchase.
+C) To share more information about the store, such as exclusive brands or promotions, to generate curiosity. >>> CORRECT ANSWER <
+D) To grab the attention of people passing by the store.
+
+Q106. What is the fundamental difference in ownership structure between a franchisee and a corporate chain store?
+A) Franchisees have different owners for each outlet, while a chain store has one owner for all outlets. >>> CORRECT ANSWER <
+B) Chain stores share profits with a central company, while franchisees keep all profits.
+C) Franchisees are always smaller than chain stores.
+D) Chain stores operate internationally, while franchisees are only local.
+
+Q107. What is the primary benefit of 'loyal showrooming' for a retailer?
+A) It increases foot traffic from customers who have no intention of buying.
+B) It reduces the likelihood of online returns because the customer has already physically evaluated the product. >>> CORRECT ANSWER <
+C) It allows the retailer to charge higher prices online.
+D) It eliminates the need for a physical store.
+
+Q108. According to the lecture, which of the following represents a more sustainable source of competitive advantage related to human resources?
+A) Having more employees than competitors.
+B) Offering the longest hours of operation.
+C) Employing committed and knowledgeable staff who can provide expert advice. >>> CORRECT ANSWER <
+D) Providing the most automated checkout systems.
+
+Q109. What is the primary purpose of using a 'planogram' in a retail store?
+A) To schedule employee shifts.
+B) To track the store's financial performance.
+C) To visually model how products should be positioned on shelves to optimize sales. >>> CORRECT ANSWER <
+D) To manage customer loyalty programs.
+
+Q110. What is the 'Digital Experience Paradox' as described in the context of Kahn's Retailing Success Matrix?
+A) Digital experiences are always more expensive for retailers to create than physical ones.
+B) While retailers offer seamless digital touchpoints, customers ultimately control these interactions, limiting the retailer's direct control. >>> CORRECT ANSWER <
+C) Customers prefer digital experiences but end up buying more in physical stores.
+D) The more digital touchpoints a retailer offers, the less loyal customers become.
+
+Q111. How does a 'copycat' private label brand primarily differ from a 'generic' private label brand in its strategy?
+A) A copycat brand is always higher quality than a generic brand.
+B) A copycat brand mimics the packaging of a national brand leader, while a generic brand uses plain, no-frills packaging. >>> CORRECT ANSWER <
+C) Generic brands are only sold online, while copycat brands are only sold in stores.
+D) Generic brands have higher profit margins for the retailer than copycat brands.
+
+Q112. In the employee selection process, what is the main purpose of conducting a 'reference check'?
+A) To test the candidate's technical skills for the job.
+B) To negotiate the final salary and benefits package.
+C) To verify information about a candidate's past job performance and professional conduct. >>> CORRECT ANSWER <
+D) To provide the candidate with an overview of the company culture.
+
+Q113. A car manufacturer offers a basic model with essential features (the 'naked solution') but allows customers to add premium sound systems, sunroofs, and leather seats for an extra cost ('discretionary options'). This is an example of which segmentation concept?
+A) Niche Marketing
+B) Local Marketing
+C) Flexible Solution >>> CORRECT ANSWER <
+D) Individual Marketing
+
+Q114. A physical store installs a kiosk that allows customers to browse and order a much wider range of products than what is physically stocked. According to the lecture, what is the most significant challenge of implementing this 'Endless Aisle' strategy?
+A) High cost of the kiosk hardware.
+B) Lack of customer interest in using technology.
+C) Potential for cannibalization of in-store sales.
+D) Complex inventory management and fulfillment challenges. >>> CORRECT ANSWER <
+
+Q115. A customer researches a laptop on Company X's website, reads reviews on a public forum, and then buys it from Company Y's physical store. This behavior is best described as an example of what?
+A) Loyal Webrooming
+B) Situational Showrooming
+C) Cross-channel free riding >>> CORRECT ANSWER <
+D) Channel Lock-in
+
+Q116. According to the Retail Accordion Theory, what action would a retailer most likely take during a significant economic downturn?
+A) Expand their product lines to attract more customers.
+B) Increase prices to maintain profit margins.
+C) Contract their operations by reducing product offerings to lower costs. >>> CORRECT ANSWER <
+D) Open more stores in new geographical locations.
+
+Q117. A retailer like DMart, which operates as a 'no-frills' store to pass cost savings to customers, achieves a sustainable competitive advantage primarily through which source?
+A) Building strong emotional connections with customers.
+B) Offering exclusive luxury merchandise.
+C) Securing the most convenient, high-traffic locations.
+D) Capitalizing on internal efficiency operations. >>> CORRECT ANSWER <
+
+Q118. A customer feels anxious and uncertain after purchasing an expensive smartphone, questioning if they made the right choice. What is this phenomenon called, and what is a retailer's most effective response according to the lecture?
+A) Selective Retention; the retailer should offer an immediate discount on a future purchase.
+B) Cognitive Dissonance; the retailer should use post-purchase communication to reassure the buyer. >>> CORRECT ANSWER <
+C) Hygiene Factor; the retailer should ensure their return policy is visible.
+D) Impulse Shopping; the retailer should do nothing as the sale is complete.
+
+Q119. Why is a 'Drop Error' in new product development considered a significant strategic mistake?
+A) Because it wastes resources on a product that ultimately fails.
+B) Because a potentially good product idea is prematurely dismissed, resulting in a missed market opportunity. >>> CORRECT ANSWER <
+C) Because it leads to negative customer reviews and damages brand reputation.
+D) Because it violates government regulations on product safety.
+
+Q120. A retailer decides to segment its customers based on the total revenue they are expected to generate over their entire relationship with the business, rather than just their last purchase. This advanced segmentation method is known as what?
+A) Behavioral Segmentation
+B) Psychographic Segmentation
+C) Customer Lifetime Value (CLV) Segmentation >>> CORRECT ANSWER <
+D) Demographic Segmentation
+
+=== Mock Exam 5 ===
+
+Q121. According to the lecture notes, what is the term for the study of consumer actions during the process of searching for, purchasing, using, evaluating, and disposing of products and services?
+A) Retail Management
+B) Consumer Behavior >>> CORRECT ANSWER <
+C) Market Segmentation
+D) Psychological Field
+
+Q122. Which of the following is defined as a brand owned and manufactured by the retailer itself?
+A) National Level Brand
+B) Experience Product
+C) Private Label Brand >>> CORRECT ANSWER <
+D) Search Product
+
+Q123. In the context of HRM in retailing, what is the process of attracting a pool of qualified candidates to apply for job openings called?
+A) Selection
+B) Development
+C) Recruitment >>> CORRECT ANSWER <
+D) Performance Management
+
+Q124. What is the term for the overall perception of a brand in the minds of consumers, formed by a combination of emotions, reputation, and beliefs?
+A) Brand Identity
+B) Brand Positioning
+C) Brand Image >>> CORRECT ANSWER <
+D) Brand Personality
+
+Q125. Which technology allows customers to virtually place furniture in their own homes to see how it looks and fits, as exemplified by the IKEA Place app?
+A) Virtual Reality (VR)
+B) Artificial Intelligence (AI)
+C) Augmented Reality (AR) >>> CORRECT ANSWER <
+D) Point of Sale (POS) System
+
+Q126. What is the shopping behavior where consumers first research products online before making the final purchase in a physical store?
+A) Showrooming
+B) Webrooming >>> CORRECT ANSWER <
+C) Hybrid Shopping
+D) Impulse Shopping
+
+Q127. In merchandise management, what does 'Variety' or 'Breadth' refer to?
+A) The number of items within a specific product line
+B) The number of different merchandise categories a retailer offers >>> CORRECT ANSWER <
+C) The number of stores a retailer operates
+D) The number of sales promotions offered per month
+
+Q128. According to Kahn's Retailing Success Matrix, which strategy focuses on achieving operational excellence to offer reliable products at the lowest possible prices?
+A) Lead on Brand
+B) Lead on Experience
+C) Lead on Price >>> CORRECT ANSWER <
+D) Lead on Frictionless
+
+Q129. What is the term for the fee paid by manufacturers to retailers to secure shelf space for their products, especially for new brands?
+A) Slotting Fees >>> CORRECT ANSWER <
+B) Retailtainment
+C) Upselling
+D) Corporate Social Responsibility (CSR)
+
+Q130. In the context of pricing, what is the only element of the marketing mix that directly generates revenue?
+A) Product
+B) Place
+C) Promotion
+D) Pricing >>> CORRECT ANSWER <
+
+Q131. A consumer identifies a problem because their mobile phone is broken. According to the lecture notes, this is an example of need recognition arising from which state?
+A) Desired State
+B) Actual State >>> CORRECT ANSWER <
+C) Inert State
+D) Inept State
+
+Q132. According to Tauber's motives, a person who shops as a form of recreation or to get a break from their daily routine is driven by which personal motive?
+A) Role Playing
+B) Self-Gratification
+C) Diversion >>> CORRECT ANSWER <
+D) Sensory Stimulation
+
+Q133. In the selection process for retail employees, what is the primary objective of the preliminary interview?
+A) To negotiate salary and benefits with the final candidate
+B) To conduct in-depth skill assessments and stress tests
+C) To quickly filter out candidates who are clearly unsuitable >>> CORRECT ANSWER <
+D) To check references from previous employers
+
+Q134. A retailer offers a loyalty program where customers earn points for every purchase. According to the '3 R's of Customer Loyalty,' this transactional component primarily falls under which 'R'?
+A) Relevance
+B) Recognize
+C) Rewards >>> CORRECT ANSWER <
+D) Relationships
+
+Q135. A retailer like DMart targets customers seeking maximum value for every rupee spent, while Nature's Basket caters to those desiring elite, exotic products. This is an example of defining what?
+A) Customer Lifetime Value (CLV)
+B) An Ideal Customer Profile >>> CORRECT ANSWER <
+C) Inter-type Competition
+D) A Strategic Selling Approach
+
+Q136. A retailer using its existing retail format to target new market segments, such as Dunkin' Donuts opening stores at gas stations, is employing which growth strategy?
+A) Market Penetration
+B) Market Expansion >>> CORRECT ANSWER <
+C) Retail Format Development
+D) Diversification
+
+Q137. When a retailer like Zara undertakes in-house designing and manufacturing of its products, it is engaging in which type of vertical integration?
+A) Forward Integration
+B) Backward Integration >>> CORRECT ANSWER <
+C) Horizontal Integration
+D) Omnichannel Integration
+
+Q138. In the context of employee motivation, what does Herzberg's theory classify factors like achievement, recognition, and responsibility as?
+A) Hygiene Factors
+B) Motivation Factors >>> CORRECT ANSWER <
+C) Safety Needs
+D) Physiological Needs
+
+Q139. According to the lecture, what is the key difference between multi-channel and omni-channel retailing?
+A) Multi-channel uses only physical stores, while omni-channel uses only online stores.
+B) Multi-channel focuses on customer acquisition, while omni-channel focuses on customer retention.
+C) Multi-channel offers multiple independent channels, while omni-channel offers a seamlessly integrated experience. >>> CORRECT ANSWER <
+D) Multi-channel is for products, while omni-channel is for services.
+
+Q140. A retailer like DMart operates with limited staff and minimal fancy expenditures to pass cost savings to shoppers. This business model is best described as a:
+A) Full-service store
+B) No-frills store >>> CORRECT ANSWER <
+C) Specialty store
+D) Departmental store
+
+Q141. A customer researches a laptop on the Best Buy website but then purchases it from a physical Amazon store. This behavior is an example of:
+A) Situational Showrooming
+B) Intentional Webrooming
+C) Cross-Channel Free Riding >>> CORRECT ANSWER <
+D) Channel Lock-in
+
+Q142. The Wheel of Retailing theory suggests that new retail formats typically enter the market with which characteristics?
+A) High prices, extensive services, and premium locations
+B) Low prices, limited services, and a focus on cost minimization >>> CORRECT ANSWER <
+C) A wide variety of products and deep assortments
+D) A strong focus on brand equity and customer relationships
+
+Q143. According to the Expectancy Value Model, how does a consumer evaluate different mobile phone brands?
+A) By choosing the brand with the most advertising
+B) By selecting the brand their reference group uses
+C) By combining positive and negative brand beliefs, weighted by their importance >>> CORRECT ANSWER <
+D) By picking the brand that has the lowest price
+
+Q144. A consumer feels uneasy and has second thoughts after purchasing an expensive product. A retailer can mitigate this by sending a congratulatory email or making a post-purchase 'health check' call. This strategy is designed to reduce what?
+A) Utilitarian Motives
+B) Hedonic Motives
+C) Cognitive Dissonance >>> CORRECT ANSWER <
+D) Channel Lock-in
+
+Q145. A retailer like Canada Goose creates a 'snowstorm experience' room where customers can test jackets in simulated extreme cold. This strategy is a prime example of which concept?
+A) High Speed Retail
+B) Experiential Retail >>> CORRECT ANSWER <
+C) Scrambled Merchandising
+D) Internal Efficiency Operations
+
+Q146. A retailer wants to evaluate a potential target market segment. According to the 'Asset Test,' which criterion ensures that the retailer can formulate and implement effective programs to attract and serve the segment?
+A) Measurable
+B) Substantial
+C) Accessible
+D) Actionable >>> CORRECT ANSWER <
+
+Q147. A retailer offers a private label product that closely resembles a national brand's packaging and aesthetics but is sold at a lower price. This type of private label is known as a:
+A) Generic Private Label
+B) Copycat Brand >>> CORRECT ANSWER <
+C) Premium Store Brand
+D) Value Innovator
+
+Q148. According to the lecture on retailing theories, the emergence of 'click-and-collect' services, which combine online ordering with in-store pickup, is a perfect example of which evolutionary process?
+A) The Wheel of Retailing cycle completing a full turn
+B) The Retail Accordion theory in its contraction phase
+C) The Dialectic Theory's synthesis of thesis and anti-thesis >>> CORRECT ANSWER <
+D) The Natural Selection theory favoring online-only models
+
+Q149. A retailer's ability to offer exclusive merchandise, such as OnePlus phones being available only on Amazon, is considered a more sustainable competitive advantage than simply having more brands. Why is this the case?
+A) Because exclusive merchandise is always cheaper for the retailer to acquire.
+B) Because it creates a unique reason for customers to shop at that specific retailer, which is difficult for competitors to copy. >>> CORRECT ANSWER <
+C) Because having more brands increases operational costs significantly.
+D) Because exclusive merchandise requires less marketing and promotional effort.
+
+Q150. A customer visits a Bata store to try on shoes but then purchases the same shoes from the Bata website. According to the lecture, this behavior is classified as:
+A) Competitive Showrooming
+B) Loyal Showrooming >>> CORRECT ANSWER <
+C) Situational Webrooming
+D) Intentional Webrooming

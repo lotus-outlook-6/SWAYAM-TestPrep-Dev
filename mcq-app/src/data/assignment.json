@@ -1,0 +1,1486 @@
+[
+  {
+    "id": "1",
+    "text": "A retail store wants to improve its customer experience. The manager focuses on\nactivities where employees directly interact with customers, such as helping shoppers,\ndelivering products, and providing post-purchase assistance. Which of the following\nare direct customer-facing retail activities?\n   i. Customer service\n   ii. Manufacturing\n   iii. Product delivery\n   iv. After-sales support",
+    "options": [
+      {
+        "id": "a",
+        "text": "i and ii only",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "i, iii and iv only",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "ii and iii only",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "iii and iv only",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "2",
+    "text": "A retail chain is trying to improve its performance. Instead of focusing only on\nadvertising or opening new stores, the management studies customer preferences and\nredesigns services to better meet customer expectations. According to Sam Walton,\nthis reflects the secret of successful retailing:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increase in advertising expenditure",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Offer the lowest prices only",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Give customers what they want",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Expand store locations",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "3",
+    "text": "A retail chain notices that customers increasingly prefer online shopping. The\ncompany responds by launching a mobile app, introducing home delivery, and\nintegrating online and offline inventory. This action best reflects retailing as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A pricing function",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A strategic business activity",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A manufacturing process",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A logistics activity only",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "4",
+    "text": "A supermarket introduces its own range of snacks, cleaning products, and packaged\nfoods under the store's brand name rather than selling only national brands. This\nstrategy is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retailtainment",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Omni-channeling",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Private labeling",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Franchising",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "5",
+    "text": "A consumer purchases a washing machine from a retail store. After the purchase, the\nretailer provides installation services, warranty assistance, and customer support for\nproduct-related issues.\n   Assertion (A): Retailing includes post-purchase customer services.\n   Reason (R): Retailing only involves the act of selling products.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both A and R are true, and R is the correct explanation of A",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Both A and R are true, but R is not the correct explanation of A",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A is true, but R is false",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A is false, but R is true",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "6",
+    "text": "A retailer that previously operated only through physical stores now enables\ncustomers to browse products online, place orders through a mobile app, and pick up\npurchases from a nearby store. This change best reflects:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shandy Market System",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Omnichannel Retailing",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Barter Trade",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Public Distribution System",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "7",
+    "text": "A store manager instructs employees to remain cheerful, patient, and courteous with\ncustomers even during peak hours when work pressure is high. Which concept from\nthe module is being applied?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Slotting Fee",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Emotional Labor",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Barter System",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Omnichannel Retailing",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "8",
+    "text": "A technology company develops an innovative wearable device based on its vision of\nfuture consumer lifestyles, even though customers have not yet expressed a demand\nfor such a product. This approach is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Market Driven",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Market Driving",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Customer Retention",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Retailtainment",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "9",
+    "text": "An e-commerce company discovers that many shoppers add products to their carts but leave the\nwebsite without completing the purchase. To understand where customers face difficulties, the company\nanalyses every step from browsing products to making payment.\nThis activity is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Predictive Segmentation",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Customer Journey Mapping",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A/B Testing",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Loyalty Management",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "10",
+    "text": "Two online retailers sell the same products at identical prices. However, one retailer offers personalized\nrecommendations, same-day delivery, and a seamless checkout experience.\nThis retailer is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Competing only on price",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Focusing beyond pricing",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Using demographic segmentation only",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Reducing customer value",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "11",
+    "text": "Which of the following statements about the Retail Accordion Theory is incorrect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retailers may move from broad assortments to narrow assortments.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Retailers may later expand their assortment again.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Retailers always maintain the same product assortment.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Changes in assortment are part of retail evolution.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "12",
+    "text": "A dominant department store faces competition from discount retailers. Over time, a new retail format\nemerges that combines features of both formats.\nWhich of the following statements is NOT TRUE according to Dialectic Theory?",
+    "options": [
+      {
+        "id": "a",
+        "text": "New retail formats can emerge from conflicts between existing formats.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The resulting retail format is known as a synthesis.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Retail evolution may occur through competition and adaptation.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Existing retail formats remain unchanged despite competitive pressures.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "13",
+    "text": "A furniture manufacturer purchases timber, converts it into furniture, distributes it through retailers, and\nfinally sells it to customers.\nThe supply chain begins at the:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Marketing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Retailing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Raw Materials",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Packaging",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "14",
+    "text": "A luxury watch retailer experiences a sharp decline in sales during a recession, while grocery stores\ncontinue to perform well. Which environmental factor is primarily responsible?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cultural Factor",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Technological Factor",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Economic Factor",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Political Factor",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "15",
+    "text": "Riya regularly buys groceries from a small neighborhood store near her house. One day, she notices\nthat the store has added a new section selling toys, cosmetics, basic medicines, mobile accessories, and\neven clothing items. The store owner explains that he wants customers to find a variety of products under\none roof instead of visiting multiple shops.\nWhat retail strategy is the store following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intra-type Competition",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Customer Centricity",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Scrambled Merchandising",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Omnichannel Retailing",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "16",
+    "text": "A software engineer returns home late after work and discovers that there is no milk, bread, or eggs left\nfor breakfast the next morning. Since most large stores have already closed, she quickly walks to a small\nneighborhood shop that remains open until midnight and stocks frequently purchased household\nessentials.\nWhich retail format is she most likely visiting?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Convenience store",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Departmental Store",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Hypermarket",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Factory Outlet",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "17",
+    "text": "A startup develops a potentially successful product. Despite positive market research, managers reject\nthe idea because they incorrectly assume customers will not be interested.\nThis is an example of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Go Error",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Drop Error",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Scrambled Merchandising",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Direct Selling",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "18",
+    "text": "A premium beauty retailer creates an immersive shopping environment where customers can attend\nmakeup workshops, receive expert consultations, use virtual try-on mirrors, and participate in product\nlaunch events.\nAccording to Kahn's Retailing Success Matrix, this retailer is primarily:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lead on Price",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Lead on Experience",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Lead on Brand",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Lead on Frictionless",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "19",
+    "text": "An electronics retailer promises customers a full refund if they are not satisfied with a product within\n30 days of purchase.\nThis practice primarily demonstrates:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stand by Your Products",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Continuous Innovation",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Tech at Centre",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Hiring is the Key",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "20",
+    "text": "Which of the following statements about CRM systems is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CRM systems primarily manage inventory levels.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "CRM systems manage customer relationships and loyalty programs.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "CRM systems process payments at checkout counters.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "CRM systems replace all sales employees.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "21",
+    "text": "Before buying a car, a customer spends several weeks researching brands, comparing features, reading\nreviews, consulting family members, and visiting dealerships.\nThis behavior is an example of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Automatic Problem Solving",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Limited Problem Solving",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Extensive Problem Solving",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Impulse Buying",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "22",
+    "text": "A college student plans to buy a new smartphone before the start of the semester. She is aware of\nseveral brands available in the market, including Samsung, Apple, OnePlus, Xiaomi, Vivo, Oppo, and\nothers. After reviewing her budget and requirements, she shortlists only Samsung, OnePlus, and Apple for\ndetailed comparisons before making the final purchase.\nThese shortlisted brands belong to the consumer's:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Awareness Set",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Inept Set",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Inert Set",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Consideration Set",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "23",
+    "text": "A customer continues purchasing groceries from the same retailer because previous purchases have\nbeen satisfying and loyalty rewards provide additional benefits.\nThis reflects the effect of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distortion",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Reinforcement",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Diversion",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Bargaining",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "24",
+    "text": "A shopper frequently visits malls to enjoy entertainment, socialize with friends, and explore new\nproducts, even when there is no intention to make a purchase.\nThis behavior is primarily driven by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Utilitarian Motivation",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Rational Buying",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Hedonic Motivation",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Need Recognition",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "25",
+    "text": "A retailer selling premium home furnishings notices that a customer has visited the store three times\nwithin two weeks to evaluate different sofa sets. During the latest visit, the customer expresses interest\nbut says, \"I need some time to compare these options and discuss them with my spouse.\" The salesperson\nresponds by providing a detailed comparison sheet, sharing customer reviews, and assuring the customer\nthat the offer will remain available for the next few days.\nThe salesperson's approach best reflects:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Targeting Deciders",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Closing on Buyer's Timeline",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Asking Relevant Questions",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Situational Conversations",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "26",
+    "text": "A retailer selling educational software first determines whether the parent, teacher, or school\nadministrator has the authority to approve the purchase before beginning product discussions.\nWhich tenet is being applied?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Empowering Buyers",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Asking Relevant Questions",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Targeting Deciders",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Situational Conversations",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "27",
+    "text": "A customer visits a clothing store and purchases a pair of jeans from Levi's. The brand is owned,\nmarketed, and controlled directly by the manufacturer and is sold through multiple retail outlets\nnationwide.\nThis type of brand is classified as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Store Brand",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Private Label Brand",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "National Brand",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Distributor Brand",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "28",
+    "text": "Which of the following statements about Loss Leaders is incorrect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "They may be sold below cost.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "They attract customer traffic into stores.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Their primary objective is immediate profit on that item.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "They encourage purchases of additional products.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "29",
+    "text": "A discount retailer launches a detergent with plain packaging, minimal branding, and the lowest price\nin the category to appeal to highly budget-conscious consumers.\nThis is an example of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Premium Store Brand",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Copycat Brand",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Generic Private Label",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Value Innovator",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "30",
+    "text": "An online fashion retailer launches a promotional campaign where existing customers receive a \u20b9500\nshopping voucher whenever a friend uses their referral code and completes their first purchase. The\nretailer hopes to expand its customer base by encouraging current customers to bring in new shoppers.\nThis initiative is primarily focused on:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Customer Retention",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Customer Acquisition",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Customer Development",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Customer Recovery",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "31",
+    "text": "Which of the following statements about Crowdsourcing is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only employees contribute ideas for new products.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Customers can contribute ideas and solutions to the company.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It focuses only on inventory management.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need for market research.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "32",
+    "text": "A retailer ensures that customers receive the same prices, promotional offers, product information, and\nservice quality whether they shop through the website, app, or physical store.\nThis reflects:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Channel Conflict",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Consistency Across Touchpoints",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Free Riding",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Per-Channel Management",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "33",
+    "text": "Customers become frustrated when a retailer advertises discounts online that are not available in\nphysical stores.\nThe retailer is failing to address:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Technology Infrastructure",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Customer Acquisition",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Consistent Customer Experience",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Customer Development",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "34",
+    "text": "A consumer examines a product in a physical store, checks reviews online, compares prices on different\nplatforms, and finally purchases through a mobile app.\nThis behavior is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Channel Integration",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Research Shopping",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Loyalty Shopping",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Cross-Selling",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "35",
+    "text": "A customer spends time reading reviews, comparing specifications, and using buying guides on\nRetailer A's website but eventually purchases from Retailer B because the price is lower.\nThis behavior is called:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hybrid Shopping",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Webrooming",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Cross-Channel Free Riding",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Channel Lock-In",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "36",
+    "text": "A retail chain is preparing to enter a highly competitive grocery market. The management team\nstudies competitors, plans store formats, allocates resources, and prepares a long-term direction to\nwin against rivals. In this context, the classical meaning of \"strategy\" most closely reflects which\nidea?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Art of the merchant",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Art of the leader",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Art of the general",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Art of the warrior",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "37",
+    "text": "A fashion retailer allows customers to order apparel online and collect it from the nearest physical\nstore. Customers save delivery charges and receive orders quickly, but during festive rush some\norders are not ready at the promised pickup time. Which of the following reflects a disadvantage\nrather than an advantage of this Click and Collect model?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Convenience",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Faster Fulfilment",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Potential Delays",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Cost Savings",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "38",
+    "text": "A sports retailer finds that young urban fitness enthusiasts buy premium running shoes more\nfrequently than other groups. The retailer decides to design promotions, store displays, and product\nassortments mainly for this group. What does this group represent for the retailer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A segment ignored by retailers",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A segment created by competitors",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A segment that a retailer decides to focus its resources on",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A segment based only on demographics",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "39",
+    "text": "Match the following:\n   [Table not fully legible in source document]",
+    "options": [
+      {
+        "id": "a",
+        "text": "1-A, 2-C, 3-B, 4-D",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "1-D, 2-C, 3-A, 4-B",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "1-D, 2-B, 3-C, 4-A",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "1-C, 2-A, 3-D, 4-B",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "NOTE: The matching table for this question was not clearly visible in the source PDF. Based on\n   standard segmentation theory (Geographic-Region/Cities, Demographic-Age/Gender/Occupation/Income,\n   Psychographic-Activities/Interests/Opinions, Behavioral-Occasions/Benefits/Usage Rate), the correct\n   pairing is Geographic-D, Demographic-C, Psychographic-A, Behavioral-B, i.e., 1-D, 2-C, 3-A, 4-B.\n   Please verify against your course material."
+  },
+  {
+    "id": "40",
+    "text": "A retail brand is redesigning its communication strategy. It prepares a new tagline, refines its mission\nstatement, and creates key messages to communicate its value proposition consistently to customers.\nWhich element of brand image is the retailer mainly working on?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Store layout and visual merchandising",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Brand messaging",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Employee training programs",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Inventory management systems",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "41",
+    "text": "A retail chain wants to know how consumers perceive its stores compared with competitors on price\nand service quality. The marketing team plots competing retailers on a two-dimensional diagram to\nidentify relative positioning. Which tool is being used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "SWOT Analysis",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Product Life Cycle",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Perceptual Map",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "BCG Matrix",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "42",
+    "text": "A retailer is evaluating four markets before expansion. One market is difficult for new competitors to\nenter because of scale economies and vendor relationships, but it is relatively easy for existing firms\nto leave if the market becomes unattractive. From a situation audit perspective, which market\ncondition is most attractive?",
+    "options": [
+      {
+        "id": "a",
+        "text": "High barriers to entry and low barriers to exit",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Low barriers to entry and low barriers to exit",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Low barriers to entry and high barriers to exit",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "High barriers to entry and high barriers to exit",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "43",
+    "text": "A retail chain wants to evaluate whether its stores are maintaining service standards. It sends trained\nobservers posing as customers and considers using an external watchdog group and senior executives\nto check compliance. Based on the concept of mystery shopping, who can execute this activity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only external independent agencies",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Only government regulatory bodies",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Companies as part of marketing research, watchdog groups, or the company's own executives",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Only the company's customers through online surveys",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "44",
+    "text": "A retail developer is evaluating a proposed mall project that will contain multiple department\nstores, entertainment facilities, restaurants, and over 900,000 square feet of retail space.\nWhile preparing the feasibility report, the developer must classify the mall type. Which\nclassification best fits this project?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Neighbourhood Shopping Centre",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Regional Mall",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Community Shopping Centre",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Superregional Shopping Mall",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "45",
+    "text": "A premium bakery opens as a stand-alone outlet on a busy road. Although the store enjoys\nexcellent visibility and vehicular traffic, management notices that many shoppers prefer\nnearby shopping complexes where multiple needs can be fulfilled in one trip. Which\ndisadvantage of freestanding sites is being illustrated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "High occupancy costs",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Restrictions on signs and operating hours",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Limited trade area and lack of one-stop shopping appeal",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Low vehicular traffic",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "46",
+    "text": "A national coffee chain is planning to open a new outlet and has shortlisted two potential\nlocations. The first site is situated near a busy metro station and a shopping complex, where\napproximately 25,000 people and vehicles pass daily. The second site is in a quieter residential\narea with an average daily traffic count of 8,000. To make its decision, the company compares\nthe volume of people and vehicles passing through each location.\nWhich site selection factor is the retailer primarily evaluating?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Traffic Flow",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Strategic Fit",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Operating Costs",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Economic Growth",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "47",
+    "text": "A shopping center owner informs tenants that due to rising property taxes and insurance\ncosts, their rent will increase according to terms already specified in their lease agreement.\nWhich type of lease arrangement most likely applies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Graduated Lease",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Fixed-Rate Lease",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Percentage Lease with Specified Minimum",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Maintenance Increase Recoupment Lease",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "48",
+    "text": "A retailer launches a promotional campaign for headphones priced at \u20b91,999 instead of\n\u20b92,000. Market research suggests that customers perceive the product as significantly\ncheaper even though the difference is only \u20b91. Which pricing strategy is the retailer using?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Value-based Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Psychological Pricing",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Reference Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Dynamic Pricing",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "49",
+    "text": "A discount grocery retailer continuously reduces prices to attract customers. Initially, sales\nincrease, but whenever a competitor introduces an even lower price, most customers\nimmediately switch brands. The retailer realizes that its pricing strategy has not created any\nlasting loyalty. Which pricing trap is the retailer experiencing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low quality trap",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Shallow pockets trap",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Price wars",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Fragile market share trap",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "50",
+    "text": "A national apparel retailer classifies its stores into A, B, and C categories. Since Store C is in\na smaller market with limited shelf space and lower demand, the merchandise planning team\ndecides to stock only essential products there. According to the Model Stock Plan concept,\nwhat type of assortment should Store C receive?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The largest variety of brands and styles",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Only the basic assortment",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A high-availability assortment for growth markets",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A customized premium assortment",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "51",
+    "text": "A supermarket chain collaborates with a leading beverage supplier to analyze customer\npurchasing patterns, optimize shelf space, and improve the assortment of soft drinks available\nin stores. The supplier works closely with the retailer to improve profitability and customer\nsatisfaction within that category. What role is the supplier performing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "General Merchandise Manager",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "SKU Manager",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Category Captain",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Planning Group",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "52",
+    "text": "A retailer notices that winter jackets are selling slower than expected halfway through the\nseason. The merchandise manager compares actual sales with planned sales to determine\nwhether additional inventory should be ordered or whether markdowns should be introduced.\nWhich analytical tool is being used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Store Classification Analysis",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Sell Through Analysis",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "ABC Analysis",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Inventory Allocation Analysis",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "53",
+    "text": "A retailer is reviewing its distribution system to ensure that products reach customers on time\nand in the correct manner. The retailer is also evaluating its distribution partners and\nmonitoring channel performance. Which retail management activity does this situation best\nrepresent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Model Stock Planning",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Channel Management",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "ABC Analysis",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Sell-Through Analysis",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  }
+]

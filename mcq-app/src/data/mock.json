@@ -1,0 +1,4202 @@
+[
+  {
+    "id": "1",
+    "text": "According to the lecture, what is the origin of the term 'retailing'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Latin word 'retailus', meaning to sell again",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The Greek word 'retos', meaning small transaction",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "The French word 'retaillier', meaning to cut a piece off or break bulk",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "The German word 'ritailen', meaning to display goods",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "2",
+    "text": "Which of the following best defines the shopping behavior known as 'showrooming'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Researching products online and then purchasing them in a physical store.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Inspecting products in a physical store and then purchasing them online.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Purchasing products exclusively from a brand's flagship showroom.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Buying products from a temporary pop-up store.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "3",
+    "text": "What is a private label brand?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A brand that is sold exclusively through private, invitation-only events.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A brand owned by a well-known national manufacturer.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A brand that is owned and manufactured by the retailer itself.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A luxury brand with a very high price point.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "4",
+    "text": "In Kahn's Retailing Success Matrix, which strategy focuses on achieving operational excellence to offer the lowest possible prices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lead on Brand",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Lead on Experience",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Lead on Price",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Lead on Frictionless",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "5",
+    "text": "According to Maslow's Hierarchy of Needs, which of the following is the most basic level of need that must be satisfied first?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Esteem Needs",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Safety and Security Needs",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Social Needs",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Physiological Needs",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "6",
+    "text": "What is a key characteristic of a corporate chain store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Each outlet is owned by a different individual franchisee.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Multiple outlets operate under a single, common ownership with centralized decision-making.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It is owned and run by consumers to provide products at reasonable prices.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It is a single, independently run store with no other branches.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "7",
+    "text": "The lecture defines a retail strategy as a statement identifying which three core elements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Product, Price, and Promotion",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Target Market, Retail Format, and Sustainable Competitive Advantage",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Location, Employees, and Technology",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Online Presence, Physical Store, and Mobile App",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "8",
+    "text": "What is the primary aim of the recruitment process in Human Resource Management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To hire the first person who applies for the job.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To minimize the number of applicants to save time.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To attract a large pool of qualified candidates to apply for job openings.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To only hire candidates from within the organization.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "9",
+    "text": "According to the lecture on value creation, what are the two main types of benefits a customer receives from a product or service?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Primary and Secondary",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Tangible and Intangible",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Utilitarian and Hedonic",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Economic and Social",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "10",
+    "text": "What is the term for the process of managing feelings and expressions to fulfill the emotional requirements of a job, which is crucial in customer-facing retail roles?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Emotional Labor",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Customer Service",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Workforce Planning",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Experiential Retailing",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "11",
+    "text": "What is the primary difference between multi-channel and omni-channel retailing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multi-channel uses only physical stores, while omni-channel uses only online stores.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Multi-channel focuses on customer acquisition, while omni-channel focuses on customer retention.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Multi-channel offers multiple standalone touchpoints, while omni-channel provides a seamlessly integrated and synergistic experience.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Multi-channel is for products, while omni-channel is for services.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "12",
+    "text": "According to the lecture, which of the following is a *more* sustainable source of competitive advantage for a retailer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Having more employees than competitors.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Offering lower prices through temporary discounts.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Employing committed and knowledgeable staff who build customer relationships.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Having extended hours of operation.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "13",
+    "text": "In Herzberg's Two-Factor Theory, an element like a 'no questions asked' return policy in a physical store, which actively encourages a customer to buy, would be considered a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hygiene Factor",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Motivation Factor",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Physiological Need",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Safety Need",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "14",
+    "text": "A company launches a new, innovative gaming console at a very high price to target early adopters, with plans to lower the price over time. Which pricing strategy is being used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Penetration Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Price Skimming",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Competitive Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Value-Based Pricing",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "15",
+    "text": "When a grocery retailer like Tesco introduces smaller 'Tesco Express' stores with a different merchandise mix (like ready-to-eat meals) for its existing customer base, what growth strategy is it employing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Market Penetration",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Market Expansion",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Retail Format Development",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Diversification",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "16",
+    "text": "A small, independent bookstore that relies entirely on the customer traffic generated by a large, well-known supermarket in the same shopping center is known as a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anchor Store",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Parasite Store",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Destination Store",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Flagship Store",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "17",
+    "text": "A private label brand that is designed to closely resemble a national brand's packaging and aesthetics but is sold at a lower price is known as a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Generic Private Label",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Premium Store Brand",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Copycat Brand",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Value Innovator",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "18",
+    "text": "In ABC Analysis for merchandise management, which category of items typically accounts for the largest percentage of SKUs but contributes the least to overall sales?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A Items",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "B Items",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "C Items",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "D Items",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "19",
+    "text": "According to the tenets of a customer-centric approach, what is the primary goal of engaging in 'situational conversations' with a retail customer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To quickly close the sale by highlighting product features.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To build a personal friendship with the customer.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To understand the customer's specific circumstances and problems before recommending a product.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To determine the customer's budget immediately.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "20",
+    "text": "The economic reforms of Liberalization, Privatization, and Globalization (LPG) in India post-1990s were a major catalyst for the emergence of which retail format?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shandy Markets",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Kirana Stores",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Public Distribution Systems (PDS)",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Departmental stores and shopping malls",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "21",
+    "text": "A consumer is aware of a particular brand of laptop but evaluates it negatively due to poor reviews and has no interest in considering it for purchase. This brand falls into the consumer's:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Consideration Set",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Awareness Set",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Inert Set",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Inept Set",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "22",
+    "text": "The '3 R's' framework for systematically building customer loyalty consists of Rewards, Relevance, and:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retention",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Relationship",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Recognize",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Reach",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "23",
+    "text": "A shopper intends to buy a new phone in a physical store but is forced to purchase it online because the store is out of stock of the desired color. This behavior is a specific example of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intentional Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Situational Showrooming",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Intentional Webrooming",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Situational Webrooming",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "24",
+    "text": "According to Kahn's Retailing Success Matrix, a retailer like Amazon, which excels in both seamless one-click ordering and competitive pricing, demonstrates leadership in which two quadrants?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lead on Brand and Lead on Experience",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Lead on Experience and Lead on Price",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Lead on Frictionless and Lead on Price",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Lead on Brand and Lead on Frictionless",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "25",
+    "text": "A company's marketing team prematurely dismisses a new product idea. A year later, a competitor launches a very similar product that becomes a massive success. According to the lecture, what type of strategic mistake has the first company made?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Go Error",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Drop Error",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Marketing Myopia",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Scrambled Assortment",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "26",
+    "text": "The emergence of 'click-and-collect' services, which combine the convenience of online ordering with the immediacy of in-store pickup, is a perfect real-world example of which theory of retail evolution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wheel Retailing Theory",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Retail Accordion Theory",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Dialectic Theory",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Natural Selection Theory",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "27",
+    "text": "A telecom company strategically decides to terminate the service contracts for a segment of customers who are identified as being unprofitable due to their excessive use of customer service resources for minor issues. This practice is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Customer Segmentation",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A/B Testing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Firing Customers",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Churn Management",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "28",
+    "text": "What was the key strategic purpose of Canada Goose's in-store 'snowstorm experience' where customers could test jackets in a cold room with actual snow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To create a fun, sensational experience that would go viral on social media.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To provide useful and relevant product validation that simulates real-world conditions.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To reduce the store's heating costs by maintaining a cold environment.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To compete with online retailers by offering a unique form of entertainment.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "29",
+    "text": "When a retail salesperson guides a customer away from their initial product choice towards a more suitable alternative by providing collaborative explanations and additional information, they are primarily engaging in which tenet of customer-centric selling?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Targeting Deciders",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Focusing on Solutions",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Empowering Buyers",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Relating Product Usage",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "30",
+    "text": "A brand's unique security features (like Apple's) that differentiate it from competitors are considered a Point of Difference (PoD). In contrast, basic functionalities common to all similar products (like making calls on a smartphone) are considered:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Points of Contention (PoC)",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Points of Parity (PoP)",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Points of Association (Po A)",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Points of Perception (PoP)",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "31",
+    "text": "What is the primary purpose of a 'loss leader' in retail pricing strategy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To sell off obsolete products at any price",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To attract customers into the store with a below-cost item, hoping they buy other profitable items",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To create a premium image by setting an unusually low price for a luxury item",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To directly compete with a competitor's flagship product by permanently lowering a price",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "32",
+    "text": "In the context of merchandise management, which term refers to the number of different merchandise categories a retailer offers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Assortment (Depth)",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Variety (Breadth)",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Stock Keeping Unit (SKU)",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Classification",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "33",
+    "text": "According to the lecture on the evolution of retailing in India, what are 'Kirana Stores'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Large, government-sponsored hypermarkets",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Small, family-owned retail shops in residential areas",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Temporary markets set up for festivals",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Exclusive branded stores in shopping malls",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "34",
+    "text": "What is the primary goal of a 'penetration pricing' strategy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To maximize initial profits from early adopters",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To set a high price to signal premium quality",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To quickly capture a large market share with a low initial price",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To match the prices of all major competitors",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "35",
+    "text": "What is the definition of 'Showrooming'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Researching products online and then purchasing them in a physical store",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Inspecting products in a physical store and then purchasing them online",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Buying products exclusively from a retailer's catalog showroom",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A retailer displaying products in a virtual showroom using AR/VR",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "36",
+    "text": "In Human Resource Management, what is the process of attracting a pool of qualified candidates to apply for job openings called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Selection",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Workforce Planning",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Recruitment",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Job Analysis",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "37",
+    "text": "What is a 'Private Label Brand'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A brand that is sold exclusively through private, invitation-only events",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A brand owned and manufactured by a well-known national company",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A brand owned and manufactured by the retailer itself",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A luxury brand with a very high price point",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "38",
+    "text": "What is the defining characteristic of a 'self-service' retail environment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Extensive staff assistance is available at every stage of shopping",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Customers can ask for assistance if needed, but primarily select products themselves",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Minimal or no staff assistance is provided, common in discount operations",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A dedicated sales associate is assigned to each customer",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "39",
+    "text": "What does the French term 'retaillier', the origin of the word 'retailing', mean?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To create an experience",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To build a relationship",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To cut a piece off or break bulk",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To offer a service",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "40",
+    "text": "In the context of India's economic reforms, what does the acronym 'LPG' stand for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Local Product Generation",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Liberalization, Privatization, Globalization",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Low Price Guarantee",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Logistical Planning Group",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "41",
+    "text": "According to Kahn's Retailing Success Matrix, a retailer like DMart, which focuses on operational excellence and cost efficiencies to offer the lowest prices, is employing which strategy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lead on Brand",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Lead on Experience",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Lead on Price",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Lead on Frictionless",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "42",
+    "text": "Which of the following best describes the 'Input' stage of the consumer decision-making process as per the lecture notes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The actual purchase and subsequent post-purchase behavior",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The cognitive steps of need recognition and information search",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "The evaluation of a product based on its performance after use",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Marketing communications and socio-cultural influences that inform and persuade consumers",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "43",
+    "text": "In Herzberg's Two-Factor Theory, what is the key difference between Hygiene Factors and Motivation Factors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hygiene factors lead to satisfaction, while motivation factors prevent dissatisfaction.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The absence of hygiene factors causes dissatisfaction, while the presence of motivation factors leads to satisfaction.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Hygiene factors are related to personal growth, while motivation factors are related to salary and work conditions.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Both factors have an equal impact on motivating an employee to perform better.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "44",
+    "text": "What is the primary strategic benefit for a retailer in developing a successful private label brand?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It allows them to sell products from a wide variety of national manufacturers.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It reduces the need for any in-store marketing or promotion.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It fosters store loyalty because the product is exclusively available at that retailer.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It guarantees that the promotional costs will be borne by an external manufacturer.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "45",
+    "text": "What is a key difference between a franchisee and a corporate chain store based on the lecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Franchisees have one owner for all outlets, while chain stores have different owners.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "In a franchise, profits are split with the franchisor, while a chain store owner retains all profits.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Chain stores have shared risk, while a franchisee bears all the risk.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Franchisees offer less consistency than chain stores in all cases.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "46",
+    "text": "According to the lecture, what is the main distinction between multi-channel and omni-channel retailing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multi-channel uses only online platforms, while omni-channel uses only physical stores.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Multi-channel focuses on customer acquisition, while omni-channel focuses on customer retention.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Multi-channel offers multiple standalone touchpoints, while omni-channel provides a seamlessly integrated experience across all touchpoints.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Multi-channel is more expensive to implement than omni-channel.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "47",
+    "text": "What is the primary purpose of a 'planogram' in a retail store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To schedule employee shifts and manage payroll.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To create a floor plan for emergency evacuations.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To provide a financial forecast for the upcoming quarter.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To create a visual diagram showing how products should be positioned on shelves to optimize sales.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "48",
+    "text": "In the context of new product development, what is a 'Go Error'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When a good product idea is prematurely dismissed or abandoned.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "When a marketing campaign fails to reach its target audience.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "When a poor product idea is allowed to proceed into development and commercialization.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "When a product launch is delayed due to supply chain issues.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "49",
+    "text": "According to Tauber's model of shopping motives, which of the following is an example of a 'social motive'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Buying something to make oneself feel good (self-gratification).",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Seeking a break from routine (diversion).",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Enjoying the excitement of trying new products (sensory stimulation).",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Seeking a place for gathering and social interaction outside the home.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "50",
+    "text": "What is the primary purpose of conducting a 'Sell Through Analysis' in merchandise management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To determine the best location for a new store.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To compare actual sales against planned sales to determine inventory adjustments.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To evaluate the performance of the sales staff.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To analyze the effectiveness of a recent advertising campaign.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "51",
+    "text": "What is the main advantage of using an 'Endless Aisle' in a physical retail store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It reduces the need for any sales staff.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It allows customers to browse and order products not physically present in the store, expanding selection.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It eliminates the need for a store to have an online presence.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It is a system for managing employee schedules and tasks.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "52",
+    "text": "According to the lecture, what is the primary purpose of creating a 'Customer Journey Map'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To create a geographical map of all store locations.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To design the physical layout of a retail store.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To visualize all interactions a customer has with a brand to identify pain points and opportunities.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To track the delivery route of an online order.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "53",
+    "text": "A retailer offers a private label product that is packaged to look very similar to a leading national brand, is sold at a lower price, and adheres to all legal provisions. What type of private label is this?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Generic Private Label",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Premium Store Brand",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Value Innovator",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Copycat Brand",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "54",
+    "text": "A consumer researches a product on Company X's website, gets information from their chatbot, but then purchases the product from Company Y's physical store. This behavior is best described as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Loyal Webrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Situational Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Cross-Channel Free Riding",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Impulse Shopping",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "55",
+    "text": "According to Kahn's Retailing Success Matrix, a retailer like Amazon, which is known for its seamless one-click ordering and also offers competitive pricing, is likely leading on which two quadrants?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lead on Brand and Lead on Experience",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Lead on Price and Lead on Frictionless",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Lead on Experience and Lead on Price",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Lead on Brand and Lead on Frictionless",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "56",
+    "text": "A grocery retailer, Tesco, introduced 'Tesco Express' stores, which are smaller formats in residential areas focusing on ready-to-eat meals for its existing customer base. Which growth strategy does this exemplify?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Market Penetration",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Market Expansion",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Retail Format Development",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Unrelated Diversification",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "57",
+    "text": "In the context of the 'asset test' for a target market, what does the 'actionable' criterion imply?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The segment must be large enough to be profitable.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The retailer must be able to reach and serve the segment effectively.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "The characteristics of the segment must be quantifiable.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The retailer must be able to formulate and implement effective programs tailored for that segment.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "58",
+    "text": "The 'Dialectic Theory of Retail Evolution' suggests a 'synthesis' emerges from the conflict between a 'thesis' and an 'anti-thesis'. Which of the following best represents a 'synthesis' in modern retail?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A traditional physical store with no online presence (Thesis).",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A pure-play online retailer with no physical stores (Anti-thesis).",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A retailer offering a 'click and collect' service, combining online ordering with in-store pickup.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A retailer closing all its physical stores to focus solely on e-commerce.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "59",
+    "text": "A retailer's sales staff is trained to collaboratively guide customers through overwhelming product information, helping them identify key parameters and simplify their choice, rather than just 'telling' them what to buy. This sophisticated approach is best described as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retailtainment",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Upselling",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Sense-making",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Scrambled Merchandising",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "60",
+    "text": "A telecom company identifies a segment of customers who frequently call customer service for minor issues, consuming significant resources without generating proportional profit. The strategic decision to terminate their service agreements is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Customer Churn",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Firing Customers",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A/B Testing",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Downselling",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "61",
+    "text": "According to the lecture notes, what is the definition of 'Consumer Behavior'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The study of how retailers price their products and services.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The study of consumer actions during the process of searching for, purchasing, using, evaluating, and disposing of products.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The analysis of marketing communications and their impact on sales.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The process of creating a brand image in the minds of consumers.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "62",
+    "text": "Which of the following best describes 'Utilitarian Motives' for shopping?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Motivations driven by desires for pleasure, happiness, and fantasy.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A sudden and powerful urge to buy something immediately.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Goal-driven, mission-critical, rational, and task-oriented motivations.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Internal, individual reasons for shopping, such as diversion or self-gratification.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "63",
+    "text": "In the context of Human Resource Management, what is the primary focus of 'Training'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preparing employees for future roles and career advancement.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Attracting a pool of qualified candidates to apply for job openings.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Enhancing employees' current skills and competencies for their existing roles.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Assessing employee performance against set targets.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "64",
+    "text": "What is the definition of 'Customer Loyalty' as described in the lecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A customer's habit of buying from a store due to a lack of other options.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A customer's commitment to repeatedly purchase from a specific retailer over time, even when competitors offer incremental benefits.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The act of a customer recommending a brand to their friends and family.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A customer's willingness to try a new product from their favorite retailer.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "65",
+    "text": "What does 'Customer Lifetime Value (CLV)' represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The total revenue a retailer generates in a single year from all its customers.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The value of a customer's first purchase at a retail store.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "The total revenue a retailer can expect from a single customer over the entire duration of their relationship.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "The cost of acquiring a new customer through marketing efforts.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "66",
+    "text": "Which growth strategy involves increasing sales of existing products to existing customers within the current target market?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Market Expansion",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Diversification",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Market Penetration",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Retail Format Development",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "67",
+    "text": "When a manufacturer like Ralph Lauren undertakes retailing activities by opening its own stores, this is an example of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Backward Integration",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Forward Integration",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Horizontal Integration",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Scrambled Merchandising",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "68",
+    "text": "According to Sam Walton's lessons for successful retailing, what does the principle 'Swim upstream' encourage retailers to do?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Follow established industry practices to ensure stability.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Challenge conventional wisdom and find unique niches to outsmart competitors.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Focus solely on controlling expenses better than the competition.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Always listen to the most senior members of the company.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "69",
+    "text": "What is the key difference between Virtual Reality (VR) and Augmented Reality (AR) as explained in the notes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "VR is only used for gaming, while AR is used for retail.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "VR replaces the actual world with a virtual one, while AR overlays digital content onto the real world.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "AR requires a headset, while VR works on a smartphone.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "VR is an older technology, while AR is a recent invention.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "70",
+    "text": "In new product development, what is a 'Go Error'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "When a good product idea is prematurely dismissed.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "When a poor product idea is allowed to proceed into development and commercialization.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "When a product launch is delayed due to marketing issues.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "When a product fails to achieve its sales targets after launch.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "71",
+    "text": "According to the lecture, what is the primary role of a retailer when a consumer is engaged in 'Extensive Problem Solving'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To offer the lowest possible price to close the sale quickly.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To act as a consultant, providing comprehensive information and building trust.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To ensure the store is part of the consumer's consideration set through heavy advertising.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To encourage an impulse purchase through promotional displays.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "72",
+    "text": "A consumer visits a store to discover new products and offerings. According to Tauber's motives, this behavior is best described as which type of personal motive?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Role Playing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Diversion",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Self-Gratification",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Learning about New Trends (Idea Shopping)",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "73",
+    "text": "The lecture describes the selection process as a 'negative process' primarily because it is designed to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Discourage too many people from applying for a job.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Focus on the negative aspects of a candidate's personality.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Meticulously filter out unsuitable candidates from a large applicant pool.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Create a stressful environment to test a candidate's composure.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "74",
+    "text": "Based on the lecture, how does the brand positioning of Dmart differ from that of Nature's Basket?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dmart focuses on premium, imported goods, while Nature's Basket focuses on daily savings.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Dmart positions itself on 'daily savings' and value, while Nature's Basket positions itself as a provider of exotic and gourmet products.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Both retailers position themselves as providers of high-end, luxury grocery items.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Dmart targets a youth-driven market, while Nature's Basket targets office professionals.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "75",
+    "text": "The lecture describes Amazon's Proteus robots as a prime example of automation in which part of the retail operation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "In-store customer service",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "AI-powered chatbot support",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Warehouse operations and order fulfillment",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Contactless payment systems",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "76",
+    "text": "According to the lecture notes, what is a significant disadvantage of using 'Mystery Shopping' for evaluation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is always biased and provides no useful information.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It is illegal to use for competitor analysis.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It provides only a subjective snapshot and can be influenced by the shopper's personal bias.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It is only effective for evaluating online retailers.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "77",
+    "text": "What is a key advantage for a retailer in creating its own private label brands through backward integration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It allows them to sell national brands at a lower price.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It fosters customer loyalty to the store as the products are exclusive.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It eliminates the need for any marketing or promotional activities.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It guarantees support from national brand manufacturers for promotions.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "78",
+    "text": "The behavior where a customer researches a product online but ultimately makes the purchase in a physical, offline store is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Hybrid Shopping",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Webrooming",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Cross-Channel Free Riding",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "79",
+    "text": "The lecture notes state that the post-1990s era in Indian retail evolution, marked by the emergence of departmental stores and shopping malls, was heavily influenced by which government policies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Green Revolution",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The establishment of Public Distribution Systems (PDS)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "The rise of Khadi stores",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Liberalization, Privatization, and Globalization (LPG) policies",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "80",
+    "text": "According to the AIDA(S) model applied to a retail store, what is the primary goal of the 'Interest' stage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To attract people in the vicinity with launch day events.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To encourage customers to make a purchase immediately.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To develop interest by sharing information about exclusive brands or unique benefits.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To ensure post-purchase satisfaction to encourage repeat business.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "81",
+    "text": "A shopper intends to buy a product in a physical store but is forced to purchase it online because the desired size is unavailable. This is an example of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intentional Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Situational Showrooming",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Intentional Webrooming",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Situational Webrooming",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "82",
+    "text": "According to Kahn's Retailing Success Matrix, a retailer like DMart that focuses on operational excellence and cost efficiencies to offer the lowest prices is primarily employing which strategy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lead on Brand",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Lead on Experience",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Lead on Price",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Lead on Frictionless",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "83",
+    "text": "A consumer is aware of a retailer but evaluates it negatively and has no interest in considering it for purchase. According to the lecture, this retailer falls into which set in the consumer's mind?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Consideration Set",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Awareness Set",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Inert Set",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Inept Set",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "84",
+    "text": "A customer uses Lenskart's AR technology to virtually try on eyeglass frames before buying them online. This technological application primarily helps overcome the traditional challenges associated with which type of product?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Search Products",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Experience Products",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Utilitarian Products",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Private Label Products",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "85",
+    "text": "According to Aaker's model described in the notes, a brand like Volvo, known for its focus on safety and dependability, would primarily be associated with which brand personality trait?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sincerity",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Excitement",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Competence",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Ruggedness",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "86",
+    "text": "A grocery retailer, to better serve its existing customer base, introduces smaller, conveniently located stores that focus on selling ready-to-eat meals. Based on the Tesco example in the notes, which growth strategy does this represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Market Penetration",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Market Expansion",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Retail Format Development",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Diversification",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "87",
+    "text": "A consumer gathers information from Company X's website but then purchases the product from a competing Company Y's physical store. The lecture notes define this specific behavior as an example of what?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Webrooming",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Research Shopping",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Cross-Channel Free Riding",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "88",
+    "text": "A retailer segments its customers based on the total revenue they are expected to generate over their entire relationship with the business. This approach is known as segmenting by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Demographic data",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Psychographic profiles",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Customer Lifetime Value (CLV)",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Behavioral usage rate",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "89",
+    "text": "The lecture mentions the Infosys VR Store, which integrates front-end experiences with back-end systems like SAP ERP and uses blockchain. This comprehensive integration is primarily designed to achieve what goal for the retailer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To offer the lowest possible prices on all products.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To provide VR analytics for understanding shopping behavior and layout effectiveness.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To replace all human staff with automated systems.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To limit the product assortment to only high-margin items.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "90",
+    "text": "A customer tries on shoes at a Bata store and then purchases the same pair from the Bata website. According to the lecture, this behavior is best classified as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Competitive Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Loyal Showrooming",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Situational Webrooming",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Cross-Channel Free Riding",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "91",
+    "text": "According to the lecture, what is the fundamental role of a retailer, as derived from the French word 'retaillier'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To create luxury experiences",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To break bulk or cut a piece off",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To manufacture goods",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To manage advertising campaigns",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "92",
+    "text": "What is the defining characteristic of 'showrooming' behavior?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Researching products online and buying them in a physical store.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Inspecting products in a physical store and purchasing them online.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Buying products exclusively from a retailer's mobile app.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Purchasing products from a pop-up store.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "93",
+    "text": "What is a private label brand?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A brand that is sold globally by a manufacturer.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A brand that is owned and sold exclusively by a retailer.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A brand that only sells products through online channels.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A luxury brand with a high price point.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "94",
+    "text": "In Human Resource Management, what is the primary goal of workforce planning in a retail context?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To minimize employee salaries.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To ensure the right number of skilled people are available to prevent understaffing.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To hire only from external sources to bring in new ideas.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To conduct annual performance reviews.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "95",
+    "text": "According to Maslow's Hierarchy of Needs, which of the following is considered the most basic physiological need for an employee?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Opportunities for career advancement.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Recognition for achievements.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A salary sufficient to cover basic living expenses.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A strong sense of belonging in a team.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "96",
+    "text": "What is the main purpose of A/B testing in retail marketing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To analyze a company's annual financial performance.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To compare two versions of a single variable to determine which performs better.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To set the final price for a new product.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To train new employees on customer service protocols.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "97",
+    "text": "What is the key difference between multi-channel and omni-channel retailing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multi-channel uses only physical stores, while omni-channel uses only online stores.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Multi-channel focuses on customer acquisition, while omni-channel focuses on retention.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Omni-channel ensures seamless integration and synergy between channels, while multi-channel does not.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Omni-channel is cheaper to implement than multi-channel.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "98",
+    "text": "In merchandise management, what does the term 'Variety' (or breadth) refer to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of items within a single product category.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The number of different merchandise categories a retailer offers.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The price range of the products sold.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The number of stores a retailer operates.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "99",
+    "text": "What is the primary objective of a penetration pricing strategy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To maximize initial profits from early adopters.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To quickly capture a large market share with a low initial price.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To set prices based on the perceived value to the customer.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To match the prices of all competitors exactly.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "100",
+    "text": "The 'Input' stage of the consumer decision-making process primarily encompasses which two types of influences?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Purchase behavior and post-purchase evaluation.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Need recognition and information search.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Marketing communications and socio-cultural influences.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Product disposal and customer loyalty.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "101",
+    "text": "In Kahn's Retailing Success Matrix, how does a 'Lead on Experience' strategy primarily help a physical retailer compete with online stores?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By offering the lowest possible prices on all products.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "By creating a pleasurable, fun, and exciting shopping environment that online channels cannot replicate.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "By stocking only well-known national brands.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "By ensuring the fastest possible checkout process.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "102",
+    "text": "What is the main advantage for a large retail establishment to have a 'store-within-a-store'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It reduces the need for any sales staff.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It can act as an anchor, drawing more footfall to the main establishment.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It allows the main retailer to close on weekends.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need for a marketing budget.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "103",
+    "text": "According to Herzberg's Two-Factor Theory, which of the following is an example of a 'Hygiene Factor' in a retail job?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recognition for high sales performance.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Opportunities for career advancement.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A sense of achievement from solving a customer's problem.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Job security and a comfortable work environment.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "104",
+    "text": "What is the primary purpose of a 'loss leader' pricing strategy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To sell off obsolete inventory at any price.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To attract customers into the store with a below-cost item, hoping they buy other profitable goods.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To set a high price to signal premium quality.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To ensure every item sold generates a minimum profit.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "105",
+    "text": "In the context of the AIDA(S) model, what is a retailer's primary goal during the 'Interest' stage?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To make the final sale and process the payment.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To ensure the customer is satisfied after the purchase.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To share more information about the store, such as exclusive brands or promotions, to generate curiosity.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To grab the attention of people passing by the store.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "106",
+    "text": "What is the fundamental difference in ownership structure between a franchisee and a corporate chain store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Franchisees have different owners for each outlet, while a chain store has one owner for all outlets.",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Chain stores share profits with a central company, while franchisees keep all profits.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Franchisees are always smaller than chain stores.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Chain stores operate internationally, while franchisees are only local.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "107",
+    "text": "What is the primary benefit of 'loyal showrooming' for a retailer?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It increases foot traffic from customers who have no intention of buying.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It reduces the likelihood of online returns because the customer has already physically evaluated the product.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It allows the retailer to charge higher prices online.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It eliminates the need for a physical store.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "108",
+    "text": "According to the lecture, which of the following represents a more sustainable source of competitive advantage related to human resources?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Having more employees than competitors.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Offering the longest hours of operation.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Employing committed and knowledgeable staff who can provide expert advice.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Providing the most automated checkout systems.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "109",
+    "text": "What is the primary purpose of using a 'planogram' in a retail store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To schedule employee shifts.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To track the store's financial performance.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To visually model how products should be positioned on shelves to optimize sales.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To manage customer loyalty programs.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "110",
+    "text": "What is the 'Digital Experience Paradox' as described in the context of Kahn's Retailing Success Matrix?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Digital experiences are always more expensive for retailers to create than physical ones.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "While retailers offer seamless digital touchpoints, customers ultimately control these interactions, limiting the retailer's direct control.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Customers prefer digital experiences but end up buying more in physical stores.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The more digital touchpoints a retailer offers, the less loyal customers become.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "111",
+    "text": "How does a 'copycat' private label brand primarily differ from a 'generic' private label brand in its strategy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A copycat brand is always higher quality than a generic brand.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A copycat brand mimics the packaging of a national brand leader, while a generic brand uses plain, no-frills packaging.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Generic brands are only sold online, while copycat brands are only sold in stores.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Generic brands have higher profit margins for the retailer than copycat brands.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "112",
+    "text": "In the employee selection process, what is the main purpose of conducting a 'reference check'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To test the candidate's technical skills for the job.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To negotiate the final salary and benefits package.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To verify information about a candidate's past job performance and professional conduct.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To provide the candidate with an overview of the company culture.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "113",
+    "text": "A car manufacturer offers a basic model with essential features (the 'naked solution') but allows customers to add premium sound systems, sunroofs, and leather seats for an extra cost ('discretionary options'). This is an example of which segmentation concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Niche Marketing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Local Marketing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Flexible Solution",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Individual Marketing",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "114",
+    "text": "A physical store installs a kiosk that allows customers to browse and order a much wider range of products than what is physically stocked. According to the lecture, what is the most significant challenge of implementing this 'Endless Aisle' strategy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "High cost of the kiosk hardware.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Lack of customer interest in using technology.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Potential for cannibalization of in-store sales.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Complex inventory management and fulfillment challenges.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "115",
+    "text": "A customer researches a laptop on Company X's website, reads reviews on a public forum, and then buys it from Company Y's physical store. This behavior is best described as an example of what?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Loyal Webrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Situational Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Cross-channel free riding",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Channel Lock-in",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "116",
+    "text": "According to the Retail Accordion Theory, what action would a retailer most likely take during a significant economic downturn?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Expand their product lines to attract more customers.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Increase prices to maintain profit margins.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Contract their operations by reducing product offerings to lower costs.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Open more stores in new geographical locations.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "117",
+    "text": "A retailer like DMart, which operates as a 'no-frills' store to pass cost savings to customers, achieves a sustainable competitive advantage primarily through which source?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Building strong emotional connections with customers.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Offering exclusive luxury merchandise.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Securing the most convenient, high-traffic locations.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Capitalizing on internal efficiency operations.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "118",
+    "text": "A customer feels anxious and uncertain after purchasing an expensive smartphone, questioning if they made the right choice. What is this phenomenon called, and what is a retailer's most effective response according to the lecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Selective Retention; the retailer should offer an immediate discount on a future purchase.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Cognitive Dissonance; the retailer should use post-purchase communication to reassure the buyer.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Hygiene Factor; the retailer should ensure their return policy is visible.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Impulse Shopping; the retailer should do nothing as the sale is complete.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "119",
+    "text": "Why is a 'Drop Error' in new product development considered a significant strategic mistake?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because it wastes resources on a product that ultimately fails.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Because a potentially good product idea is prematurely dismissed, resulting in a missed market opportunity.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Because it leads to negative customer reviews and damages brand reputation.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Because it violates government regulations on product safety.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "120",
+    "text": "A retailer decides to segment its customers based on the total revenue they are expected to generate over their entire relationship with the business, rather than just their last purchase. This advanced segmentation method is known as what?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Behavioral Segmentation",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Psychographic Segmentation",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Customer Lifetime Value (CLV) Segmentation",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Demographic Segmentation",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "121",
+    "text": "According to the lecture notes, what is the term for the study of consumer actions during the process of searching for, purchasing, using, evaluating, and disposing of products and services?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retail Management",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Consumer Behavior",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Market Segmentation",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Psychological Field",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "122",
+    "text": "Which of the following is defined as a brand owned and manufactured by the retailer itself?",
+    "options": [
+      {
+        "id": "a",
+        "text": "National Level Brand",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Experience Product",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Private Label Brand",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Search Product",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "123",
+    "text": "In the context of HRM in retailing, what is the process of attracting a pool of qualified candidates to apply for job openings called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Selection",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Development",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Recruitment",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Performance Management",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "124",
+    "text": "What is the term for the overall perception of a brand in the minds of consumers, formed by a combination of emotions, reputation, and beliefs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Brand Identity",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Brand Positioning",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Brand Image",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Brand Personality",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "125",
+    "text": "Which technology allows customers to virtually place furniture in their own homes to see how it looks and fits, as exemplified by the IKEA Place app?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Virtual Reality (VR)",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Artificial Intelligence (AI)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Augmented Reality (AR)",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Point of Sale (POS) System",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "126",
+    "text": "What is the shopping behavior where consumers first research products online before making the final purchase in a physical store?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Webrooming",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Hybrid Shopping",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Impulse Shopping",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "127",
+    "text": "In merchandise management, what does 'Variety' or 'Breadth' refer to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The number of items within a specific product line",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The number of different merchandise categories a retailer offers",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The number of stores a retailer operates",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The number of sales promotions offered per month",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "128",
+    "text": "According to Kahn's Retailing Success Matrix, which strategy focuses on achieving operational excellence to offer reliable products at the lowest possible prices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lead on Brand",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Lead on Experience",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Lead on Price",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Lead on Frictionless",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "129",
+    "text": "What is the term for the fee paid by manufacturers to retailers to secure shelf space for their products, especially for new brands?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Slotting Fees",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Retailtainment",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Upselling",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Corporate Social Responsibility (CSR)",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "130",
+    "text": "In the context of pricing, what is the only element of the marketing mix that directly generates revenue?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Product",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Place",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Promotion",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Pricing",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "131",
+    "text": "A consumer identifies a problem because their mobile phone is broken. According to the lecture notes, this is an example of need recognition arising from which state?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Desired State",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Actual State",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Inert State",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Inept State",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "132",
+    "text": "According to Tauber's motives, a person who shops as a form of recreation or to get a break from their daily routine is driven by which personal motive?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Role Playing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Self-Gratification",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Diversion",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Sensory Stimulation",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "133",
+    "text": "In the selection process for retail employees, what is the primary objective of the preliminary interview?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To negotiate salary and benefits with the final candidate",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To conduct in-depth skill assessments and stress tests",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To quickly filter out candidates who are clearly unsuitable",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To check references from previous employers",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "134",
+    "text": "A retailer offers a loyalty program where customers earn points for every purchase. According to the '3 R's of Customer Loyalty,' this transactional component primarily falls under which 'R'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Relevance",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Recognize",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Rewards",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Relationships",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "135",
+    "text": "A retailer like DMart targets customers seeking maximum value for every rupee spent, while Nature's Basket caters to those desiring elite, exotic products. This is an example of defining what?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Customer Lifetime Value (CLV)",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "An Ideal Customer Profile",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Inter-type Competition",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A Strategic Selling Approach",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "136",
+    "text": "A retailer using its existing retail format to target new market segments, such as Dunkin' Donuts opening stores at gas stations, is employing which growth strategy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Market Penetration",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Market Expansion",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Retail Format Development",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Diversification",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "137",
+    "text": "When a retailer like Zara undertakes in-house designing and manufacturing of its products, it is engaging in which type of vertical integration?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Forward Integration",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Backward Integration",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Horizontal Integration",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Omnichannel Integration",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "138",
+    "text": "In the context of employee motivation, what does Herzberg's theory classify factors like achievement, recognition, and responsibility as?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hygiene Factors",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Motivation Factors",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Safety Needs",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Physiological Needs",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "139",
+    "text": "According to the lecture, what is the key difference between multi-channel and omni-channel retailing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multi-channel uses only physical stores, while omni-channel uses only online stores.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Multi-channel focuses on customer acquisition, while omni-channel focuses on customer retention.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Multi-channel offers multiple independent channels, while omni-channel offers a seamlessly integrated experience.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Multi-channel is for products, while omni-channel is for services.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "140",
+    "text": "A retailer like DMart operates with limited staff and minimal fancy expenditures to pass cost savings to shoppers. This business model is best described as a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Full-service store",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "No-frills store",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Specialty store",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Departmental store",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "141",
+    "text": "A customer researches a laptop on the Best Buy website but then purchases it from a physical Amazon store. This behavior is an example of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Situational Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Intentional Webrooming",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Cross-Channel Free Riding",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Channel Lock-in",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "142",
+    "text": "The Wheel of Retailing theory suggests that new retail formats typically enter the market with which characteristics?",
+    "options": [
+      {
+        "id": "a",
+        "text": "High prices, extensive services, and premium locations",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Low prices, limited services, and a focus on cost minimization",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A wide variety of products and deep assortments",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A strong focus on brand equity and customer relationships",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "143",
+    "text": "According to the Expectancy Value Model, how does a consumer evaluate different mobile phone brands?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By choosing the brand with the most advertising",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "By selecting the brand their reference group uses",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "By combining positive and negative brand beliefs, weighted by their importance",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "By picking the brand that has the lowest price",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "144",
+    "text": "A consumer feels uneasy and has second thoughts after purchasing an expensive product. A retailer can mitigate this by sending a congratulatory email or making a post-purchase 'health check' call. This strategy is designed to reduce what?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Utilitarian Motives",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Hedonic Motives",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Cognitive Dissonance",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Channel Lock-in",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "145",
+    "text": "A retailer like Canada Goose creates a 'snowstorm experience' room where customers can test jackets in simulated extreme cold. This strategy is a prime example of which concept?",
+    "options": [
+      {
+        "id": "a",
+        "text": "High Speed Retail",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Experiential Retail",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Scrambled Merchandising",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Internal Efficiency Operations",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "146",
+    "text": "A retailer wants to evaluate a potential target market segment. According to the 'Asset Test,' which criterion ensures that the retailer can formulate and implement effective programs to attract and serve the segment?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Measurable",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Substantial",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Accessible",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Actionable",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "147",
+    "text": "A retailer offers a private label product that closely resembles a national brand's packaging and aesthetics but is sold at a lower price. This type of private label is known as a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Generic Private Label",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Copycat Brand",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Premium Store Brand",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Value Innovator",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "148",
+    "text": "According to the lecture on retailing theories, the emergence of 'click-and-collect' services, which combine online ordering with in-store pickup, is a perfect example of which evolutionary process?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Wheel of Retailing cycle completing a full turn",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The Retail Accordion theory in its contraction phase",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "The Dialectic Theory's synthesis of thesis and anti-thesis",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "The Natural Selection theory favoring online-only models",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "149",
+    "text": "A retailer's ability to offer exclusive merchandise, such as OnePlus phones being available only on Amazon, is considered a more sustainable competitive advantage than simply having more brands. Why is this the case?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because exclusive merchandise is always cheaper for the retailer to acquire.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Because it creates a unique reason for customers to shop at that specific retailer, which is difficult for competitors to copy.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Because having more brands increases operational costs significantly.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Because exclusive merchandise requires less marketing and promotional effort.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "150",
+    "text": "A customer visits a Bata store to try on shoes but then purchases the same shoes from the Bata website. According to the lecture, this behavior is classified as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Competitive Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Loyal Showrooming",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Situational Webrooming",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Intentional Webrooming",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  }
+]
