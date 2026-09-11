@@ -1,0 +1,3 @@
+/* Minimal reset; add your own site styles here */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; }
