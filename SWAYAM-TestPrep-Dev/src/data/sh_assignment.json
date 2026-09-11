@@ -1,0 +1,1620 @@
+[
+  {
+    "id": "1",
+    "text": "Which of the following is not true about sustainable happiness?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It contributes to global wellbeing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It improves individual wellbeing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It does not harm future generations",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It exploits the environment",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "2",
+    "text": "In a globalized world, individual actions have repercussions only on immediate environments and not on distant lands and people.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "3",
+    "text": "The concepts of happiness and sustainability must be combined to ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "differentiate between the two",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "focus on their independence",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "focus on their mutual interdependence",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "shift the focus away from other important issues in the environment",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "4",
+    "text": "Sustainable happiness as a concept can be used by ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "individuals to guide actions and decisions",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "community level to focus on collective indicators of wellbeing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "international level to highlight the importance of individual and collective action",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "all of the given",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "5",
+    "text": "Self-sustainability and Self-sufficiency represent types of personal or collective ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "autonomy",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "persuasion",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "genetics",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "none of the given",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "6",
+    "text": "Sustainable happiness is understood not only by global issues like poverty but also growing discontent since globalization.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "7",
+    "text": "Sustainable happiness tackles the very idea that quality of life directly depends only on ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "material expansion",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "lifelong responsibility",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "deep spirituality",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "socio-environmental care",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "8",
+    "text": "___ wellbeing is the type of happiness we get from pleasure.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Helonic",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Eudaimonic",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Utopian",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Hedonic",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "9",
+    "text": "___ focuses on \u2018we more than me\u2019.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transparence",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Autonomy",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Transcendence",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the given",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "10",
+    "text": "The HPI is proposed by the New Economics Foundation which stands for ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Happy Profit Index",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Happy Planet Index",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Happy People Index",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Happy Price Index",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "11",
+    "text": "The ___ was the first United Nations conference that combined issues of environment and development.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Planet Summit",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "India Summit",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Earth Summit",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Nature Summit",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "12",
+    "text": "Chapter 36 of Agenda 21 is devoted to the role of ___ for sustainable development.",
+    "options": [
+      {
+        "id": "a",
+        "text": "education",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "health",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "happiness",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "economic growth",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "13",
+    "text": "If children are to be happy in schools, it does not matter if their teachers are happy or not.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "14",
+    "text": "If formal educational institutions are to care for the whole person, experiences like ___ must be offered.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Extra-curricular activities",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Community learning",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Accessible counselling",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "All of the given",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "15",
+    "text": "Both ___ education and ___ education hold the same goal of increasing the wellbeing of the individual, the society, and the natural environment but that their starting points are opposite.",
+    "options": [
+      {
+        "id": "a",
+        "text": "natural, experiential",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "positive, experiential",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "natural, environmental",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "environmental, positive",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "16",
+    "text": "The ___ development thinking is based on the Gross National Happiness/GNH happiness index.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bhutanese",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Indian",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "American",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Australian",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "17",
+    "text": "In the ExConTra learning paradigm, acting is at the intersection of ___ and constructing.",
+    "options": [
+      {
+        "id": "a",
+        "text": "experiencing",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "experimenting",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "conceptualizing",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "reflecting",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "18",
+    "text": "Students often learn more about a given environmental problem by ____.",
+    "options": [
+      {
+        "id": "a",
+        "text": "receiving lectures from the teachers",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "rote-memorizing class notes",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "reading about it from secondary sources like books and the internet",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "wrestling with empirical data for themselves",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "19",
+    "text": "Happiness is associated with __.",
+    "options": [
+      {
+        "id": "a",
+        "text": "religion",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "money",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "health",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "all of the given",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "20",
+    "text": "Being present and attentive purposefully and non-judgmentally \u2018in the moment\u2019 is known as ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "mindfulness",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "consciousness",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "transcendence",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "autonomy",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "21",
+    "text": "Happy employees ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Create happy customers",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Have less work-life stress",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Are more creative",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "All of the above",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "22",
+    "text": "Happiness as a state of mind is dependent on how it is interpreted.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "23",
+    "text": "According to the ___, work is one of the most important factors that influence happiness.",
+    "options": [
+      {
+        "id": "a",
+        "text": "relatable measure of wellbeing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "test of happiness",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "sustainable index",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "relative index of happiness",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "24",
+    "text": "Abraham Maslow has given the ___ Hierarchy Theory.",
+    "options": [
+      {
+        "id": "a",
+        "text": "need",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "value",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "emotion",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "happiness",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "25",
+    "text": "___ sets expectations for how employees should behave and interact with one another as they perform their day-to-day responsibilities and contribute to the company\u2019s overall mission",
+    "options": [
+      {
+        "id": "a",
+        "text": "Work culture",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Work-life balance",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Work values",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Work-load",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "26",
+    "text": "People who feel unfulfilled at work are more likely to put effort into contributing toward company success.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "27",
+    "text": "____ is the best way to help employees achieve their goals.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Entitlement",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Empowerment",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ignorance",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Hand-holding",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "28",
+    "text": "___ at work is initiated by a pain trigger and an expression of suffering by the sufferer.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compassion",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Love",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Friendship",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Psychological safety",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "29",
+    "text": "Which of the following is not a component of emotional intelligence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "self-awareness",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "self-regulation",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "self-conflict",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "social awareness",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "30",
+    "text": "___ competence is the ability to collectively develop and implement innovative actions that further sustainability at the local level and further afield.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Collaboration",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Strategic",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Normative",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Integrated problem-solving",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "31",
+    "text": "The aim of sustainable organizations is to create ___ for the company shareholders, wider society and the environment.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Long-term value",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Immediate returns",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Psychological benefits",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Investment opportunities",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "32",
+    "text": "Sustainability is now commonly understood to encompass the ___ bottom-line approach.",
+    "options": [
+      {
+        "id": "a",
+        "text": "single",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "quadruple",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "double",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "triple",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "33",
+    "text": "A key aspect of sustainable organizations is that they are typically led by a governance model that values transparency and ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "accountability",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "autonomy",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "attentiveness",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "assertiveness",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "34",
+    "text": "Which of the following is an example of CSR?",
+    "options": [
+      {
+        "id": "a",
+        "text": "engaging in philanthropic endeavors",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "adopting humane employee practices",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "caring for the environment",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "all of the given",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "35",
+    "text": "Which of the following is a reason for companies to invest in CSR?",
+    "options": [
+      {
+        "id": "a",
+        "text": "reputation management",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "to sustain profitability",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "out of moral obligation",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "all of the given",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "36",
+    "text": "G in ESG stands for ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "governance",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "government",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "green",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "good",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "37",
+    "text": "___ is a sense of belonging in an environment where all feel welcomed, accepted, and respected.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inclusion",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Equality",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Diversity",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Equality",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "38",
+    "text": "Companies with diverse executive boards show a higher return on equity than those with homogenous boards.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "39",
+    "text": "Which of the following is a challenge for sustainable organizations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Balancing cost with sustainability",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Resistance to change",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Supply chain complexity",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "All of the above",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "40",
+    "text": "___ HRM refers to the HR practices anchored in the promotion, adoption, and implementation of environmentally sustainable practices which reflect in how the organization manages its people and utilizes their expertise.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Green",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Yellow",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "White",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the given",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "41",
+    "text": "Sustainable leaders ensure the delivery of results that meet ___ performance.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Social",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Economic",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Environmental",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "All of the given",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "42",
+    "text": "Eco-sensitive leadership, green leadership, and sustainability leadership are terms used in very different contexts with different meanings.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "43",
+    "text": "Which of the following terms is not used interchangeably to link sustainable practices with leadership and management?",
+    "options": [
+      {
+        "id": "a",
+        "text": "eco-reductive leadership",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "eco-sensitive leadership",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "green leadership",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "sustainable leadership",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "44",
+    "text": "Sustainability is viewed as a ___ which has close association with corporate governance.",
+    "options": [
+      {
+        "id": "a",
+        "text": "business strategy",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "moral imperative",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "forced responsibility",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "none of the given",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available.",
+    "table": [
+      [
+        "Geographic",
+        "D. Region/Cities"
+      ],
+      [
+        "Demographic",
+        "C. Age/Gender/Occupation/Income"
+      ],
+      [
+        "Psychographic",
+        "A. Activities/Interests/Opinions"
+      ],
+      [
+        "Behavioral",
+        "B. Occasions/Benefits/Usage Rate"
+      ]
+    ]
+  },
+  {
+    "id": "45",
+    "text": "Presencing refers to the combination of presence and ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sustainability",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Security",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Pretending",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Sensing",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "46",
+    "text": "By disclosing the bad news, as well as the good; sustainable leaders illustrate ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Open-mindedness",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Autonomy",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Resilience",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Transparency",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "47",
+    "text": "Networking is an important quality for sustainable leaders.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "48",
+    "text": "Extensive use of ___ is a critical element in the recruitment process for a sustainable leader.",
+    "options": [
+      {
+        "id": "a",
+        "text": "jargons",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "social media",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "symbols",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "references",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "49",
+    "text": "Environmentally friendly actions improve feelings of wellbeing for people in ____.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only rich countries",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Only poor countries",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Neither poor nor rich countries",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Both rich and poor countries",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "50",
+    "text": "The conscience and values of leaders are referred to as ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "inner voice",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "outer voice",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "surface voice",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "deep voice",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "51",
+    "text": "Good character is something that people look for in ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "employees",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "students",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "friends",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "all of their given",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "52",
+    "text": "Positive psychology looks for ___ in people.",
+    "options": [
+      {
+        "id": "a",
+        "text": "weaknesses of character",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "strengths of character",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "genetic defects",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "genetic strengths",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "53",
+    "text": "Seligman distinguishes three aspects of the concept of happiness: ___, commitment and meaning.",
+    "options": [
+      {
+        "id": "a",
+        "text": "pleasure",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "pain",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "conflict",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "wisdom",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "54",
+    "text": "Forgiveness comes under the virtue of ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "temperance",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "courage",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "transcendence",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "wisdom and knowledge",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "55",
+    "text": "The virtue of humanity consists of the following strengths, except ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "kindness",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "love",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "curiosity",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "emotional intelligence",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "56",
+    "text": "___ is not a happiness strength.",
+    "options": [
+      {
+        "id": "a",
+        "text": "jealousy",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "curiosity",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "love",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "zest",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "57",
+    "text": "Creativity and innovation occur at the level of ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "individual",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "team",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "organization",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "all of the given",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "58",
+    "text": "Philip Dennert\u2019s concept of a ___ consists of three interconnecting cogs.",
+    "options": [
+      {
+        "id": "a",
+        "text": "innovation roadblocks",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "creativity challenges",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "creative ecosystem",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "positive ecosystem",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "59",
+    "text": "The deep cognitive engagement in challenging work with the desire to find something new and characterized by facets like distorted time is known as a state of ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "flow",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "stream",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "eureka",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "unconsciousness",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "60",
+    "text": "Researcher Teresa Amabile (1988) sees creativity as a process with __ steps.",
+    "options": [
+      {
+        "id": "a",
+        "text": "5",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "2",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "7",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "3",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  }
+]

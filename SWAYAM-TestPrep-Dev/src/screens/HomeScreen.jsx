@@ -1,31 +1,33 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
-import assignmentData from '../data/assignment.json';
-import practiceData from '../data/practice.json';
-import mockData from '../data/mock.json';
+import { useNavigate, useParams } from 'react-router-dom';
+import { getSubject } from '../data/dataRegistry';
 
 export default function HomeScreen() {
+  const { subjectId } = useParams();
+  const subject = getSubject(subjectId);
+  const data = subject.data;
+
   const [activeMode, setActiveMode] = useState(null);
   const [completedModes, setCompletedModes] = useState({ assignment: false, practice: false, mock: false });
   const [isShuffled, setIsShuffled] = useState(() => {
-    return localStorage.getItem('isShuffled') === 'true';
+    return localStorage.getItem(`isShuffled_${subject.id}`) === 'true';
   });
   const navigate = useNavigate();
 
   const toggleShuffle = () => {
     const newVal = !isShuffled;
     setIsShuffled(newVal);
-    localStorage.setItem('isShuffled', newVal.toString());
+    localStorage.setItem(`isShuffled_${subject.id}`, newVal.toString());
   };
 
   useEffect(() => {
-    const checkCompletion = (mode, data) => {
+    const checkCompletion = (mode, modeData) => {
       try {
-        const saved = localStorage.getItem(`answers_${mode}`);
+        const saved = localStorage.getItem(`answers_${mode}_${subject.id}`);
         if (!saved) return false;
         const answers = JSON.parse(saved);
         const attemptedCount = Object.keys(answers).filter(k => answers[k].hasEvaluated).length;
-        const validQuestions = data.filter(q => q.options && q.options.length > 0 && q.text);
+        const validQuestions = modeData.filter(q => q.options && q.options.length > 0 && q.text);
         return attemptedCount >= validQuestions.length && validQuestions.length > 0;
       } catch (e) {
         return false;
@@ -33,11 +35,11 @@ export default function HomeScreen() {
     };
 
     setCompletedModes({
-      assignment: checkCompletion('assignment', assignmentData),
-      practice: checkCompletion('practice', practiceData),
-      mock: checkCompletion('mock', mockData)
+      assignment: checkCompletion('assignment', data.assignment),
+      practice: checkCompletion('practice', data.practice),
+      mock: checkCompletion('mock', data.mock)
     });
-  }, []);
+  }, [subject.id, data]);
 
   const getCardStyle = (mode) => {
     const isActive = activeMode === mode;
@@ -79,13 +81,13 @@ export default function HomeScreen() {
     <main className="flex flex-col relative w-full pt-16 pb-20 bg-surface min-h-screen">
       <div className="flex flex-col w-full pb-6 px-space-16">
         <div className="mb-space-16 pt-space-12 flex justify-between items-start">
-          <div>
-            <h2 className="font-headline-md text-headline-md text-on-surface">Retail Marketing Strategies</h2>
+          <div className="flex-1 pr-4">
+            <h2 className="font-headline-md text-headline-md text-on-surface">{subject.name}</h2>
             <p className="font-body-md text-body-md text-on-surface-variant mt-space-4">Select assessment mode</p>
           </div>
           <button 
             onClick={toggleShuffle}
-            className={`w-10 h-10 rounded-full flex items-center justify-center transition-colors ${isShuffled ? 'bg-primary text-on-primary shadow-sm' : 'bg-surface-container-high text-on-surface hover:bg-surface-container-highest'}`}
+            className={`w-10 h-10 rounded-full flex items-center justify-center transition-colors shrink-0 ${isShuffled ? 'bg-primary text-on-primary shadow-sm' : 'bg-surface-container-high text-on-surface hover:bg-surface-container-highest'}`}
             title="Toggle Global Shuffle"
           >
             <span className="material-symbols-outlined text-[22px]">shuffle</span>
@@ -151,7 +153,7 @@ export default function HomeScreen() {
         <div className="pt-space-24 mt-auto">
           <button 
             disabled={!activeMode}
-            onClick={() => activeMode && navigate('/practice', { state: { mode: activeMode } })}
+            onClick={() => activeMode && navigate(`/${subject.id}/practice`, { state: { mode: activeMode } })}
             className={`w-full h-touch-target-min rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-space-8 shadow-md transition-all ${getButtonStyle()}`}
           >
             <span>{activeMode && completedModes[activeMode] ? 'Review Assessment' : 'Begin Assessment'}</span>

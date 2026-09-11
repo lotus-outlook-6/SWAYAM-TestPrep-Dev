@@ -1,19 +1,18 @@
 import React, { useState, useEffect } from 'react';
-import { useNavigate, useLocation, useOutletContext } from 'react-router-dom';
-
-// We import all JSON data and dynamically select based on router state
-import assignmentData from '../data/assignment.json';
-import practiceData from '../data/practice.json';
-import mockData from '../data/mock.json';
+import { useNavigate, useLocation, useOutletContext, useParams } from 'react-router-dom';
+import { getSubject } from '../data/dataRegistry';
 
 export default function QuizScreen() {
   const navigate = useNavigate();
   const location = useLocation();
+  const { subjectId } = useParams();
+  const subject = getSubject(subjectId);
   const { toggleSidebar } = useOutletContext();
   const mode = location.state?.mode || 'practice';
+  const modeKey = `${mode}_${subject.id}`;
 
   const [currentIndex, setCurrentIndex] = useState(() => {
-    const saved = localStorage.getItem(`currentIndex_${mode}`);
+    const saved = localStorage.getItem(`currentIndex_${modeKey}`);
     return saved ? parseInt(saved, 10) : 0;
   });
   const [detailsOpen, setDetailsOpen] = useState(false);
@@ -24,27 +23,27 @@ export default function QuizScreen() {
   
   // Store all answers for state preservation
   const [answers, setAnswers] = useState(() => {
-    const saved = localStorage.getItem(`answers_${mode}`);
+    const saved = localStorage.getItem(`answers_${modeKey}`);
     return saved ? JSON.parse(saved) : {};
   });
 
   useEffect(() => {
-    localStorage.setItem(`answers_${mode}`, JSON.stringify(answers));
-  }, [answers, mode]);
+    localStorage.setItem(`answers_${modeKey}`, JSON.stringify(answers));
+  }, [answers, modeKey]);
 
   useEffect(() => {
-    localStorage.setItem(`currentIndex_${mode}`, currentIndex.toString());
-  }, [currentIndex, mode]);
+    localStorage.setItem(`currentIndex_${modeKey}`, currentIndex.toString());
+  }, [currentIndex, modeKey]);
   const [isFinished, setIsFinished] = useState(false);
 
   const [validQuestions, setValidQuestions] = useState(() => {
     let raw = [];
-    if (mode === 'assignment') raw = assignmentData;
-    else if (mode === 'mock') raw = mockData;
-    else raw = practiceData;
+    if (mode === 'assignment') raw = subject.data.assignment;
+    else if (mode === 'mock') raw = subject.data.mock;
+    else raw = subject.data.practice;
     
     let filtered = raw.filter(q => q.options && q.options.length > 0 && q.text);
-    if (localStorage.getItem('isShuffled') === 'true') {
+    if (localStorage.getItem(`isShuffled_${subject.id}`) === 'true') {
       filtered = [...filtered];
       for (let i = filtered.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
@@ -84,13 +83,16 @@ export default function QuizScreen() {
   
   // Initialize timer based on mode
   const [timeLeft, setTimeLeft] = useState(() => {
-    const saved = localStorage.getItem(`timeLeft_${mode}`);
-    return saved ? parseInt(saved, 10) : getInitialTime(mode);
+    if (mode !== 'mock') return 0;
+    const saved = localStorage.getItem(`timeLeft_${modeKey}`);
+    return saved ? parseInt(saved, 10) : 1800;
   });
 
   useEffect(() => {
-    localStorage.setItem(`timeLeft_${mode}`, timeLeft.toString());
-  }, [timeLeft, mode]);
+    if (mode === 'mock' && !isFinished) {
+      localStorage.setItem(`timeLeft_${modeKey}`, timeLeft.toString());
+    }
+  }, [timeLeft, modeKey, mode, isFinished]);
 
 
 
@@ -274,19 +276,17 @@ export default function QuizScreen() {
     <main className="flex flex-col relative w-full pt-16 bg-surface min-h-screen">
       {/* Top Header - Timer and Streak */}
       <header className="fixed top-0 w-full z-40 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
-        <div className="h-16 px-space-16 flex items-center justify-between">
-          <div className="flex items-center gap-space-12">
+        <div className="h-16 px-space-8 flex items-center justify-between">
+          <div className="flex items-center gap-space-8">
             <button 
-              aria-label="Open Subject Menu" 
-              onClick={toggleSidebar}
-              className="w-11 h-11 flex items-center justify-center rounded-lg text-on-surface hover:bg-surface-container-high transition-colors"
+              onClick={() => navigate(`/${subject.id}`)}
+              className="w-10 h-10 flex items-center justify-center rounded-lg text-on-surface hover:bg-surface-container-high transition-colors"
             >
-              <span className="material-symbols-outlined text-[24px]">menu</span>
+              <span className="material-symbols-outlined text-[24px]">arrow_back</span>
             </button>
             <div className="flex flex-col">
-              <h1 className="font-headline-sm text-[16px] sm:text-headline-sm text-on-surface truncate hidden sm:block">SWAYAM TestPrep Dev</h1>
-              <h1 className="font-headline-sm text-[16px] sm:text-headline-sm text-on-surface truncate sm:hidden">SWAYAM TPD</h1>
-              
+              <h1 className="font-headline-sm text-[16px] sm:text-headline-sm text-on-surface truncate hidden sm:block">{subject.name}</h1>
+              <h1 className="font-headline-sm text-[16px] sm:text-headline-sm text-on-surface truncate sm:hidden">{subject.id.toUpperCase()}</h1>
               <div className="flex items-center gap-1 mt-0.5 opacity-80">
                 <span className="material-symbols-outlined text-[12px] text-on-surface-variant">
                   {mode === 'assignment' ? 'assignment' : mode === 'mock' ? 'timer' : 'checklist'}

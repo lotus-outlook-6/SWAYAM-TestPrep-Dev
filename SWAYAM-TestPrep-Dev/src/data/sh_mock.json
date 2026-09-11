@@ -1,0 +1,4232 @@
+[
+  {
+    "id": "1",
+    "text": "According to Catherine O'Brien's definition, what is 'Sustainable Happiness'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The temporary joy derived from materialistic consumption.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Happiness that benefits individuals and communities without exploiting people, the environment, or future generations.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A state of well-being achieved solely through economic prosperity and self-sufficiency.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The enjoyment derived from a lifestyle of constant material expansion.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "2",
+    "text": "What is the key difference between Eudaimonic and Hedonic well-being?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eudaimonic well-being is about pleasure and enjoyment, while Hedonic well-being is about purpose and meaning.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Hedonic well-being is long-term and sustainable, while Eudaimonic well-being is temporary.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Eudaimonic well-being is derived from meaning and purpose, while Hedonic well-being is derived from pleasure and gratification.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Hedonic well-being involves serving others, while Eudaimonic well-being is focused on individual desires.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "3",
+    "text": "The Sustainable Happiness Model proposed by Lyubomirsky (and mentioned as Lumbeski in the notes) suggests that the largest portion of an individual's happiness is determined by what?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Life circumstances (10%)",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Intentional activities (30%)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A genetic 'set point' (60%)",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Collective well-being (40%)",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "4",
+    "text": "In the context of decision-making, what is the term for individuals who strive to make the absolute best choice among all possible options, often leading to regret?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Satisficers",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Maximizers",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Construalists",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Ruminators",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "5",
+    "text": "According to the lecture on Education for Sustainable Happiness, what is the core philosophy behind Catherine O'Brien's vision?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Economic prosperity is the primary driver of happiness and must be prioritized over ecological concerns.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Human well-being is inextricably linked to ecological health, and a sustainable world will inherently be a happier one.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Individual happiness is a private matter and has no connection to environmental or social issues.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The pursuit of a 'pleasant life' through hedonic experiences is the most effective path to sustainable happiness.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "6",
+    "text": "What is the primary difference in focus between traditional Environmental Education (E",
+    "options": [
+      {
+        "id": "a",
+        "text": "EE focuses on individual well-being, while sustainable happiness focuses on environmental conservation.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "EE starts with the environment, assuming human happiness will follow, while sustainable happiness starts with human well-being as the primary target.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "There is no difference; the terms are used interchangeably to mean the same thing.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "EE is a part of Agenda 21, while sustainable happiness is not related to any UN initiatives.",
+        "is_correct": false
+      },
+      {
+        "id": "e",
+        "text": "and the concept of sustainable happiness?",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "7",
+    "text": "The lecture on contemplative learning describes the 'Head, Heart, Hand' framework. What do these three components represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Theory, Practice, and Assessment",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Cognitive, Affective/Emotional, and Behavioral/Action-oriented domains",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Individual, Group, and Community learning",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Past, Present, and Future focus",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "8",
+    "text": "Why is contemplative learning considered a 'responsive pedagogy' for addressing the gaps in traditional education?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It focuses exclusively on academic content and examination success.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It integrates introspection and experiential learning to foster holistic development, purpose, and well-being.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It relies solely on teacher-centric instruction and rote memorization.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It prioritizes hedonic happiness and materialistic gains as the ultimate goal of education.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "9",
+    "text": "In the Sustainability Through Happiness Framework (STH",
+    "options": [
+      {
+        "id": "a",
+        "text": "To calculate the financial profit of a development project.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To assess the holistic benefits, both quantitative and qualitative, that contribute to residents' happiness.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To engage local residents in the project planning phase.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To create a list of all stakeholders who will profit from the project.",
+        "is_correct": false
+      },
+      {
+        "id": "f",
+        "text": ", what is the purpose of the 'Profit Inventory' stage?",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "10",
+    "text": "What are the three primary pillars of the Happy School Framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Academics, Sports, and Arts",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Technology, Infrastructure, and Funding",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "People, Process, and Place",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Rules, Regulations, and Discipline",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "11",
+    "text": "According to Maslow's Hierarchy of Needs as applied to the workplace, what level of need are employees seeking when they desire social inclusion and affiliation with groups?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Physiological Needs",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Safety Needs",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Belongingness Needs",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Esteem Needs",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "12",
+    "text": "What is the significance of 'Psychological Safety' in a work culture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It ensures the physical safety of the workplace from hazards.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It is a shared belief that the team is safe for interpersonal risk-taking without fear of negative consequences.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It refers to the financial security provided by the employer.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It is the process of providing psychological counseling to employees.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "13",
+    "text": "What are the two foundational components of emotional intelligence that form the basis for other EI skills?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Empathy and Compassion",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Self-Awareness and Self-Regulation",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Resilience and High-Quality Connections",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "IQ and Technical Skills",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "14",
+    "text": "What is the key difference between Eustress and Distress in the workplace?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eustress is long-term, while distress is short-term.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Eustress is a positive, motivating form of stress, while distress is a negative, overwhelming form.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Eustress only affects managers, while distress affects all employees.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Eustress is caused by external factors, while distress is caused by internal factors.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "15",
+    "text": "Which UNESCO sustainability competence is defined as the ability to understand and reflect on the underlying norms and values guiding one's actions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Systems Thinking Competence",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Anticipatory Competence",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Normative Competence",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Strategic Competence",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "16",
+    "text": "How does the lecture on sustainable organizations distinguish between Corporate Social Responsibility (CSR) and the broader concept of sustainability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "CSR is mandatory, while sustainability is voluntary.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "CSR focuses on giving back to society, while sustainability encompasses the entire business model and long-term viability.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Sustainability is only about environmental issues, while CSR covers social and economic issues.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "There is no difference; the terms are synonymous.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "17",
+    "text": "What is the primary role of the 'Social Pillar' in the framework of corporate sustainability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To ensure the company is profitable and economically viable.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To reduce the company's carbon footprint and manage waste.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To focus on the company's relationship with employees, customers, and communities, seeking stakeholder approval.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To comply with all government rules and regulations regarding business operations.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "18",
+    "text": "What is the fundamental philosophy behind waste management practices like 'reduce, reuse, recycle'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To increase organizational profits by selling waste materials.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To comply with the minimum legal requirements for waste disposal.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To mitigate environmental damage, conserve resources, and promote a circular economy.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To shift the responsibility of waste management to consumers.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "19",
+    "text": "How does Sustainable Human Resource Management (HRM) differ from traditional HRM, according to the lecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sustainable HRM focuses exclusively on profit maximization for the organization.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Sustainable HRM goes beyond profit, focusing on employee well-being and the long-term sustainability of human, social, and environmental resources.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Traditional HRM is more concerned with employee well-being than Sustainable HRM.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Sustainable HRM is only applicable to green technology companies.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "20",
+    "text": "What are the four fundamental pillars that define a resilient organization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Profit, Market Share, Technology, and Innovation",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Structurally sound, ideologically coherent, strategically grounded, and emotionally mature",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Green HRM, Employee Well-being, High Salaries, and Strong Leadership",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Customer Satisfaction, Supplier Relations, Government Compliance, and Public Image",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "21",
+    "text": "What is the primary purpose of the PERMA model developed by Martin Seligman?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To provide a framework for financial investment in sustainable companies.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To outline the steps for achieving work-life balance.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To provide a psychological framework for cultivating lasting happiness and fulfillment.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To list the core competencies of a sustainable leader.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "22",
+    "text": "According to the lecture on 'Transforming Self & Other', what are the three core principles successful leaders prioritize to avoid transformation fatigue?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Profit, Speed, and Control",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Human at the center, Technology at speed, and Innovation at scale",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Tradition, Hierarchy, and Stability",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Marketing, Sales, and Customer Service",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "23",
+    "text": "What is the significance of a leader viewing work as a 'Calling' for an altruistic goal?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It ensures the leader receives the highest possible salary and bonuses.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It transforms work into a meaningful, self-actualizing endeavor that fosters intrinsic motivation and spiritual growth.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It is a method for avoiding difficult tasks and responsibilities.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It focuses solely on achieving organizational profit targets.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "24",
+    "text": "According to Seligman and Peterson's virtues, which virtue includes character strengths like persistence, enthusiasm, and passion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wisdom and Knowledge",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Humanity",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Justice",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Courage",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "25",
+    "text": "In the 'Six P's Framework' for creativity, what is the significance of the 'Press' component?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It refers to the pressure to complete a project on time.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It represents the media coverage and public relations for a new product.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It refers to the situational and contextual factors, such as the end-user and market environment, that a creative solution must fit into.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It is the process of printing and manufacturing the final product.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "26",
+    "text": "What is the primary purpose of a 'Leadership from Within' strategy in an organization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To exclusively hire external candidates for leadership roles to bring in new ideas.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To reduce salary costs by promoting junior employees.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To foster loyalty and ensure future leaders are familiar with the organization's culture by promoting from the existing employee base.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To create a more hierarchical and rigid management structure.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "27",
+    "text": "How does the concept of 'nudging' leverage 'System 1 Thinking' to influence behavior?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By providing detailed reports and data for slow, deliberate analysis.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "By presenting information in a way that triggers an impulsive, automatic, and intuitive response.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "By forcing individuals to make a specific choice through legal mandates.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "By engaging individuals in long, reflective discussions to change their minds.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "28",
+    "text": "What is the primary goal of the '4 E approach' (Enable, Engage, Exemplify, Encourage) for behavioral change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To provide a framework for corporate financial auditing.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To outline the steps for developing new technology.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To provide a structured method to catalyze positive changes in habits and practices at multiple levels.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To list the core habits of a successful person.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "29",
+    "text": "Why is a sustainable curriculum described as being 'responsive and organic' in nature?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because it is rigid, unchanging, and based on historical texts.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Because it only uses materials made from organic matter.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Because it involves active learner engagement and happens in real-life contexts, adapting to needs and situations.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Because it is designed to be completed quickly and with minimal effort.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "30",
+    "text": "What 'missing link' in achieving the UN's Sustainable Development Goals (SDGs) are the Inner Development Goals (IDGs) designed to address?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The lack of financial investment from wealthy nations.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The absence of advanced technology to solve environmental problems.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "The lack of inner capacity, skills, and qualities within individuals to deal with complex global challenges.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "The failure of governments to create strict environmental laws.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "=== Mock Exam 2 ==="
+  },
+  {
+    "id": "1",
+    "text": "According to Catherine O'Brien's definition provided in the lecture, what is the core principle of 'Sustainable Happiness'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The maximization of individual pleasure and material wealth.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Happiness that benefits individuals and communities without exploiting people, the environment, or future generations.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A temporary state of joy achieved through self-sufficiency and isolation from global issues.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The economic prosperity of a community, measured by its GDP growth.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "2",
+    "text": "What is the primary definition of 'Psychological Safety' in a workplace context?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The physical security of the office building and its premises.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "An employee's confidence in their long-term job security.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A shared belief that the team is safe for interpersonal risk-taking without fear of negative consequences.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "The availability of mental health resources and counseling services for employees.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "3",
+    "text": "The lecture on emotional intelligence distinguishes between two types of stress. What is 'eustress'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A negative form of stress that is overwhelming and leads to burnout.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A positive form of stress that is beneficial, motivating, and enhances performance.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The stress experienced from interpersonal conflicts at work.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A chronic level of stress that is harmful to long-term health.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "4",
+    "text": "What is the primary aim of 'Environmental Sustainability Policies' within an organization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To maximize profit by using the cheapest available resources.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To ensure compliance with only the minimum legal requirements for pollution.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To focus exclusively on social equity and employee well-being.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To minimize the organization's negative impacts on the natural environment.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "5",
+    "text": "How does 'Sustainable Leadership' primarily differ from traditional leadership styles like autocratic or transformational leadership?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It focuses exclusively on achieving short-term financial targets.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It prioritizes the leader's individual authority and decision-making power.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It looks beyond immediate gains to focus on long-term impact and future viability.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It is only concerned with environmental issues and ignores social and economic factors.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "6",
+    "text": "The lecture on good health mentions several Indian government initiatives. The 'Swachh Bharat Abhiyan' campaign is primarily focused on which area of public well-being?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Providing affordable healthcare access to vulnerable populations.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Combating malnutrition across various demographics.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Promoting cleanliness and sanitation to improve public health.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Improving maternal and neonatal health outcomes.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "7",
+    "text": "According to Maslow's Need Hierarchy Theory as applied in the workplace, what forms the most basic, foundational level of employee needs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Esteem needs, such as social status and recognition.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Belongingness needs, such as social inclusion and networking.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Self-actualization needs, involving personal growth and purpose.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Physiological needs, such as a basic income for sustainable living.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "8",
+    "text": "What is the definition of 'Green Creativity'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The process of generating profit from environmental policies.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The generation of novel and practical ideas for eco-friendly products, processes, and services.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The artistic expression of nature and environmental themes.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The ability to think creatively only when in a natural environment.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "9",
+    "text": "The lecture on habits of mind defines 'Mindfulness' as the practice of what?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Constantly thinking about future goals and how to achieve them.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Analyzing past mistakes to avoid them in the future.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Being fully present in the current moment, observing thoughts and feelings without judgment.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Engaging in multiple tasks at once to increase productivity.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "10",
+    "text": "The 'Triple Bottom Line' framework for sustainable organizations is often referred to as the '3 P's'. What do these three P's stand for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Product, Price, and Placement",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Policy, Practice, and Performance",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "People, Planet, and Profit/Prosperity",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Power, Politics, and Persuasion",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "11",
+    "text": "What is the key distinction between eudaimonic and hedonic well-being?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eudaimonic well-being is temporary and based on material gain, while hedonic well-being is long-lasting and spiritual.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Eudaimonic well-being is derived from meaning and purpose, while hedonic well-being is derived from pleasure and enjoyment.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Eudaimonic well-being is a collective concept, while hedonic well-being is purely individual.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "There is no difference; the terms are used interchangeably to describe happiness.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "12",
+    "text": "The Happy Planet Index (HPI) measures sustainable well-being by combining life satisfaction, life expectancy, and equality. What fourth factor is this combination measured against?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A country's Gross Domestic Product (GDP).",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A country's military strength.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A country's level of technological innovation.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A country's ecological footprint.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "13",
+    "text": "In the context of Positive Education, why are schools sometimes referred to as 'living labs'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because they are primarily used for scientific experiments and research.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Because they are dynamic spaces where students actively practice and develop social and emotional behaviors through interaction.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Because they are equipped with the latest technology for virtual learning.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Because they focus exclusively on teaching environmental science and biology.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "14",
+    "text": "According to the Denier et al. (2020) framework, positive emotions enhance 'state-like resources' which then become 'enduring resources'. Which of the following is an example of an enduring resource?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A temporary feeling of joy after completing a task.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The physiological response of a faster heartbeat during an exciting project.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Increased commitment and engagement with the organization.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A momentary boost in motivation from a supervisor's praise.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "15",
+    "text": "The 'Social Pillar' of corporate sustainability primarily focuses on which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A company's efforts to reduce its carbon footprint and manage waste.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A company's profitability and compliance with financial regulations.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A company's relationship with its employees, customers, and communities, seeking stakeholder approval.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A company's investment in new technologies and innovation.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "16",
+    "text": "What is a major challenge associated with 'Supply Chain Complexity' when an organization tries to implement sustainable practices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Employees resisting the adoption of new green technologies.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The high initial cost of installing solar panels at a single factory.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ensuring consistent ethical and environmental standards across numerous suppliers in different countries with varying regulations.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A lack of interest from top management in sustainability initiatives.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "17",
+    "text": "In the quadrant model for 'Boundary Control' and well-being, which quadrant represents the ideal state for achieving a sustainable work-life balance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low Boundary Control & Low Well-being",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Low Boundary Control & High Well-being",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "High Boundary Control & Low Well-being",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "High Boundary Control & High Well-being",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "18",
+    "text": "What is the primary distinction between 'Career Growth' and 'Career Development' as discussed in the lecture on nurturing talent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Career growth refers to salary increases, while career development refers to promotions.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Career growth is the overarching journey towards a professional goal, while career development consists of the specific steps and learning experiences to get there.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Career growth is managed by the employee, while career development is managed by the organization.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "There is no difference; the terms are synonymous.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "19",
+    "text": "How does a 'pro-social nudge' differ from a 'pro-self nudge'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A pro-social nudge is mandatory, while a pro-self nudge is optional.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A pro-social nudge aims to increase the welfare of the community, while a pro-self nudge benefits the individual being nudged.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A pro-social nudge uses financial incentives, while a pro-self nudge uses emotional appeals.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A pro-social nudge is for adults, while a pro-self nudge is for children.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "20",
+    "text": "What is the primary aim of Sustainable Development Goal 4.7 (SDG 4.7), as highlighted in the lecture on Education for Sustainable Development (ES",
+    "options": [
+      {
+        "id": "a",
+        "text": "To ensure universal access to clean water and sanitation.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To achieve gender equality and empower all women and girls.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To ensure all learners acquire the knowledge and skills needed to promote sustainable development and global citizenship.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To build resilient infrastructure and promote inclusive and sustainable industrialization.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "21",
+    "text": "According to the lecture, how does the ESG framework differ from the earlier concept of Corporate Social Responsibility (CSR)?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ESG is voluntary, while CSR is mandatory.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "ESG focuses only on environmental factors, while CSR covers social issues.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "ESG is more tangible, data-driven, and integrated into core business strategy, whereas CSR was often a less structured contribution.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "ESG is a framework for non-profits, while CSR is for for-profit corporations.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "22",
+    "text": "A 'Culture of Well-being' in an organization is built by integrating well-being into three core areas. What are these three areas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Marketing, Sales, and Customer Service",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Profit, Revenue, and Shareholder Value",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Work design, Workforce support, and the Physical/Ecological workplace",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Technology, Infrastructure, and Data Security",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "23",
+    "text": "According to the research on happy and unhappy people, how do 'Satisficers' differ from 'Maximizers' in their decision-making and resulting well-being?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Satisficers make impulsive decisions and are often unhappy, while Maximizers are analytical and always happy with their choices.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Satisficers choose a 'good enough' option and experience less regret, while Maximizers strive for the absolute best choice, often leading to more regret.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Satisficers focus on maximizing benefits which leads to high well-being, while Maximizers are content with any option and have low well-being.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Satisficers are highly sensitive to social comparison, while Maximizers are unaffected by it.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "24",
+    "text": "The Sustainability Through Happiness Framework (STH",
+    "options": [
+      {
+        "id": "a",
+        "text": "Participant Engagement",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Profit Inventory",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Systems Planning",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Happiness Reasoning",
+        "is_correct": true
+      },
+      {
+        "id": "f",
+        "text": "is a five-stage model for community development. Which stage involves stakeholders visualizing happiness across seven specific life domains such as family, work, and health?",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "25",
+    "text": "UNESCO advocates for a set of core sustainability competencies. Which competence is defined as the ability to understand and reflect on the underlying norms and values guiding one's actions and to negotiate sustainability values?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Systems Thinking Competence",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Anticipatory Competence",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Normative Competence",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Strategic Competence",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "26",
+    "text": "The lecture on sustainable leadership describes a competency called 'Presencing'. What does this competency involve?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Being physically present at all important meetings and events.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Focusing only on present-day problems and ignoring future possibilities.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Combining intuition about future possibilities with an awareness of the current state to achieve one's highest future potential.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Presenting organizational successes to stakeholders in a compelling way.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "27",
+    "text": "The lecture on self-transformation discusses 'Metacognition' as a crucial method for change. What is the significance of this ability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The ability to communicate complex ideas to others effectively.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The ability to think about one's own thought processes, allowing for self-improvement by analyzing and refining cognitive patterns.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The physical ability to perform multiple tasks at once.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The emotional ability to feel empathy for others' situations.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "28",
+    "text": "The 'Six P's Framework' for creativity includes a component called 'Press'. What does the 'Press' component refer to in this context?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The pressure to meet deadlines and deliver results quickly.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The media and public relations strategy for a new product.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "The situational and contextual factors, such as the end-user and market environment, that influence a creative solution.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "The process of pressing or manufacturing a physical product.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "29",
+    "text": "The Four-Pillar Sustainability Model expands on the Triple Bottom Line by adding a distinct fourth pillar. What is this fourth pillar and what does it emphasize?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The 'Policy' pillar, which emphasizes government regulation and compliance.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The 'Human Factor' pillar, which emphasizes the critical role of human capital, well-being, and development.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The 'Technology' pillar, which emphasizes innovation and digital transformation.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The 'Global' pillar, which emphasizes international trade and partnerships.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "30",
+    "text": "The Inner Development Goals (IDGs) framework is organized into five dimensions to cultivate the inner skills needed for sustainable development. The skill of cultivating 'empathy and compassion' falls under which dimension?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Being (Relationship to Self)",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Thinking (Cognitive Skills)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Relating (Caring for Others and the World)",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Acting (Enabling Change)",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "=== Mock Exam 3 ==="
+  },
+  {
+    "id": "1",
+    "text": "According to the lecture, what is the definition of Sustainable Happiness as conceptualized by Catherine O'Brien?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Happiness derived solely from economic prosperity and material gain.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A temporary state of joy achieved through individualistic pursuits.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Happiness that contributes to individual, community, and global well-being without exploiting people, the environment, or future generations.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "The ability of a community to achieve self-sufficiency through industrial growth.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "2",
+    "text": "Which of the following best describes eudaimonic well-being as discussed in the lecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A temporary happiness derived from pleasure, enjoyment, and shopping.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A deeper, more enduring happiness derived from meaning, purpose, and contributing to something larger than oneself.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The state of well-being achieved by maximizing personal wealth and resource consumption.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A collective feeling of joy shared during a community festival or event.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "3",
+    "text": "According to the Sustainable Happiness Model (Lumbeski's Pie Chart), what percentage of an individual's happiness is determined by intentional activities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "10%",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "30%",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "60%",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "90%",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "4",
+    "text": "In the context of decision-making styles, how does the lecture differentiate between 'Satisficers' and 'Maximizers'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Satisficers strive for the absolute best choice and often experience regret, while Maximizers are happy with a 'good enough' option.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Satisficers are associated with unhappy people who over-analyze, while Maximizers are associated with happy people who make quick decisions.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Satisficers are happy people who choose a 'good enough' option, while Maximizers are unhappy people who strive for the absolute best choice and may experience more regret.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Both Satisficers and Maximizers are adaptive strategies used by happy people to achieve optimal outcomes.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "5",
+    "text": "According to Martin Seligman's three dimensions of happiness, which dimension is considered the highest and is marked by serving a cause larger than oneself?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The Pleasant Life",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The Engaged Life",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "The Meaningful Life",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "The Contemplative Life",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "6",
+    "text": "The meta-analysis by Waters et al. identified six pathways for positive education interventions. Which of the following is NOT one of those six pathways?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strength and Emotional Management",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Relationship and Coping",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Habits and Goals",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Financial Literacy and Career Planning",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "7",
+    "text": "What is the core idea behind the mindset of 'learning as a path, not a goal'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To focus solely on achieving the final career objective as quickly as possible.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To view learning as an ongoing process of growth, engaging with the present moment and seeing setbacks as lessons.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To prioritize academic grades and certifications over practical experience.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To believe that learning ends once a certain level of expertise is reached.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "8",
+    "text": "The lecture on the Happiness Curriculum identifies a core ethos for contemplative learning. What does this ethos primarily consist of?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Academic rigor, standardized testing, and content mastery.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Technological integration, digital literacy, and online collaboration.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Holism, well-being (ethical, value-oriented, sustainable), and mental health.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Competitive performance, individual achievement, and career placement.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "9",
+    "text": "What is the first stage of the Sustainability Through Happiness Framework (STH",
+    "options": [
+      {
+        "id": "a",
+        "text": "Participant Engagement",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Systems Planning",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Happiness Reasoning",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Profit Inventory",
+        "is_correct": false
+      },
+      {
+        "id": "f",
+        "text": "?",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "10",
+    "text": "The Happy School Framework is built on three primary pillars. What are they?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Technology, Curriculum, and Assessment",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "People, Process, and Place",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Funding, Administration, and Policy",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Academics, Sports, and Arts",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "11",
+    "text": "According to Maslow's Hierarchy of Needs as applied to the workplace, what need typically follows the fulfillment of basic physiological and safety needs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Self-Actualization Needs",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Esteem Needs",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Transcendental Needs",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Belongingness Needs",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "12",
+    "text": "The Denier et al. (2020) framework on positive emotions suggests that when state-like resources (cognitive, behavioral, emotional) are strengthened, what do they transform into?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Temporary emotional highs and lows.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Increased organizational profits.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "More sustainable, enduring resources like positive beliefs, creativity, and coping mechanisms.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A rigid set of unchangeable personality traits.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "13",
+    "text": "What is the definition of 'Psychological Safety' in a workplace context?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The physical security of the office building against external threats.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "An individual's perception that taking interpersonal risks will not lead to negative consequences for their career or well-being.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A guarantee of lifetime employment provided by the organization.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The availability of mental health professionals on-site.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "14",
+    "text": "What is the key difference between eustress and distress as described in the lecture on emotional intelligence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eustress is long-term, while distress is short-term.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Eustress is a positive form of stress that motivates, while distress is a negative form that is overwhelming.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Eustress only occurs outside the workplace, while distress is specific to job-related pressure.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Eustress affects physical health, while distress affects mental health.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "15",
+    "text": "Which of UNESCO's sustainability competencies is defined as the ability to understand and reflect on the underlying norms and values guiding one's actions and to negotiate sustainability values?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Systems Thinking Competence",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Anticipatory Competence",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Normative Competence",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Strategic Competence",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "16",
+    "text": "What are the three dimensions of performance measured by the 'Triple Bottom Line' framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Product, Price, and Promotion",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "People (social), Planet (environmental), and Profit/Prosperity (economic)",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Technology, Innovation, and Market Share",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Leadership, Governance, and Strategy",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "17",
+    "text": "What are the three components of the DEI parameters discussed in the context of corporate sustainability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Development, Engagement, and Innovation",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Dedication, Ethics, and Integrity",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Diversity, Equity, and Inclusion",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Direction, Empowerment, and Improvement",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "18",
+    "text": "What is the vital role of Employee Resource Groups (ERGs) in fostering diversity and inclusion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To organize company-wide social events and parties.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To handle payroll and compensation for diverse employees.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To support diverse employees by providing awareness, counseling, mentoring, and guidance.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To enforce disciplinary actions for non-compliance with diversity policies.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "19",
+    "text": "According to the lecture, how do Artificial Intelligence (AI) and data analytics contribute to sustainability in organizations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By creating more complex and difficult-to-manage supply chains.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "By predicting maintenance needs, tracking ESG metrics, and interpreting large datasets for insights.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "By increasing an organization's carbon footprint through high energy consumption.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "By replacing human workers, thereby reducing social sustainability.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "20",
+    "text": "The lecture on building resilient organizations identifies four pillars that are fundamental to their definition. What are these four pillars?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Profitability, Market Share, Technology, and Innovation",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Structurally sound, ideologically coherent, strategically grounded, and emotionally mature",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Hierarchical, Centralized, Risk-Averse, and Traditional",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Aggressive Marketing, Low Costs, Rapid Expansion, and High Sales",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "21",
+    "text": "How does sustainable leadership primarily differ from traditional leadership styles like transformational or autocratic approaches?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It focuses exclusively on maximizing short-term financial profits.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It ignores the needs of employees to focus on customer satisfaction.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It extends its vision beyond immediate gains to focus on long-term impact and balancing economic, social, and environmental objectives.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It relies on a strict, top-down command structure with no stakeholder input.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "22",
+    "text": "What is meant by 'Enlightened Self-Interest' as a competency of a sustainable leader?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prioritizing one's own career advancement above all else.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Focusing only on the financial interests of the organization's shareholders.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Valuing the interests of all stakeholders by considering their needs and well-being, not just individual or organizational gain.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Using knowledge and information for personal benefit and competitive advantage.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "23",
+    "text": "Martin Seligman's PERMA model provides a framework for sustainable happiness. What do the letters in PERMA stand for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Performance, Engagement, Resilience, Meaning, and Action",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Purpose, Emotion, Relationships, Mindfulness, and Accomplishment",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Positive Emotions, Engagement, Relationships, Meaning, and Accomplishment",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Passion, Empathy, Respect, Motivation, and Awareness",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "24",
+    "text": "What is 'peer mentoring' as described in the lecture on transformation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A formal process where senior executives mentor junior employees.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A system where employees are mentored by external consultants.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A process where colleagues or peers within an organization guide and support each other.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "An online platform that uses AI to provide career guidance.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "25",
+    "text": "In the context of self-transformation, what is a 'Calling'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A mandatory job assignment given by a superior.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A transcendental experience where one feels a deep passion towards work that often involves service to others.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The act of frequently changing careers to find a better salary.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A formal title or position within an organization's hierarchy.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "26",
+    "text": "According to Seligman and Peterson's classification of virtues and strengths, which virtue encompasses kindness, generosity, compassion, and love?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Justice",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Courage",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Temperance",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Humanity",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "27",
+    "text": "What is the second step in Amabel's 5-step process for creative problem-solving?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Problem Presentation",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Comparison of Relevant Information",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Determination of Novelty",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Validation of the Response",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "28",
+    "text": "What is the key distinction between 'Career Growth' and 'Career Development' as explained in the lecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Career Growth is about salary increases, while Career Development is about acquiring new job titles.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "They are interchangeable terms for the same process of advancing in a company.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Career Growth is the overall journey towards a professional goal, while Career Development consists of the specific steps and learning experiences to get there.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Career Growth is managed by the employee, while Career Development is managed by the organization.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "29",
+    "text": "What is the primary characteristic of a 'pro-social nudge'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is designed to benefit the individual being nudged by improving their personal well-being.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It uses coercion and restricts choice to force a specific behavior.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It aims to increase the welfare of the community or society by encouraging behaviors that benefit the collective.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It is a marketing technique focused solely on increasing product sales.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "30",
+    "text": "The lecture on Habits of Mind introduces the '4 E approach' for catalyzing behavioral change. What are the four 'E's?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Evolve, Educate, Empower, and Execute",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Enable, Engage, Exemplify, and Encourage",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Empathize, Envision, Experiment, and Evaluate",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Excel, Endure, Exceed, and Enjoy",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "=== Mock Exam 4 ==="
+  },
+  {
+    "id": "1",
+    "text": "According to Catherine O'Brien's definition, what is 'Sustainable Happiness'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A temporary state of joy derived from material consumption.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Happiness that contributes to well-being without exploiting people, the environment, or future generations.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The economic prosperity of an individual or community.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The absence of negative emotions and stress in daily life.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "2",
+    "text": "The Triple Bottom Line (TBL) framework is a fundamental concept in sustainability. What are its three core pillars, often referred to as the '3 P's'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Policy, Practice, and Performance",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Progress, Passion, and Power",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "People, Planet, and Profit/Prosperity",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Product, Process, and Partnership",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "3",
+    "text": "In the context of decision-making styles discussed in the lecture on Sustainable Happiness Theory, what is the term for individuals who choose an option that is 'good enough' rather than striving for the absolute best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maximizers",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Optimizers",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Satisficers",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Ruminators",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "4",
+    "text": "What is 'Psychological Safety' in a workplace context?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The physical security of the office building and its premises.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A shared belief that the team is safe for interpersonal risk-taking without fear of negative consequences.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The availability of mental health resources and counseling services for employees.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "An individual's ability to regulate their own emotions under pressure.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "5",
+    "text": "The lecture on Emotional Intelligence distinguishes between two types of stress. What is the term for a positive form of stress that is motivating and enhances performance?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Distress",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Eustress",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Chronic Stress",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Acute Stress",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "6",
+    "text": "What is the fundamental philosophy behind the waste management practices mentioned in the lecture on sustainability policies?",
+    "options": [
+      {
+        "id": "a",
+        "text": "'Waste to energy'",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "'Zero waste manufacturing'",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "'Cradle to grave'",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "'Reduce, reuse, and recycle'",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "7",
+    "text": "What is the definition of 'Green HRM' as presented in the lecture on building resilient organizations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "HR practices focused on hiring employees for the renewable energy sector.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "HR management that takes place in an office with many plants and green spaces.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "HR practices designed to promote sustainable resource use and environmental protection within an organization.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "The digitization of all HR functions to create a paperless, 'green' office.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "8",
+    "text": "What is meant by 'Enlightened Self-Interest' as a competency of sustainable leaders?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prioritizing personal career advancement through sustainable projects.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Valuing the interests of all stakeholders, not just individual or organizational gain.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Using knowledge of sustainability to gain a competitive market advantage.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Focusing on self-improvement and personal well-being above all else.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "9",
+    "text": "In the context of self-transformation, what is 'Active Acceptance'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Passively resigning to one's current situation without any desire for change.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Acknowledging and embracing one's current state as a necessary first step towards initiating change.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Accepting criticism from others without question.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Actively seeking approval and acceptance from peers and leaders.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "10",
+    "text": "What does the acronym ESG stand for in the context of corporate sustainability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Economic, Strategic, and Global",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Employee, Shareholder, and Governance",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Environmental, Social, and Governance",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Ethical, Sustainable, and Growth",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "11",
+    "text": "What is the key difference between Hedonic and Eudaimonic well-being as described in the lecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hedonic well-being is long-term, while eudaimonic well-being is temporary.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Hedonic well-being is derived from pleasure and enjoyment, while eudaimonic well-being is derived from meaning and purpose.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Hedonic well-being is focused on community, while eudaimonic well-being is individualistic.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Hedonic well-being is about physical health, while eudaimonic well-being is about mental health.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "12",
+    "text": "According to the Sustainable Happiness Model (Lumbeski's Pie Chart), what percentage of an individual's happiness is attributed to intentional activities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "10%",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "30%",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "60%",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "90%",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "13",
+    "text": "What is the core philosophy behind Catherine O'Brien's vision of sustainable happiness?",
+    "options": [
+      {
+        "id": "a",
+        "text": "That economic prosperity is the primary driver of happiness.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "That individual happiness is a purely psychological state independent of external factors.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "That human well-being is inextricably linked to ecological health.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "That happiness is best achieved through technological advancement and innovation.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "14",
+    "text": "What is 'Organizational Citizenship Behavior'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "An employee's legal obligation to be a good citizen outside of work.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The set of formal, documented responsibilities in an employee's job description.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Mandatory community service organized by the company.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Voluntary actions by employees that go beyond their formal job requirements to benefit the organization.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "15",
+    "text": "Which UNESCO sustainability competence is defined as the capacity to understand and evaluate multiple future possibilities and create a vision for the future?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Systems Thinking Competence",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Normative Competence",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Strategic Competence",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Anticipatory Competence",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "16",
+    "text": "The 'Social Pillar' of corporate sustainability primarily focuses on which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reducing the company's carbon footprint and water usage.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Maximizing shareholder profit through ethical means.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Gaining approval from all stakeholders, including employees and local communities, by ensuring their well-being.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Adhering strictly to all government rules and regulations.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "17",
+    "text": "How does sustainable leadership primarily differ from traditional leadership styles?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It focuses exclusively on environmental issues.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It is more autocratic and less democratic.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It is defined by its inherent long-term perspective and holistic approach.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It prioritizes short-term financial returns to fund long-term projects.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "18",
+    "text": "In the quadrant model for work-life balance, what does the ideal state of 'High Boundary Control & High Well-being' represent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Individuals who are inefficient but still happy.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Individuals who are efficient but experience low well-being.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Individuals who struggle with time management and have low well-being.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Individuals who effectively manage their time and attention, leading to high overall well-being.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "19",
+    "text": "How does nudging leverage the two systems of thinking described in behavioral economics?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It only targets System 2 (reflective) thinking by providing detailed data.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It bypasses both systems and appeals directly to emotions.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It primarily targets System 1 (impulsive) thinking but can provide cues for System 2 (reflective) deliberation.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It forces individuals to use System 2 thinking by making choices more complex.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "20",
+    "text": "What is the core concept of 'Flipped Learning' as a pedagogical approach?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Students teach the class while the teacher observes.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Traditional classroom instruction is reversed, with content delivery at home and interactive activities in class.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The curriculum is taught in reverse chronological order.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Assessment is done before the learning unit begins.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "21",
+    "text": "To build a 'Culture of Well-being,' into which three core areas must well-being be integrated according to the lecture on ESG?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Marketing, Sales, and Customer Service",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Finance, Legal, and Compliance",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Work design, workforce support, and the physical/ecological workplace",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Technology, Infrastructure, and Data Security",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "22",
+    "text": "According to Seligman's research, what are the three aspects of happiness that contribute to a fuller life?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wealth, Health, and Wisdom",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Pleasure, Commitment, and Meaning",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Optimism, Resilience, and Gratitude",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Past, Present, and Future",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "23",
+    "text": "The lecture on work culture discusses a shift from 'happiness at work' to 'sustainable workplace well-being.' What is the key distinction in this shift?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Well-being focuses only on physical health, while happiness is emotional.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Happiness is a long-term state, while well-being is temporary.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Well-being is a broader concept encompassing relationships, belonging, and meaning, not just momentary pleasure.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Happiness is an organizational goal, while well-being is an individual responsibility.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "24",
+    "text": "The lecture poses the question of whether education is a 'problem or a solution' regarding unsustainability. What fundamental change is required for education to be considered a solution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adding a single mandatory course on environmental science.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A profound re-evaluation and revision of the entire education system, practices, and curricula.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Increasing the use of technology in classrooms.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Focusing solely on vocational and skill-based training.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "25",
+    "text": "Contemplative learning is presented as a response to gaps in traditional education. What specific deficiency does it primarily aim to address?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The lack of focus on STEM subjects.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The neglect of student well-being, individuality, and the search for purpose.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Insufficient preparation for standardized testing.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The slow adoption of digital learning tools.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "26",
+    "text": "What is the key difference between 'career growth' and 'career development' as explained in the lecture on nurturing talent?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Career growth is about salary increases, while career development is about gaining new titles.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Career growth is the overall journey toward a professional goal, while career development comprises the specific steps taken to achieve it.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Career growth is managed by the employer, while career development is solely the employee's responsibility.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "There is no difference; the terms are used interchangeably.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "27",
+    "text": "According to UNESCO, what is required for genuine social transformation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Focusing only on economic growth to fund social programs.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Implementing short-term solutions to visible social problems.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Attacking the root causes of economic, social, and environmental problems, not just their symptoms.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Relying solely on technological innovation to solve societal issues.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "28",
+    "text": "What is the core focus of 'Sustainable HRM' that distinguishes it from traditional HRM?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It prioritizes minimizing HR department costs above all else.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It focuses exclusively on recruiting for 'green jobs'.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It goes beyond profit maximization to focus on the long-term sustainability of human, social, and environmental resources.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It replaces human interaction with automated, technology-driven processes.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "29",
+    "text": "The lecture on consumer trends states that sustainability initiatives build stronger trust, particularly with younger generations. Why is this the case according to the text?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because younger generations are less concerned with product quality.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Because they are more influenced by traditional advertising.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Because they are more inquisitive and value long-lasting, reliable, and environmentally friendly products.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Because they have more disposable income to spend on premium brands.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "30",
+    "text": "The Inner Development Goals (IDGs) framework consists of 5 dimensions. What are these five dimensions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Knowledge, Skills, Attitude, Values, and Ethics",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Economic, Social, Environmental, Political, and Cultural",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Being, Thinking, Relating, Collaborating, and Acting",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Individual, Team, Organization, Community, and Global",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "=== Mock Exam 5 ==="
+  },
+  {
+    "id": "1",
+    "text": "According to Catherine O'Brien's definition, what is 'Sustainable Happiness'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Happiness derived solely from economic prosperity and material gain.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A temporary state of joy achieved through individualistic pursuits.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Happiness that benefits individuals, communities, and the globe without exploiting people, the environment, or future generations.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "The ability to maintain a positive mood regardless of external circumstances.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "2",
+    "text": "What is the key difference between Hedonic and Eudaimonic well-being as described in the lecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hedonic is long-term and community-focused, while Eudaimonic is short-term and pleasure-based.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Hedonic is derived from pleasure and enjoyment, while Eudaimonic is derived from meaning, purpose, and contribution.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Hedonic well-being is about avoiding negative externalities, while Eudaimonic is about resource consumption.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "There is no difference; the terms are used interchangeably.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "3",
+    "text": "In the context of decision-making styles, what term is used to describe individuals who choose an option that is 'good enough' rather than striving for the absolute best?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maximizers",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Optimizers",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Satisficers",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Ruminators",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "4",
+    "text": "According to Maslow's Hierarchy of Needs as applied to the workplace, which need follows the fulfillment of physiological and safety needs?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Self-Actualization Needs",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Esteem Needs",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Transcendental Needs",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Belongingness Needs",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "5",
+    "text": "What is 'Psychological Safety' in a workplace context?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The physical security of the office building and its premises.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "An individual's perception that taking interpersonal risks will not lead to negative consequences.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A guarantee of lifetime employment provided by the organization.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The availability of mental health professionals on-site.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "6",
+    "text": "What are the three components of the 'Triple Bottom Line' framework for sustainable organizations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "People, Planet, and Profit/Prosperity",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Product, Price, and Placement",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "CSR, ESG, and Governance",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Innovation, Technology, and Marketing",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "7",
+    "text": "What is the primary focus of a leader practicing 'Enlightened Self-Interest'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maximizing personal bonuses and stock options.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Prioritizing the interests of all stakeholders, not just individual or organizational gain.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Achieving short-term profits to satisfy shareholders.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Gaining a competitive advantage by any means necessary.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "8",
+    "text": "What is the defining characteristic of a 'pro-social nudge'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is designed to benefit the individual being nudged.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It aims to increase the welfare of the community or society.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It uses coercion to force a specific choice.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It primarily benefits the company implementing the nudge.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "9",
+    "text": "What does ESG stand for in the context of corporate sustainability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Economic, Strategic, and Global",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Employee, Shareholder, and Governance",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Environmental, Social, and Governance",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Ethical, Sustainable, and Growth",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "10",
+    "text": "What are Inner Development Goals (IDGs) designed to address?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A framework for external corporate auditing.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The missing inner skills and qualities needed to achieve Sustainable Development Goals (SDGs).",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A replacement for the ESG framework in business.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A set of physical fitness targets for employee well-being.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "11",
+    "text": "According to the Sustainable Happiness Model (Lumbeski's Pie Chart), what percentage of an individual's happiness is determined by intentional activities?",
+    "options": [
+      {
+        "id": "a",
+        "text": "10%",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "30%",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "60%",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "90%",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "12",
+    "text": "Which of the following is NOT one of the nine domains of Bhutan's Gross National Happiness (GNH) index?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psychological Well-being",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Community Vitality",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Technological Advancement Rate",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Ecological Diversity and Resilience",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "13",
+    "text": "In the context of the Happiness Curriculum, what is the core ethos of contemplative learning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rote memorization and standardized testing.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Competitive individualism and academic ranking.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Holism, well-being, and mental health.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A focus solely on professional skill development.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "14",
+    "text": "The 'Happy School Framework' is built on three primary pillars. What are they?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Technology, Funding, and Curriculum",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "People, Process, and Place",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Academics, Sports, and Arts",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Governance, Parents, and Policy",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "15",
+    "text": "In the 'Workplace Happiness Matrix', which quadrant is characterized by high employee happiness and high employer contribution?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Optimist",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Frowning",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Neutral",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Grinning",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "16",
+    "text": "What is the primary role of Employee Resource Groups (ERGs) in fostering social sustainability within an organization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "To organize company-wide social events and parties.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To negotiate salary and benefits packages for employees.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To support diverse employees by providing awareness, mentoring, and guidance.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To manage the company's renewable energy initiatives.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "17",
+    "text": "The lecture describes a quadrant model for 'Boundary Control' and its relation to well-being. Which quadrant represents the ideal state?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Low Boundary Control & Low Well-being",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Low Boundary Control & High Well-being",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "High Boundary Control & Low Well-being",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "High Boundary Control & High Well-being",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "18",
+    "text": "The 'Six P's Framework' for creativity includes Product, Process, Persons, Partnership, Possibilities, and what other 'P'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Profit",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Planet",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Press (context)",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Purpose",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "19",
+    "text": "What is the primary focus of the 'Blue Economy'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "The technology sector's contribution to economic growth.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The sustainable use of ocean resources for economic growth and ecosystem health.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "The financial services industry and its role in sustainability.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "The reduction of 'blue-collar' jobs through automation.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "20",
+    "text": "According to the lecture, what are the two main aspects that define sustainable learning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Education that is expensive and learning that is exclusive.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Education that is traditional and learning that is passive.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Education that lasts and learning that is continuous, enduring, and proactive.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Education that is standardized and learning that is based on memorization.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "21",
+    "text": "How does the Four-Pillar Sustainability Model expand upon the traditional Triple Bottom Line (TBL) framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It replaces 'Planet' with 'Politics'.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It adds a distinct 'Human Factor' pillar, emphasizing human capital and well-being.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "It combines 'People' and 'Planet' into a single 'Socio-Ecological' pillar.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "It removes the 'Profit' pillar to focus solely on non-economic factors.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "22",
+    "text": "What are the five key priority action areas for Education for Sustainable Development (ES",
+    "options": [
+      {
+        "id": "a",
+        "text": "Technology, Finance, Infrastructure, Marketing, and Sales.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Reading, Writing, Arithmetic, Science, and History.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Advancing Policy, Transforming Learning Environments, Building Educator Capacities, Mobilizing Youth, and Accelerating Local Solutions.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Individual Happiness, Corporate Profit, Government Control, Military Strength, and Cultural Homogeneity.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "23",
+    "text": "The lecture contrasts Environmental Education (E",
+    "options": [
+      {
+        "id": "a",
+        "text": "EE focuses on urban development, while Sustainable Happiness focuses on rural conservation.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "EE starts with protecting the environment assuming human well-being will follow, while Sustainable Happiness prioritizes human well-being, making a healthy environment a prerequisite.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "EE is a 21st-century concept, while Sustainable Happiness originated in the 19th century.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "EE is primarily about economic policy, while Sustainable Happiness is about individual psychology with no environmental component.",
+        "is_correct": false
+      },
+      {
+        "id": "e",
+        "text": "with Sustainable Happiness. What is the fundamental shift in focus between the two concepts?",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "24",
+    "text": "What is the primary purpose of the five-stage 'Sustainability Through Happiness Framework' (STH",
+    "options": [
+      {
+        "id": "a",
+        "text": "To measure the carbon footprint of multinational corporations.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "To provide a structured methodology for communities to achieve sustainability by integrating happiness as a core consideration.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "To rank countries based on their Gross Domestic Product (GDP).",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "To design a curriculum focused solely on the academic study of positive psychology.",
+        "is_correct": false
+      },
+      {
+        "id": "f",
+        "text": "?",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "25",
+    "text": "The lecture discusses the Denier et al. (2020) framework for positive emotion at work. How do 'state-like resources' transform into 'enduring resources'?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Through increased financial compensation and bonuses.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "By eliminating all forms of workplace stress and challenges.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "When positive emotions and motivation are strengthened, leading to positive beliefs, creativity, commitment, and improved coping mechanisms.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "By focusing exclusively on individual tasks and minimizing social interaction.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "26",
+    "text": "According to the lecture, what is the strategic value of leveraging workplace diversity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It simplifies HR processes by creating a homogenous culture.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It primarily serves to meet government-mandated quotas without other benefits.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It leads to increased productivity, creativity, and higher financial returns by fusing diverse ideas and attracting top talent.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It reduces the need for international business operations.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "27",
+    "text": "How does 'Sustainable HRM' differ from traditional HRM practices, according to the lecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "It focuses exclusively on reducing employee salaries to increase profits.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "It prioritizes short-term productivity over long-term employee development.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "It goes beyond profit maximization to focus on employee well-being and the long-term sustainability of human, social, and environmental resources.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "It automates all HR functions, removing the human element from management.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "28",
+    "text": "The lecture describes a 'Pyramid Model of Competencies' for sustainable leaders. What is at the apex of this pyramid, representing the ultimate outcome?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Foundational Practices like ethical behavior.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Higher-Level Practices like self-management.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Key Performance Drivers like innovation.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Sustainability, reflecting brand reputation, customer satisfaction, and financial performance.",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "29",
+    "text": "How does a sustainable leader 'Embrace Creative Tension' to drive transformative change?",
+    "options": [
+      {
+        "id": "a",
+        "text": "By avoiding all forms of conflict and disagreement to maintain harmony.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "By viewing debates, arguments, or differing opinions as positive opportunities for generating better ideas and outcomes.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "By immediately dismissing any ideas that challenge the current strategy.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "By creating a high-pressure environment to force quick decisions.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "30",
+    "text": "According to the lecture, why does UNESCO argue that social transformation requires attacking the 'root causes' of problems rather than just their symptoms?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Because addressing symptoms is more expensive in the short term.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Because root causes are easier to identify and solve quickly.",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "To ensure that change is fundamental and addresses the unsustainable practices that historically created the issues.",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "To shift blame from current generations to past generations.",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  }
+]

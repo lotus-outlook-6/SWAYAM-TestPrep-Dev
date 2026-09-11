@@ -1,26 +1,35 @@
 import React, { useState } from 'react';
-import { Outlet, useNavigate, useLocation } from 'react-router-dom';
+import { Outlet, useNavigate, useLocation, useParams } from 'react-router-dom';
+import { subjects, getSubject } from '../data/dataRegistry';
 
 export default function MainLayout() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
   const [showResetPopup, setShowResetPopup] = useState(false);
   const location = useLocation();
   const navigate = useNavigate();
+  
+  // Extract subjectId from URL or fallback to rms
+  const pathParts = location.pathname.split('/');
+  const subjectId = (pathParts[1] && subjects[pathParts[1]]) ? pathParts[1] : 'rms';
+  
+  const currentSubject = getSubject(subjectId);
+  const isHomeOrPdf = location.pathname === `/${subjectId}` || location.pathname === `/${subjectId}/pdf`;
+  const isPractice = location.pathname === `/${subjectId}/practice`;
 
   const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
 
   const handleReset = () => {
-    localStorage.removeItem('answers_assignment');
-    localStorage.removeItem('currentIndex_assignment');
-    localStorage.removeItem('timeLeft_assignment');
-    localStorage.removeItem('answers_practice');
-    localStorage.removeItem('currentIndex_practice');
-    localStorage.removeItem('timeLeft_practice');
-    localStorage.removeItem('answers_mock');
-    localStorage.removeItem('currentIndex_mock');
-    localStorage.removeItem('timeLeft_mock');
-    localStorage.removeItem('isShuffled');
-    localStorage.removeItem('detailsAlwaysOpen');
+    localStorage.removeItem(`answers_assignment_${subjectId}`);
+    localStorage.removeItem(`currentIndex_assignment_${subjectId}`);
+    localStorage.removeItem(`timeLeft_assignment_${subjectId}`);
+    localStorage.removeItem(`answers_practice_${subjectId}`);
+    localStorage.removeItem(`currentIndex_practice_${subjectId}`);
+    localStorage.removeItem(`timeLeft_practice_${subjectId}`);
+    localStorage.removeItem(`answers_mock_${subjectId}`);
+    localStorage.removeItem(`currentIndex_mock_${subjectId}`);
+    localStorage.removeItem(`timeLeft_mock_${subjectId}`);
+    localStorage.removeItem(`isShuffled_${subjectId}`);
+    // Optional: Keep detailsAlwaysOpen global or subject specific. We'll keep global for now.
     window.location.reload();
   };
 
@@ -30,7 +39,7 @@ export default function MainLayout() {
       <header className="fixed top-0 w-full z-40 pt-safe bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]">
         <div className="h-16 px-space-16 flex items-center justify-between">
           <div className="flex items-center gap-space-12">
-            {location.pathname === '/' || location.pathname === '/pdf' ? (
+            {isHomeOrPdf ? (
               <button 
                 aria-label="Open Subject Menu" 
                 onClick={toggleSidebar}
@@ -47,10 +56,9 @@ export default function MainLayout() {
                 <span className="material-symbols-outlined text-[24px]">arrow_back</span>
               </button>
             )}
-            {/* Logo */}
-
+            
             <div className="flex flex-col">
-              {location.pathname === '/' ? (
+              {location.pathname === `/${subjectId}` ? (
                 <div className="flex items-center gap-space-8">
                   <h1 className="text-headline-sm font-headline-sm text-on-surface truncate">SWAYAM TestPrep Dev</h1>
                 </div>
@@ -61,7 +69,7 @@ export default function MainLayout() {
           </div>
           
           <div className="flex items-center gap-space-8">
-            {location.pathname === '/practice' && (
+            {isPractice && (
               <div className="flex items-center gap-space-4 px-space-8 py-space-4 rounded-full bg-surface-container text-on-surface tabular-nums">
                 <span className="material-symbols-outlined text-[16px] text-primary">timer</span>
                 <span className="font-medium inline-block min-w-[64px] text-center">15:00</span>
@@ -106,46 +114,38 @@ export default function MainLayout() {
           <div className="flex-1 overflow-y-auto px-space-12 py-space-16 flex flex-col gap-space-4">
             <span className="px-space-8 py-space-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Available Subjects</span>
             
-            <button 
-              onClick={() => { toggleSidebar(); navigate('/'); }}
-              className={`flex items-center justify-between px-space-12 py-space-12 rounded-xl transition-transform active:scale-[0.98] ${location.pathname === '/' ? 'bg-primary-fixed text-on-primary-fixed shadow-sm' : 'hover:bg-surface-container text-on-surface'}`}
-            >
-              <div className="flex items-center gap-space-12">
-                <div className={`w-10 h-10 rounded-lg flex items-center justify-center ${location.pathname === '/' ? 'bg-primary text-on-primary shadow-sm' : 'bg-surface-container-high text-on-surface-variant'}`}>
-                  <span className="material-symbols-outlined text-[22px]">storefront</span>
+            {Object.values(subjects).map((subject) => (
+              <button 
+                key={subject.id}
+                onClick={() => { toggleSidebar(); navigate(`/${subject.id}`); }}
+                className={`flex items-center justify-between px-space-12 py-space-12 rounded-xl transition-transform active:scale-[0.98] ${subjectId === subject.id ? 'bg-primary-fixed text-on-primary-fixed shadow-sm' : 'hover:bg-surface-container text-on-surface'}`}
+              >
+                <div className="flex items-center gap-space-12">
+                  <div className={`w-10 h-10 rounded-lg flex items-center justify-center ${subjectId === subject.id ? 'bg-primary text-on-primary shadow-sm' : 'bg-surface-container-high text-on-surface-variant'}`}>
+                    <span className="material-symbols-outlined text-[22px]">{subject.icon}</span>
+                  </div>
+                  <span className="font-headline-sm text-[16px] leading-tight text-left">{subject.name}</span>
                 </div>
-                <span className="font-headline-sm text-[16px] leading-tight text-left">Retail Marketing Strategies</span>
-              </div>
-            </button>
-            
-            <button 
-              className="flex items-center justify-between px-space-12 py-space-12 rounded-xl hover:bg-surface-container text-on-surface transition-colors"
-            >
-              <div className="flex items-center gap-space-12">
-                <div className="w-10 h-10 rounded-lg bg-surface-container-high text-on-surface-variant flex items-center justify-center">
-                  <span className="material-symbols-outlined text-[22px]">sentiment_satisfied</span>
-                </div>
-                <span className="font-label-lg text-label-lg text-on-surface text-left">Subject B</span>
-              </div>
-            </button>
+              </button>
+            ))}
 
             <div className="my-space-8 border-t border-outline-variant/30"></div>
           
             <button 
               onClick={() => {
-                if (location.pathname === '/') {
+                if (location.pathname === `/${subjectId}`) {
                   setShowResetPopup(true);
                   setIsSidebarOpen(false);
                 }
               }}
-              disabled={location.pathname !== '/'}
-              className={`flex items-center justify-between px-space-12 py-space-12 rounded-xl transition-colors ${location.pathname !== '/' ? 'opacity-40 cursor-not-allowed text-error' : 'hover:bg-error/10 text-error'}`}
+              disabled={location.pathname !== `/${subjectId}`}
+              className={`flex items-center justify-between px-space-12 py-space-12 rounded-xl transition-colors ${location.pathname !== `/${subjectId}` ? 'opacity-40 cursor-not-allowed text-error' : 'hover:bg-error/10 text-error'}`}
             >
               <div className="flex items-center gap-space-12">
                 <div className="w-10 h-10 rounded-lg flex items-center justify-center text-error">
                   <span className="material-symbols-outlined text-[22px]">restart_alt</span>
                 </div>
-                <span className="font-label-lg text-label-lg text-left">Reset Data</span>
+                <span className="font-label-lg text-label-lg text-left">Reset all data</span>
               </div>
             </button>
           </div>
@@ -160,21 +160,21 @@ export default function MainLayout() {
       </div>
       
       {/* Bottom Nav (visible on Home and PDF screen) */}
-      {location.pathname !== '/practice' && (
+      {!isPractice && (
         <nav className="fixed bottom-0 w-full z-40 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-1px_8px_rgba(0,0,0,0.04)]">
           <div className="h-16 px-space-8 flex justify-around items-center">
             <button 
-              onClick={() => navigate('/')}
-              className={`flex flex-col items-center justify-center gap-space-2 min-w-[56px] min-h-[44px] transition-colors ${location.pathname === '/' ? 'text-primary font-label-lg' : 'text-on-surface-variant'}`}
+              onClick={() => navigate(`/${subjectId}`)}
+              className={`flex flex-col items-center justify-center gap-space-2 min-w-[56px] min-h-[44px] transition-colors ${location.pathname === `/${subjectId}` ? 'text-primary font-label-lg' : 'text-on-surface-variant'}`}
             >
-              <span className="material-symbols-outlined text-[22px]" style={location.pathname === '/' ? {fontVariationSettings: "'FILL' 1"} : {}}>menu_book</span>
+              <span className="material-symbols-outlined text-[22px]" style={location.pathname === `/${subjectId}` ? {fontVariationSettings: "'FILL' 1"} : {}}>menu_book</span>
               <span className="font-label-sm text-label-sm mt-space-2">Practice</span>
             </button>
             <button 
-              onClick={() => navigate('/pdf')}
-              className={`flex flex-col items-center justify-center gap-space-2 min-w-[56px] min-h-[44px] transition-colors ${location.pathname === '/pdf' ? 'text-primary font-label-lg' : 'text-on-surface-variant'}`}
+              onClick={() => navigate(`/${subjectId}/pdf`)}
+              className={`flex flex-col items-center justify-center gap-space-2 min-w-[56px] min-h-[44px] transition-colors ${location.pathname === `/${subjectId}/pdf` ? 'text-primary font-label-lg' : 'text-on-surface-variant'}`}
             >
-              <span className="material-symbols-outlined text-[22px]" style={location.pathname === '/pdf' ? {fontVariationSettings: "'FILL' 1"} : {}}>description</span>
+              <span className="material-symbols-outlined text-[22px]" style={location.pathname === `/${subjectId}/pdf` ? {fontVariationSettings: "'FILL' 1"} : {}}>description</span>
               <span className="font-label-sm text-label-sm mt-space-2">PDF Notes</span>
             </button>
           </div>
@@ -188,7 +188,7 @@ export default function MainLayout() {
             <div className="w-12 h-12 rounded-full bg-error/10 text-error flex items-center justify-center">
               <span className="material-symbols-outlined text-[24px]">warning</span>
             </div>
-            <h3 className="font-title-lg text-on-surface">Do you want to reset all stats?</h3>
+            <h3 className="font-title-lg text-on-surface">Do you want to reset all data?</h3>
             <div className="flex gap-space-12 w-full mt-space-8">
               <button onClick={() => setShowResetPopup(false)} className="flex-1 py-space-12 rounded-full bg-surface-container text-on-surface font-label-lg hover:bg-surface-container-high transition-colors">
                 No
