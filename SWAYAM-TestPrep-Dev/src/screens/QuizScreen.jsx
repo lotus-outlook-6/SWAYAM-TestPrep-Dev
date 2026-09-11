@@ -83,16 +83,15 @@ export default function QuizScreen() {
   
   // Initialize timer based on mode
   const [timeLeft, setTimeLeft] = useState(() => {
-    if (mode !== 'mock') return 0;
     const saved = localStorage.getItem(`timeLeft_${modeKey}`);
-    return saved ? parseInt(saved, 10) : 1800;
+    return saved ? parseInt(saved, 10) : getInitialTime(mode);
   });
 
   useEffect(() => {
-    if (mode === 'mock' && !isFinished) {
+    if (!isFinished) {
       localStorage.setItem(`timeLeft_${modeKey}`, timeLeft.toString());
     }
-  }, [timeLeft, modeKey, mode, isFinished]);
+  }, [timeLeft, modeKey, isFinished]);
 
 
 
