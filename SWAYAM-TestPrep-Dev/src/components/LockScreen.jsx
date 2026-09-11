@@ -129,57 +129,54 @@ export default function LockScreen({ onUnlock }) {
     }
   }
 
-  const dynamicStyles = {
-    overlay: {
-      ...styles.overlay,
-      opacity: fadingOut ? 0 : 1,
-    }
-  };
-
   return (
-    <div style={dynamicStyles.overlay}>
-      <div style={styles.card}>
-        <div style={styles.header}>
-          <div style={styles.lockIcon}>
+    <div className={`fixed inset-0 z-[9999] flex items-center justify-center bg-black/40 backdrop-blur-md transition-opacity duration-500 ${fadingOut ? 'opacity-0' : 'opacity-100'}`}>
+      <div className="bg-surface-container-lowest rounded-3xl py-10 px-8 w-[90vw] max-w-[400px] shadow-2xl border border-outline-variant/30 flex flex-col gap-8 transition-colors duration-300">
+        <div className="flex flex-col items-center gap-3">
+          <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-2 transition-colors duration-300">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
               <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
             </svg>
           </div>
-          <h2 style={styles.title}>Secure Access</h2>
-          <p style={styles.subtitle}>
+          <h2 className="m-0 text-2xl font-headline-sm font-bold text-on-surface text-center tracking-tight transition-colors duration-300">Secure Access</h2>
+          <p className="m-0 text-[15px] font-body-md text-on-surface-variant text-center leading-relaxed transition-colors duration-300">
             Enter your 6-digit authentication code to continue.
           </p>
           {attempts >= 3 && (
-            <p style={styles.hint}>
+            <p className="m-0 text-sm font-body-sm text-on-surface-variant text-center italic -mt-1 transition-colors duration-300">
               Hint: Try finding it in SplitsBug Repository
             </p>
           )}
         </div>
 
-        <form onSubmit={handleSubmit} style={styles.form}>
-          <div style={styles.inputContainer}>
+        <form onSubmit={handleSubmit} className="flex flex-col gap-6">
+          <div className="flex justify-between gap-2 w-full">
             {code.map((digit, index) => (
               <input
                 key={index}
                 ref={(el) => (inputRefs.current[index] = el)}
                 type="text"
                 inputMode="numeric"
-                maxLength={2} // allow 2 so slice(-1) works if full
+                maxLength={2}
                 value={digit}
                 onChange={(e) => handleChange(index, e)}
                 onKeyDown={(e) => handleKeyDown(index, e)}
                 onFocus={(e) => e.target.select()}
                 onPaste={handlePaste}
-                style={styles.inputBox}
                 disabled={loading}
+                className="flex-1 min-w-0 h-14 text-2xl font-semibold text-center rounded-xl border-2 border-outline-variant/50 bg-surface text-on-surface focus:outline-none focus:border-primary transition-colors duration-200 disabled:opacity-50"
               />
             ))}
           </div>
           
-          {error && <div style={styles.error}>{error}</div>}
+          {error && <div className="text-error text-sm font-medium text-center bg-error/10 p-2 rounded-lg border border-error/20 transition-colors duration-300">{error}</div>}
           
-          <button type="submit" style={styles.button} disabled={loading || code.join("").length !== 6}>
+          <button 
+            type="submit" 
+            disabled={loading || code.join("").length !== 6}
+            className="w-full py-4 rounded-xl bg-primary text-on-primary text-base font-semibold cursor-pointer transition-all duration-200 shadow-md hover:shadow-lg hover:bg-primary/95 disabled:opacity-50"
+          >
             {loading ? "Verifying…" : "Unlock"}
           </button>
           
@@ -188,7 +185,7 @@ export default function LockScreen({ onUnlock }) {
               href="https://ig.me/m/lotus_proton_6" 
               target="_blank" 
               rel="noreferrer"
-              style={styles.helpLink}
+              className="text-center text-primary text-sm font-medium no-underline -mt-2 inline-block hover:underline transition-colors duration-300"
             >
               Ask developer for code?
             </a>
@@ -198,125 +195,3 @@ export default function LockScreen({ onUnlock }) {
     </div>
   );
 }
-
-const styles = {
-  overlay: {
-    position: "fixed",
-    inset: 0,
-    zIndex: 9999,
-    display: "flex",
-    alignItems: "center",
-    justifyContent: "center",
-    background: "rgba(10, 10, 12, 0.4)",
-    backdropFilter: "blur(8px)",
-    WebkitBackdropFilter: "blur(8px)",
-    transition: "opacity 0.5s ease",
-  },
-  card: {
-    background: "rgba(255, 255, 255, 1)",
-    borderRadius: "24px",
-    padding: "2.5rem 2rem",
-    width: "min(90vw, 400px)",
-    boxShadow: "0 25px 50px -12px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(0,0,0,0.05)",
-    display: "flex",
-    flexDirection: "column",
-    gap: "2rem",
-  },
-  header: {
-    display: "flex",
-    flexDirection: "column",
-    alignItems: "center",
-    gap: "0.75rem",
-  },
-  lockIcon: {
-    width: "48px",
-    height: "48px",
-    borderRadius: "50%",
-    background: "#ede9fe",
-    display: "flex",
-    alignItems: "center",
-    justifyContent: "center",
-    color: "#7c3aed",
-    marginBottom: "0.5rem",
-  },
-  title: {
-    margin: 0,
-    fontSize: "1.5rem",
-    fontWeight: 700,
-    color: "#111827",
-    textAlign: "center",
-    letterSpacing: "-0.025em",
-  },
-  subtitle: {
-    margin: 0,
-    fontSize: "0.95rem",
-    color: "#6b7280",
-    textAlign: "center",
-    lineHeight: 1.5,
-  },
-  hint: {
-    margin: 0,
-    fontSize: "0.85rem",
-    color: "#9ca3af",
-    textAlign: "center",
-    fontStyle: "italic",
-    marginTop: "-0.25rem",
-  },
-  form: {
-    display: "flex",
-    flexDirection: "column",
-    gap: "1.5rem",
-  },
-  inputContainer: {
-    display: "flex",
-    justifyContent: "space-between",
-    gap: "0.5rem",
-    width: "100%",
-  },
-  inputBox: {
-    flex: 1,
-    minWidth: "0",
-    height: "3.5rem",
-    fontSize: "1.5rem",
-    fontWeight: 600,
-    textAlign: "center",
-    borderRadius: "12px",
-    border: "2px solid #e5e7eb",
-    background: "#fff",
-    color: "#111827",
-    outline: "none",
-    transition: "all 0.2s ease",
-  },
-  button: {
-    width: "100%",
-    padding: "1rem",
-    borderRadius: "12px",
-    border: "none",
-    background: "#7c3aed",
-    color: "#fff",
-    fontSize: "1rem",
-    fontWeight: 600,
-    cursor: "pointer",
-    transition: "all 0.2s ease",
-    boxShadow: "0 4px 6px -1px rgba(124, 58, 237, 0.4), 0 2px 4px -1px rgba(124, 58, 237, 0.2)",
-  },
-  error: {
-    color: "#ef4444",
-    fontSize: "0.875rem",
-    fontWeight: 500,
-    textAlign: "center",
-    background: "#fef2f2",
-    padding: "0.5rem",
-    borderRadius: "8px",
-    border: "1px solid #fee2e2",
-  },
-  helpLink: {
-    textAlign: "center",
-    color: "#3b82f6",
-    fontSize: "0.9rem",
-    fontWeight: 500,
-    textDecoration: "none",
-    marginTop: "-0.5rem",
-    display: "inline-block",
-  },
-};

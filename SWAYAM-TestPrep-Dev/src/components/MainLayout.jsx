@@ -89,7 +89,7 @@ export default function MainLayout() {
         className={`fixed inset-0 z-50 flex ${isSidebarOpen ? '' : 'pointer-events-none'}`}
       >
         <div 
-          className={`fixed inset-0 bg-on-surface/40 backdrop-blur-sm transition-opacity duration-300 ${isSidebarOpen ? 'opacity-100' : 'opacity-0'}`} 
+          className={`fixed inset-0 bg-black/50 backdrop-blur-sm transition-opacity duration-300 ${isSidebarOpen ? 'opacity-100' : 'opacity-0'}`} 
           onClick={toggleSidebar}
         ></div>
         

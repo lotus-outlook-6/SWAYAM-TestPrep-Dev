@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate, useLocation, useOutletContext, useParams } from 'react-router-dom';
+import { getThemeForTime } from '../App';
 import { getSubject } from '../data/dataRegistry';
 
 export default function QuizScreen() {
@@ -26,7 +27,7 @@ export default function QuizScreen() {
   const [streak, setStreak] = useState(0);
   
   // Timer Animation Logic
-  const [isSpinning, setIsSpinning] = useState(true);
+  const [isSpinning, setIsSpinning] = useState(false);
   const handRef = useRef(null);
   const rotationRef = useRef(0);
   const targetRotationRef = useRef(720); // 2 rotations
@@ -35,13 +36,26 @@ export default function QuizScreen() {
   useEffect(() => {
     let lastTime = null;
     
+    const applySimulatedTheme = (deg) => {
+      const normalized = deg % 720;
+      let theme = 'amoled'; // 12 AM - 4 AM
+      if (normalized >= 120 && normalized < 450) theme = 'light'; // 4 AM - 3 PM
+      else if (normalized >= 450 && normalized < 540) theme = 'sepia'; // 3 PM - 6 PM
+      else if (normalized >= 540 && normalized < 720) theme = 'grey'; // 6 PM - 12 AM
+      
+      document.documentElement.setAttribute('data-theme', theme);
+    };
+
     if (isSpinning) {
+      document.documentElement.setAttribute('data-easter-egg', 'true');
+      
       const animate = (time) => {
         if (lastTime === null) lastTime = time;
         const delta = time - lastTime;
         lastTime = time;
         
         rotationRef.current += delta * 0.006;
+        applySimulatedTheme(rotationRef.current);
         
         if (rotationRef.current >= targetRotationRef.current) {
           rotationRef.current = targetRotationRef.current;
@@ -61,6 +75,9 @@ export default function QuizScreen() {
       };
       rafRef.current = requestAnimationFrame(animate);
     } else {
+      document.documentElement.removeAttribute('data-easter-egg');
+      document.documentElement.setAttribute('data-theme', getThemeForTime());
+      
       const mod = rotationRef.current % 360;
       let targetRot = rotationRef.current;
       if (mod > 0 && mod < 360) {
@@ -79,9 +96,22 @@ export default function QuizScreen() {
     };
   }, [isSpinning]);
 
+  // Clean up easter egg overrides if user navigates away mid-spin
+  useEffect(() => {
+    return () => {
+      document.documentElement.removeAttribute('data-easter-egg');
+      document.documentElement.setAttribute('data-theme', getThemeForTime());
+    };
+  }, []);
+
   const toggleSpinning = () => {
     setIsSpinning(prev => {
-       if (!prev) targetRotationRef.current = rotationRef.current + 720;
+       if (!prev) {
+           // Start a new 720deg cycle from current rotation
+           const currentMod = rotationRef.current % 360;
+           // Treat nearest snap position as the start of 12 AM (0 deg)
+           targetRotationRef.current = (rotationRef.current - currentMod) + 720;
+       }
        return !prev;
     });
   };
@@ -459,7 +489,7 @@ export default function QuizScreen() {
             {currentQuestion.options.map((option) => {
               const isSelected = selectedOptionId === option.id;
               
-              let optionStyle = "p-space-12 rounded-xl bg-surface-container-lowest shadow-sm border border-transparent";
+              let optionStyle = "p-space-12 rounded-xl bg-surface-container-lowest shadow-sm border border-outline-variant/30";
               let badgeStyle = "bg-surface-container text-on-surface font-semibold";
               let textStyle = "text-on-surface font-body-lg";
               

@@ -46,9 +46,9 @@ export default function HomeScreen() {
     const isCompleted = completedModes[mode];
     
     if (isCompleted) {
-      return isActive ? 'bg-[#e2f5ec]' : 'bg-surface-container-lowest border border-[#4caf50]';
+      return isActive ? 'bg-[#e2f5ec] border border-[#4caf50] dark:bg-[#e2f5ec]/20' : 'bg-surface-container-lowest border border-[#4caf50]';
     }
-    return isActive ? 'bg-primary-fixed/40' : 'bg-surface-container-lowest';
+    return isActive ? 'bg-primary-fixed/40 border border-primary/30' : 'bg-surface-container-lowest border border-outline-variant/30';
   };
 
   const getIconStyle = (mode) => {
