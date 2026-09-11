@@ -86,6 +86,16 @@ export default function LockScreen({ onUnlock }) {
 
     setLoading(true);
     setError("");
+
+    // Localhost-only bypass for testing
+    if (fullCode === "862026" && window.location.hostname === "localhost") {
+      setFadingOut(true);
+      setTimeout(() => {
+        onUnlock(true); // true indicates it was a bypass
+      }, 500);
+      return;
+    }
+
     try {
       // Force the "Verifying..." state to show for at least 2 seconds
       const [res] = await Promise.all([
@@ -112,6 +122,7 @@ export default function LockScreen({ onUnlock }) {
         inputRefs.current[0]?.focus();
       }
     } catch (err) {
+      setAttempts(a => a + 1);
       setError("Network error. Please try again.");
     } finally {
       setLoading(false);
@@ -247,9 +258,11 @@ const styles = {
     display: "flex",
     justifyContent: "space-between",
     gap: "0.5rem",
+    width: "100%",
   },
   inputBox: {
-    width: "3rem",
+    flex: 1,
+    minWidth: "0",
     height: "3.5rem",
     fontSize: "1.5rem",
     fontWeight: 600,

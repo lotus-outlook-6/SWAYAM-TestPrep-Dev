@@ -11,7 +11,7 @@ function App() {
   const timerRef = useRef(null);
 
   useEffect(() => {
-    if (locked) return; // nothing to schedule while locked
+    if (locked || window.__LOCAL_BYPASS) return; // skip if locked or locally bypassed
 
     function scheduleLock() {
       const msRemaining = getMsUntilLock();
@@ -66,7 +66,10 @@ function App() {
         </BrowserRouter>
       </div>
 
-      {locked && <LockScreen onUnlock={() => setLocked(false)} />}
+      {locked && <LockScreen onUnlock={(isBypass) => {
+        if (isBypass) window.__LOCAL_BYPASS = true;
+        setLocked(false);
+      }} />}
     </>
   );
 }
