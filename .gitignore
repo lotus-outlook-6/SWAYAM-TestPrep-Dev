@@ -30,6 +30,7 @@ yarn-error.log*
 # Python cache (if any)
 # Large PDF resources (excluded from repo)
 Sustainable Happiness/*.pdf
+!Sustainable Happiness/SH Week 1-8.pdf
 Retail Marketing Strategy/*.pdf
 !Retail Marketing Strategy/RMS Week 1-8.pdf
 
