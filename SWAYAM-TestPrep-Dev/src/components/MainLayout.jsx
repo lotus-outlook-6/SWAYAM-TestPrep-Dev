@@ -62,9 +62,9 @@ export default function MainLayout() {
           
           <div className="flex items-center gap-space-8">
             {location.pathname === '/practice' && (
-              <div className="flex items-center gap-space-4 px-space-8 py-space-4 rounded-full bg-surface-container text-on-surface font-tabular-nums text-tabular-nums">
+              <div className="flex items-center gap-space-4 px-space-8 py-space-4 rounded-full bg-surface-container text-on-surface tabular-nums">
                 <span className="material-symbols-outlined text-[16px] text-primary">timer</span>
-                <span className="font-medium">15:00</span>
+                <span className="font-medium inline-block min-w-[64px] text-center">15:00</span>
               </div>
             )}
           </div>

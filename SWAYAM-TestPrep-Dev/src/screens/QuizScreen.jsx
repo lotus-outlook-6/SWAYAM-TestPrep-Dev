@@ -156,6 +156,23 @@ export default function QuizScreen() {
     }
   };
 
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (isFinished || !currentQuestion) return;
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      
+      if (e.key === 'ArrowLeft') {
+        handleBack();
+      } else if (e.key === 'ArrowRight') {
+        handleNext();
+      }
+    };
+    
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  });
+
+
   if (!currentQuestion) {
     return (
       <main className="flex flex-col relative w-full pt-16 bg-surface min-h-screen items-center justify-center">
@@ -283,9 +300,9 @@ export default function QuizScreen() {
           
           <div className="flex items-center gap-space-8">
             {/* Timer */}
-            <div className="flex items-center justify-center gap-space-4 px-space-8 py-space-4 rounded-full bg-surface-container text-on-surface font-tabular-nums text-tabular-nums min-w-[96px]">
+            <div className="flex items-center justify-center gap-space-4 px-space-8 py-space-4 rounded-full bg-surface-container text-on-surface tabular-nums min-w-[96px]">
               <span className="material-symbols-outlined text-[16px] text-primary">timer</span>
-              <span className="font-medium">{formatTime(timeLeft)}</span>
+              <span className="font-medium inline-block min-w-[64px] text-center">{formatTime(timeLeft)}</span>
             </div>
           </div>
         </div>
@@ -314,10 +331,27 @@ export default function QuizScreen() {
             <div className="flex items-center justify-between gap-space-8">
               <span className="px-space-8 py-space-2 rounded bg-surface-container font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider">{getQuestionTag()}</span>
             </div>
-            <p className="font-question-stem text-question-stem text-on-surface">
+            <p className="font-question-stem text-question-stem text-on-surface whitespace-pre-wrap">
               <span className="font-bold mr-2 opacity-70">Q{currentQuestion.id}.</span>
               {currentQuestion.text}
             </p>
+            {currentQuestion.table && currentQuestion.table.length > 0 && (
+              <div className="mt-space-12 overflow-hidden rounded-xl border border-outline-variant/30">
+                <table className="w-full text-left border-collapse">
+                  <tbody>
+                    {currentQuestion.table.map((row, rowIndex) => (
+                      <tr key={rowIndex} className="border-b border-outline-variant/30 last:border-b-0">
+                        {row.map((cell, cellIndex) => (
+                          <td key={cellIndex} className={`p-space-12 ${cellIndex === 0 ? 'bg-surface-container-low font-semibold' : 'bg-surface-container-lowest'} border-r border-outline-variant/30 last:border-r-0 align-top`}>
+                            {cell}
+                          </td>
+                        ))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
           </div>
 
           {/* Options Section */}
