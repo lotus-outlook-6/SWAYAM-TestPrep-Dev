@@ -36,7 +36,7 @@ export const subjects = {
       { id: 'assignment', name: 'Assignment Week 1-6.pdf', path: '/pdfs/sh_assignment.pdf', size: '1.5 MB' },
       { id: 'practice', name: 'Practice Questions.pdf', path: '/pdfs/sh_practice.pdf', size: '1 MB' },
       { id: 'mock', name: 'Mock Exam.pdf', path: '/pdfs/sh_mock.pdf', size: '270 KB' },
-      { id: 'notes', name: 'Full Notes Week 1-8.pdf', path: '/pdfs/sh_notes.pdf', size: '170.2 MB' }
+      { id: 'notes', name: 'Full Notes Week 1-8.pdf', path: 'https://ig.me/m/lotus_proton_6', size: '170.2 MB', isExternal: true }
     ]
   }
 };

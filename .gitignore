@@ -45,3 +45,4 @@ __pycache__/
 # Antigravity IDE internal data (optional)
 .gemini/
 .DS_Store
+venv/

@@ -32,7 +32,14 @@ export default function PdfScreen() {
                       </span>
                     </div>
                   </div>
-                  <a href={pdf.path} download={pdf.name} aria-label={`Download ${pdf.name}`} className="h-10 px-space-16 rounded-xl bg-primary text-on-primary flex items-center gap-space-4 font-label-lg text-label-lg shadow-sm shrink-0 active:scale-95 transition-transform">
+                  <a 
+                    href={pdf.path} 
+                    download={pdf.isExternal ? undefined : pdf.name} 
+                    target={pdf.isExternal ? "_blank" : undefined}
+                    rel={pdf.isExternal ? "noreferrer" : undefined}
+                    aria-label={`Download ${pdf.name}`} 
+                    className="h-10 px-space-16 rounded-xl bg-primary text-on-primary flex items-center gap-space-4 font-label-lg text-label-lg shadow-sm shrink-0 active:scale-95 transition-transform"
+                  >
                     <span className="material-symbols-outlined text-[18px]">download</span>
                     <span className="">Download</span>
                   </a>
