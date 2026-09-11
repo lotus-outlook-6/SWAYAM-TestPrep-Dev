@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate, useLocation, useOutletContext, useParams } from 'react-router-dom';
 import { getSubject } from '../data/dataRegistry';
 
@@ -11,15 +11,80 @@ export default function QuizScreen() {
   const mode = location.state?.mode || 'practice';
   const modeKey = `${mode}_${subject.id}`;
 
+  const isShuffled = localStorage.getItem(`isShuffled_${subject.id}`) === 'true';
+  const shuffleKeySuffix = isShuffled ? '_shuffled' : '_unshuffled';
+
   const [currentIndex, setCurrentIndex] = useState(() => {
-    const saved = localStorage.getItem(`currentIndex_${modeKey}`);
+    const saved = localStorage.getItem(`currentIndex_${modeKey}${shuffleKeySuffix}`);
     return saved ? parseInt(saved, 10) : 0;
   });
+  
   const [detailsOpen, setDetailsOpen] = useState(false);
   const [detailsAlwaysOpen, setDetailsAlwaysOpen] = useState(() => {
     return localStorage.getItem('detailsAlwaysOpen') === 'true';
   });
   const [streak, setStreak] = useState(0);
+  
+  // Timer Animation Logic
+  const [isSpinning, setIsSpinning] = useState(true);
+  const handRef = useRef(null);
+  const rotationRef = useRef(0);
+  const targetRotationRef = useRef(720); // 2 rotations
+  const rafRef = useRef(null);
+
+  useEffect(() => {
+    let lastTime = null;
+    
+    if (isSpinning) {
+      const animate = (time) => {
+        if (lastTime === null) lastTime = time;
+        const delta = time - lastTime;
+        lastTime = time;
+        
+        rotationRef.current += delta * 0.006;
+        
+        if (rotationRef.current >= targetRotationRef.current) {
+          rotationRef.current = targetRotationRef.current;
+          if (handRef.current) {
+            handRef.current.style.transition = 'none';
+            handRef.current.style.transform = `rotate(${rotationRef.current}deg)`;
+          }
+          setIsSpinning(false);
+          return;
+        }
+
+        if (handRef.current) {
+          handRef.current.style.transition = 'none';
+          handRef.current.style.transform = `rotate(${rotationRef.current}deg)`;
+        }
+        rafRef.current = requestAnimationFrame(animate);
+      };
+      rafRef.current = requestAnimationFrame(animate);
+    } else {
+      const mod = rotationRef.current % 360;
+      let targetRot = rotationRef.current;
+      if (mod > 0 && mod < 360) {
+          if (mod < 180) targetRot -= mod;
+          else targetRot += (360 - mod);
+      }
+      rotationRef.current = targetRot;
+      if (handRef.current) {
+        handRef.current.style.transition = 'transform 0.4s cubic-bezier(0.4, 0, 0.2, 1)';
+        handRef.current.style.transform = `rotate(${targetRot}deg)`;
+      }
+    }
+    
+    return () => {
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+    };
+  }, [isSpinning]);
+
+  const toggleSpinning = () => {
+    setIsSpinning(prev => {
+       if (!prev) targetRotationRef.current = rotationRef.current + 720;
+       return !prev;
+    });
+  };
   
   // Store all answers for state preservation
   const [answers, setAnswers] = useState(() => {
@@ -32,8 +97,8 @@ export default function QuizScreen() {
   }, [answers, modeKey]);
 
   useEffect(() => {
-    localStorage.setItem(`currentIndex_${modeKey}`, currentIndex.toString());
-  }, [currentIndex, modeKey]);
+    localStorage.setItem(`currentIndex_${modeKey}${shuffleKeySuffix}`, currentIndex.toString());
+  }, [currentIndex, modeKey, shuffleKeySuffix]);
   const [isFinished, setIsFinished] = useState(false);
 
   const [validQuestions, setValidQuestions] = useState(() => {
@@ -43,13 +108,35 @@ export default function QuizScreen() {
     else raw = subject.data.practice;
     
     let filtered = raw.filter(q => q.options && q.options.length > 0 && q.text);
-    if (localStorage.getItem(`isShuffled_${subject.id}`) === 'true') {
+    
+    if (isShuffled) {
+      const savedOrder = localStorage.getItem(`shuffledOrder_${modeKey}`);
+      if (savedOrder) {
+        try {
+          const orderIds = JSON.parse(savedOrder);
+          const orderedQuestions = [];
+          for (const id of orderIds) {
+            const q = filtered.find(f => f.id === id);
+            if (q) orderedQuestions.push(q);
+          }
+          // If all valid questions are present in the saved order, return it
+          if (orderedQuestions.length === filtered.length) {
+            return orderedQuestions;
+          }
+        } catch (e) {
+          console.error("Failed to parse saved shuffled order", e);
+        }
+      }
+      
+      // Generate new shuffle and save
       filtered = [...filtered];
       for (let i = filtered.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [filtered[i], filtered[j]] = [filtered[j], filtered[i]];
       }
+      localStorage.setItem(`shuffledOrder_${modeKey}`, JSON.stringify(filtered.map(q => q.id)));
     }
+    
     return filtered;
   });
 
@@ -231,8 +318,8 @@ export default function QuizScreen() {
                   return (
                     <div key={key} className="p-space-16 rounded-xl bg-surface-container-lowest shadow-sm border border-outline-variant/30 flex flex-col gap-space-12">
                       <div className="flex items-start gap-space-8">
-                        <div className="w-6 h-6 rounded bg-error/10 text-error flex items-center justify-center font-label-sm font-bold shrink-0 mt-1">
-                          <span className="material-symbols-outlined text-[14px]">close</span>
+                        <div className="h-6 px-2 min-w-[24px] rounded bg-error/10 text-error flex items-center justify-center font-label-sm font-bold shrink-0 mt-0.5">
+                          Q{q.id}
                         </div>
                         <span className="font-label-lg text-on-surface leading-snug">{q.text}</span>
                       </div>
@@ -299,8 +386,22 @@ export default function QuizScreen() {
           
           <div className="flex items-center gap-space-8">
             {/* Timer */}
-            <div className="flex items-center justify-center gap-space-4 px-space-8 py-space-4 rounded-full bg-surface-container text-on-surface tabular-nums min-w-[96px]">
-              <span className="material-symbols-outlined text-[16px] text-primary">timer</span>
+            <div 
+              className="flex items-center justify-center gap-space-4 px-space-8 py-space-4 rounded-full bg-surface-container text-on-surface tabular-nums min-w-[96px] cursor-pointer hover:bg-surface-container-high transition-colors"
+              onClick={toggleSpinning}
+              title="Toggle Timer Animation"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-primary shrink-0">
+                <circle cx="12" cy="14" r="8" />
+                <path d="M10 2h4" />
+                <path d="M12 2v4" />
+                <path d="M18.3 8.7l1.4-1.4" />
+                <line 
+                  ref={handRef}
+                  x1="12" y1="14" x2="12" y2="9" 
+                  style={{ transformOrigin: "12px 14px" }} 
+                />
+              </svg>
               <span className="font-medium inline-block min-w-[64px] text-center">{formatTime(timeLeft)}</span>
             </div>
           </div>

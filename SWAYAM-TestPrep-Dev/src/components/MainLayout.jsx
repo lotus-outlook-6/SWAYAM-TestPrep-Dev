@@ -19,17 +19,19 @@ export default function MainLayout() {
   const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
 
   const handleReset = () => {
-    localStorage.removeItem(`answers_assignment_${subjectId}`);
-    localStorage.removeItem(`currentIndex_assignment_${subjectId}`);
-    localStorage.removeItem(`timeLeft_assignment_${subjectId}`);
-    localStorage.removeItem(`answers_practice_${subjectId}`);
-    localStorage.removeItem(`currentIndex_practice_${subjectId}`);
-    localStorage.removeItem(`timeLeft_practice_${subjectId}`);
-    localStorage.removeItem(`answers_mock_${subjectId}`);
-    localStorage.removeItem(`currentIndex_mock_${subjectId}`);
-    localStorage.removeItem(`timeLeft_mock_${subjectId}`);
+    ['assignment', 'practice', 'mock'].forEach(mode => {
+      localStorage.removeItem(`answers_${mode}_${subjectId}`);
+      localStorage.removeItem(`timeLeft_${mode}_${subjectId}`);
+      
+      // Clear all possible currentIndex keys
+      localStorage.removeItem(`currentIndex_${mode}_${subjectId}`);
+      localStorage.removeItem(`currentIndex_${mode}_${subjectId}_shuffled`);
+      localStorage.removeItem(`currentIndex_${mode}_${subjectId}_unshuffled`);
+      
+      // Clear saved shuffle orders
+      localStorage.removeItem(`shuffledOrder_${mode}_${subjectId}`);
+    });
     localStorage.removeItem(`isShuffled_${subjectId}`);
-    // Optional: Keep detailsAlwaysOpen global or subject specific. We'll keep global for now.
     window.location.reload();
   };
 
