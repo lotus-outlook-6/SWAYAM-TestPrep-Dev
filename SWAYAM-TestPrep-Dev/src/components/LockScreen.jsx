@@ -150,6 +150,11 @@ export default function LockScreen({ onUnlock }) {
           <p style={styles.subtitle}>
             Enter your 6-digit authentication code to continue.
           </p>
+          {attempts >= 3 && (
+            <p style={styles.hint}>
+              Hint: Try finding it in SplitsBug Repository
+            </p>
+          )}
         </div>
 
         <form onSubmit={handleSubmit} style={styles.form}>
@@ -248,6 +253,14 @@ const styles = {
     color: "#6b7280",
     textAlign: "center",
     lineHeight: 1.5,
+  },
+  hint: {
+    margin: 0,
+    fontSize: "0.85rem",
+    color: "#9ca3af",
+    textAlign: "center",
+    fontStyle: "italic",
+    marginTop: "-0.25rem",
   },
   form: {
     display: "flex",
