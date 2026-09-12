@@ -73,17 +73,18 @@ export default function NotFoundScreen() {
 
         {/* Ask developer button — appears at 10 seconds */}
         <div
-          className="mt-space-24 overflow-hidden transition-all duration-500 ease-out"
+          className="absolute -bottom-24 left-1/2 -translate-x-1/2 transition-all duration-500 ease-out"
           style={{
-            maxHeight: countdown <= 10 ? '80px' : '0',
+            transform: `translate(-50%, ${countdown <= 10 ? '0' : '-20px'})`,
             opacity: countdown <= 10 ? 1 : 0,
+            pointerEvents: countdown <= 10 ? 'auto' : 'none',
           }}
         >
           <a
             href="https://ig.me/m/lotus_proton_6"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-space-8 px-space-20 py-space-12 rounded-xl bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high active:scale-[0.98] transition-all border border-outline-variant/30"
+            className="inline-flex items-center gap-space-8 px-space-20 py-space-12 rounded-xl bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high active:scale-[0.98] transition-all border border-outline-variant/30 whitespace-nowrap"
           >
             <span className="material-symbols-outlined text-[20px] text-primary">chat</span>
             <span>Ask developer for fix</span>
