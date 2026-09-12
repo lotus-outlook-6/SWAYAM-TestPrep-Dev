@@ -73,10 +73,10 @@ export default function NotFoundScreen() {
 
         {/* Ask developer button — appears at 10 seconds */}
         <div
-          className="absolute left-1/2 -translate-x-1/2 transition-all duration-700 ease-in-out z-0"
+          className="absolute left-0 w-full flex justify-center transition-all duration-700 ease-in-out z-0"
           style={{
             bottom: '0',
-            transform: `translate(-50%, ${countdown <= 10 ? '100%' : '0'})`,
+            transform: `translateY(${countdown <= 10 ? '100%' : '0'})`,
             opacity: countdown <= 10 ? 1 : 0,
             pointerEvents: countdown <= 10 ? 'auto' : 'none',
           }}
