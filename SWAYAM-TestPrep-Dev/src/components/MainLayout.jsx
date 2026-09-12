@@ -14,7 +14,7 @@ export default function MainLayout() {
   
   const currentSubject = getSubject(subjectId);
   const isHomeOrPdf = location.pathname === `/${subjectId}` || location.pathname === `/${subjectId}/pdf`;
-  const isPractice = location.pathname === `/${subjectId}/practice`;
+  const isPractice = location.pathname === `/${subjectId}/assessment`;
 
   const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
 

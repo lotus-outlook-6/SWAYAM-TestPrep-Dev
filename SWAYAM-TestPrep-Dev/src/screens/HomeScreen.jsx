@@ -153,7 +153,7 @@ export default function HomeScreen() {
         <div className="pt-space-24 mt-auto">
           <button 
             disabled={!activeMode}
-            onClick={() => activeMode && navigate(`/${subject.id}/practice`, { state: { mode: activeMode } })}
+            onClick={() => activeMode && navigate(`/${subject.id}/assessment`, { state: { mode: activeMode } })}
             className={`w-full h-touch-target-min rounded-xl font-label-lg text-label-lg flex items-center justify-center gap-space-8 shadow-md transition-all ${getButtonStyle()}`}
           >
             <span>{activeMode && completedModes[activeMode] ? 'Review Assessment' : 'Begin Assessment'}</span>

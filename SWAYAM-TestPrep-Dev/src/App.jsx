@@ -6,6 +6,11 @@ import QuizScreen from './screens/QuizScreen';
 import PdfScreen from './screens/PdfScreen';
 import NotFoundScreen from './screens/NotFoundScreen';
 import LockScreen, { getIsUnlocked, getMsUntilLock, clearUnlocked } from './components/LockScreen';
+
+// Capture the initial URL path at page load time (before any React routing).
+// This resets on every full page reload (including refresh).
+const initialPath = window.location.pathname;
+
 export function getThemeForTime(date = new Date()) {
   const hour = date.getHours();
   if (hour >= 4 && hour < 15) return 'light';
@@ -77,11 +82,17 @@ function App() {
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<Navigate to="/rms" replace />} />
-            <Route element={<MainLayout />}>
-              <Route path="/:subjectId" element={<HomeScreen />} />
-              <Route path="/:subjectId/practice" element={<QuizScreen />} />
-              <Route path="/:subjectId/pdf" element={<PdfScreen />} />
-            </Route>
+            {/* Only mount app routes if the page was loaded from the bare domain.
+                If someone refreshes on /rms, /sh, /rms/assessment etc.,
+                initialPath won't be "/" so these routes won't exist —
+                everything falls through to the catch-all NotFoundScreen. */}
+            {initialPath === '/' && (
+              <Route element={<MainLayout />}>
+                <Route path="/:subjectId" element={<HomeScreen />} />
+                <Route path="/:subjectId/assessment" element={<QuizScreen />} />
+                <Route path="/:subjectId/pdf" element={<PdfScreen />} />
+              </Route>
+            )}
             <Route path="*" element={<NotFoundScreen />} />
           </Routes>
         </BrowserRouter>
