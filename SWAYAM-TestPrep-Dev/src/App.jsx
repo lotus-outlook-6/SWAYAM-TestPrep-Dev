@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { Analytics } from '@vercel/analytics/react';
 import MainLayout from './components/MainLayout';
 import HomeScreen from './screens/HomeScreen';
 import QuizScreen from './screens/QuizScreen';
@@ -102,6 +103,7 @@ function App() {
         if (isBypass) window.__LOCAL_BYPASS = true;
         setLocked(false);
       }} />}
+      <Analytics />
     </>
   );
 }
