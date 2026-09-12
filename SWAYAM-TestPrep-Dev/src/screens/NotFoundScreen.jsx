@@ -15,10 +15,10 @@ export default function NotFoundScreen() {
 
   return (
     <main className="flex flex-col items-center justify-center min-h-screen bg-surface select-none px-space-24">
-      <div className="flex flex-col items-center text-center max-w-md">
+      <div className="relative flex flex-col items-center text-center max-w-md pb-space-32">
         {/* 404 number */}
         <h1
-          className="font-display-lg text-[120px] sm:text-[160px] font-black leading-none tracking-tighter mb-space-8"
+          className="font-display-lg text-[120px] sm:text-[160px] font-black leading-none tracking-tighter mb-space-8 relative z-10"
           style={{
             background: 'linear-gradient(135deg, var(--color-primary), var(--color-tertiary), var(--color-secondary))',
             backgroundSize: '200% 200%',
@@ -32,17 +32,17 @@ export default function NotFoundScreen() {
         </h1>
 
         {/* Title */}
-        <h2 className="font-headline-md text-[22px] sm:text-[26px] text-on-surface mb-space-8 leading-tight">
+        <h2 className="font-headline-md text-[22px] sm:text-[26px] text-on-surface mb-space-8 leading-tight relative z-10">
           Page Not Found
         </h2>
 
         {/* Subtitle */}
-        <p className="font-body-md text-on-surface-variant mb-space-24 leading-relaxed max-w-[320px]">
+        <p className="font-body-md text-on-surface-variant mb-space-24 leading-relaxed max-w-[320px] relative z-10">
           The page you're looking for doesn't exist or has been moved.
         </p>
 
         {/* Auto-redirect countdown */}
-        <div className="flex items-center gap-space-12">
+        <div className="flex items-center gap-space-12 relative z-10 mb-space-24">
           <div className="relative w-10 h-10">
             <svg viewBox="0 0 36 36" className="w-full h-full -rotate-90">
               <circle
@@ -73,9 +73,10 @@ export default function NotFoundScreen() {
 
         {/* Ask developer button — appears at 10 seconds */}
         <div
-          className="absolute -bottom-24 left-1/2 -translate-x-1/2 transition-all duration-500 ease-out"
+          className="absolute left-1/2 -translate-x-1/2 transition-all duration-700 ease-in-out z-0"
           style={{
-            transform: `translate(-50%, ${countdown <= 10 ? '0' : '-20px'})`,
+            bottom: '0',
+            transform: `translate(-50%, ${countdown <= 10 ? '100%' : '0'})`,
             opacity: countdown <= 10 ? 1 : 0,
             pointerEvents: countdown <= 10 ? 'auto' : 'none',
           }}
