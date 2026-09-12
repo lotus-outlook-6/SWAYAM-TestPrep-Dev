@@ -495,12 +495,12 @@ export default function QuizScreen() {
               
               if (hasEvaluated) {
                 if (option.is_correct) {
-                  optionStyle = "p-space-12 rounded-xl bg-secondary-fixed/20 shadow-[0_0_0_2px_#006c4a,0_4px_12px_rgba(0,108,74,0.12)] border border-transparent";
+                  optionStyle = "p-space-12 rounded-xl bg-secondary-fixed/20 shadow-[0_0_0_2px_var(--color-secondary),0_4px_12px_rgba(104,219,169,0.15)] border border-transparent";
                   badgeStyle = "bg-secondary text-on-secondary font-bold";
                   textStyle = "text-on-secondary-fixed font-semibold";
                 } else if (isSelected && !option.is_correct) {
                   // User selected this, and it's wrong (just red border and red text, no cross icon as per instructions)
-                  optionStyle = "p-space-12 rounded-xl bg-error-container/10 shadow-[0_0_0_2px_#ba1a1a,0_4px_12px_rgba(186,26,26,0.12)] border border-transparent";
+                  optionStyle = "p-space-12 rounded-xl bg-error-container/10 shadow-[0_0_0_2px_var(--color-error),0_4px_12px_rgba(255,180,171,0.15)] border border-transparent";
                   badgeStyle = "bg-error text-on-error font-bold";
                   textStyle = "text-error font-semibold";
                 }

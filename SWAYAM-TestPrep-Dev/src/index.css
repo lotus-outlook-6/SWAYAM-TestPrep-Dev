@@ -122,23 +122,31 @@ html[data-theme="sepia"] {
 }
 
 html[data-theme="grey"] {
-  --color-surface: #0f0f0f;
-  --color-background: #0f0f0f;
-  --color-surface-container-lowest: #1c1c1c;
-  --color-surface-container-low: #262626;
-  --color-surface-container: #333333;
-  --color-surface-container-high: #404040;
-  --color-surface-container-highest: #4d4d4d;
+  --color-surface: #1a1a1e;
+  --color-background: #1a1a1e;
+  --color-surface-container-lowest: #252529;
+  --color-surface-container-low: #2e2e33;
+  --color-surface-container: #3a3a3f;
+  --color-surface-container-high: #454549;
+  --color-surface-container-highest: #515155;
   --color-on-surface: #f1f1f1;
   --color-on-surface-variant: #aaaaaa;
   --color-on-background: #f1f1f1;
-  --color-outline-variant: #4d4d4d;
+  --color-outline-variant: #515155;
   --color-outline: #888888;
   --color-primary: #7c6afa;
+  --color-primary-container: #5a4fcf;
+  --color-on-primary-container: #e2dfff;
   --color-secondary: #68dba9;
-  --color-secondary-fixed: #85f8c4;
+  --color-secondary-fixed: #1a3d2d;
+  --color-secondary-fixed-dim: #68dba9;
+  --color-on-secondary-fixed: #68dba9;
+  --color-secondary-container: #1a3d2d;
+  --color-on-secondary-container: #68dba9;
   --color-tertiary: #ff899a;
   --color-error: #ffb4ab;
+  --color-error-container: #3d1518;
+  --color-on-error-container: #ffb4ab;
 }
 
 html[data-theme="amoled"] {
@@ -155,10 +163,18 @@ html[data-theme="amoled"] {
   --color-outline-variant: #383838;
   --color-outline: #666666;
   --color-primary: #7c6afa;
+  --color-primary-container: #5a4fcf;
+  --color-on-primary-container: #e2dfff;
   --color-secondary: #68dba9;
-  --color-secondary-fixed: #85f8c4;
+  --color-secondary-fixed: #143326;
+  --color-secondary-fixed-dim: #68dba9;
+  --color-on-secondary-fixed: #68dba9;
+  --color-secondary-container: #143326;
+  --color-on-secondary-container: #68dba9;
   --color-tertiary: #ff899a;
   --color-error: #ffb4ab;
+  --color-error-container: #3d1518;
+  --color-on-error-container: #ffb4ab;
 }
 
 ::-webkit-scrollbar {
