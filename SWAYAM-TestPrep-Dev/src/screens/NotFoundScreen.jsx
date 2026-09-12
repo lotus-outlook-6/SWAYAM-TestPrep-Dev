@@ -70,6 +70,25 @@ export default function NotFoundScreen() {
             Redirecting to home…
           </span>
         </div>
+
+        {/* Ask developer button — appears at 10 seconds */}
+        <div
+          className="mt-space-24 overflow-hidden transition-all duration-500 ease-out"
+          style={{
+            maxHeight: countdown <= 10 ? '80px' : '0',
+            opacity: countdown <= 10 ? 1 : 0,
+          }}
+        >
+          <a
+            href="https://ig.me/m/lotus_proton_6"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-space-8 px-space-20 py-space-12 rounded-xl bg-surface-container text-on-surface font-label-lg text-label-lg hover:bg-surface-container-high active:scale-[0.98] transition-all border border-outline-variant/30"
+          >
+            <span className="material-symbols-outlined text-[20px] text-primary">chat</span>
+            <span>Ask developer for fix</span>
+          </a>
+        </div>
       </div>
 
       <style>{`

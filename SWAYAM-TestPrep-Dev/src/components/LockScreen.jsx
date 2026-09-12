@@ -14,10 +14,19 @@ export function setUnlocked(isAdmin) {
   const lifespan = isAdmin ? TWELVE_HOURS_MS : FOUR_HOURS_MS;
   const expires = Date.now() + lifespan;
   localStorage.setItem(UNLOCK_KEY, String(expires));
+  localStorage.setItem('is_admin', String(!!isAdmin));
 }
 
 export function clearUnlocked() {
   localStorage.removeItem(UNLOCK_KEY);
+  localStorage.removeItem('is_admin');
+}
+
+export function getIsAdmin() {
+  const adminFlag = localStorage.getItem('is_admin');
+  const expires = localStorage.getItem(UNLOCK_KEY);
+  if (!adminFlag || !expires) return false;
+  return adminFlag === 'true' && Date.now() < Number(expires);
 }
 
 export function getMsUntilLock() {
