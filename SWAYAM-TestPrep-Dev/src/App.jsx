@@ -121,8 +121,6 @@ function App() {
       }} />}
       <SpeedInsights />
       <Analytics />
-      <SpeedInsights />
-      <Analytics />
     </>
   );
 }
