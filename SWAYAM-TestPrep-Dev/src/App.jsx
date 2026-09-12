@@ -4,6 +4,7 @@ import MainLayout from './components/MainLayout';
 import HomeScreen from './screens/HomeScreen';
 import QuizScreen from './screens/QuizScreen';
 import PdfScreen from './screens/PdfScreen';
+import NotFoundScreen from './screens/NotFoundScreen';
 import LockScreen, { getIsUnlocked, getMsUntilLock, clearUnlocked } from './components/LockScreen';
 export function getThemeForTime(date = new Date()) {
   const hour = date.getHours();
@@ -81,6 +82,7 @@ function App() {
               <Route path="/:subjectId/practice" element={<QuizScreen />} />
               <Route path="/:subjectId/pdf" element={<PdfScreen />} />
             </Route>
+            <Route path="*" element={<NotFoundScreen />} />
           </Routes>
         </BrowserRouter>
       </div>

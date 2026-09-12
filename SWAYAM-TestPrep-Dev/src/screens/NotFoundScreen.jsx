@@ -1,0 +1,83 @@
+import React, { useState, useEffect } from 'react';
+
+export default function NotFoundScreen() {
+  const [countdown, setCountdown] = useState(25);
+
+  // Auto-redirect countdown — navigates to the bare domain
+  useEffect(() => {
+    if (countdown <= 0) {
+      window.location.href = '/';
+      return;
+    }
+    const timer = setTimeout(() => setCountdown(c => c - 1), 1000);
+    return () => clearTimeout(timer);
+  }, [countdown]);
+
+  return (
+    <main className="flex flex-col items-center justify-center min-h-screen bg-surface select-none px-space-24">
+      <div className="flex flex-col items-center text-center max-w-md">
+        {/* 404 number */}
+        <h1
+          className="font-display-lg text-[120px] sm:text-[160px] font-black leading-none tracking-tighter mb-space-8"
+          style={{
+            background: 'linear-gradient(135deg, var(--color-primary), var(--color-tertiary), var(--color-secondary))',
+            backgroundSize: '200% 200%',
+            WebkitBackgroundClip: 'text',
+            WebkitTextFillColor: 'transparent',
+            backgroundClip: 'text',
+            animation: 'gradientShift 4s ease infinite',
+          }}
+        >
+          404
+        </h1>
+
+        {/* Title */}
+        <h2 className="font-headline-md text-[22px] sm:text-[26px] text-on-surface mb-space-8 leading-tight">
+          Page Not Found
+        </h2>
+
+        {/* Subtitle */}
+        <p className="font-body-md text-on-surface-variant mb-space-24 leading-relaxed max-w-[320px]">
+          The page you're looking for doesn't exist or has been moved.
+        </p>
+
+        {/* Auto-redirect countdown */}
+        <div className="flex items-center gap-space-12">
+          <div className="relative w-10 h-10">
+            <svg viewBox="0 0 36 36" className="w-full h-full -rotate-90">
+              <circle
+                cx="18" cy="18" r="15.5"
+                fill="none"
+                stroke="var(--color-outline-variant)"
+                strokeWidth="2"
+                opacity="0.3"
+              />
+              <circle
+                cx="18" cy="18" r="15.5"
+                fill="none"
+                stroke="var(--color-primary)"
+                strokeWidth="2.5"
+                strokeDasharray={`${(countdown / 25) * 97.4} 97.4`}
+                strokeLinecap="round"
+                style={{ transition: 'stroke-dasharray 1s linear' }}
+              />
+            </svg>
+            <span className="absolute inset-0 flex items-center justify-center font-label-lg text-[13px] text-primary font-bold tabular-nums">
+              {countdown}
+            </span>
+          </div>
+          <span className="font-body-md text-on-surface-variant">
+            Redirecting to home…
+          </span>
+        </div>
+      </div>
+
+      <style>{`
+        @keyframes gradientShift {
+          0%, 100% { background-position: 0% 50%; }
+          50% { background-position: 100% 50%; }
+        }
+      `}</style>
+    </main>
+  );
+}

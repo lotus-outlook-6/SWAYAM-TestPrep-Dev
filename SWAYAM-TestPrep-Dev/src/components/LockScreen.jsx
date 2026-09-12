@@ -89,6 +89,7 @@ export default function LockScreen({ onUnlock }) {
 
     // Localhost-only bypass for testing
     if (fullCode === "862026" && window.location.hostname === "localhost") {
+      document.activeElement?.blur();
       setFadingOut(true);
       setTimeout(() => {
         onUnlock(true); // true indicates it was a bypass
@@ -111,6 +112,7 @@ export default function LockScreen({ onUnlock }) {
 
       if (res.ok && data.valid) {
         setUnlocked(data.admin);
+        document.activeElement?.blur();
         setFadingOut(true);
         setTimeout(() => {
           onUnlock();
