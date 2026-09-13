@@ -360,6 +360,128 @@ WEEK 6
    c. 7
    d. 3
 
+WEEK 7
+=================================================================
+
+61. Sustainable wellbeing caters to __ needs.
+   a. human
+   b. societal
+   c. environmental
+   d. all of the given
+
+62. On the outer level, sustainable happiness is about happiness that is ___.
+   a. good for others but not for the self
+   b. egoistic
+   c. eco-friendly
+   d. none of the given
+
+63. Subjective wellbeing often encompasses a set of assessments that measure ___.
+   a. life satisfaction
+   b. cognitive distortion
+   c. behavioral difficulties
+   d. social conformity
+
+64. Wellbeing is not merely personal.
+   a. True
+   b. False
+
+65. Hedonic wellbeing comes with the built-in limitation of hedonic ___.
+   a. capacity
+   b. cycle
+   c. treadmill
+   d. space
+
+66. In the HDLV approach, wellbeing on each dimension of ___ can be either hedonic or eudaimonic, or both.
+   a. pain
+   b. pleasure
+   c. subjective wellbeing
+   d. need satisfaction
+
+67. Loving means being ethical.
+   a. True
+   b. False
+
+68. Being is largely about ___.
+   a. self-actualization
+   b. being true to one’s inner calling
+   c. flourishing
+   d. all of the given
+
+69. Which of the following is not a resource under material wellbeing.
+   a. food
+   b. love
+   c. income
+   d. assets
+
+70. In India, the ___ scheme addresses the challenges faced in achieving good health and wellbeing.
+   a. Pradhan Mantri Jan Arogya Yojana
+   b. Swachh Bharat Abhiyan
+   c. Jal Jeevan Mission
+   d. Mission Indradhanush
+
+WEEK 8
+=================================================================
+
+71. ESR has to be understood as an integral part of quality education, inherent in the concept of ___.
+   a. childhood learning
+   b. adolescent training
+   c. experiential learning
+   d. lifelong learning
+
+72. Which of the following is not true about ESD?
+   a. It creates teacher-centered teaching settings
+   b. It integrates contents like climate change into curriculum
+   c. It is holistic
+   d. It is transformative
+
+73. ESD asks for ___.
+   a. formal learning only
+   b. informal learning only
+   c. neither formal not informal learning
+   d. linked formal and informal learning
+
+74. ESD is explicitly recognized in the SDGs as part of Target __ of the SDG in education.
+   a. 4.7
+   b. 4.1
+   c. 4.2
+   d. 4.9
+
+75. Mobilizing and empowering __ is a priority action area for ESD.
+   a. educators
+   b. policymakers
+   c. entrepreneurz
+   d. youth
+
+76. ___ education is the main thematic focus of ESD as it helps people understand and address the impacts of the climate crisis.
+   a. Climate change
+   b. Global warming
+   c. Deforestation
+   d. Poverty
+
+77. Organizations are striving for sustainability by ___.
+   a. producing better goods and services
+   b. ignoring consumer demands
+   c. prioritising profitability over everything
+   d. none of the given
+
+78. The role of organizational management for sustainability is majorly ___.
+   a. ignorance
+   b. manipulation
+   c. coercion
+   d. motivation
+
+79. Publication of a CSR reports is often a part of ___ level in corporate sustainability.
+   a. value
+   b. surface
+   c. underlying
+   d. core
+
+80. The social justice agenda of education highlights the issue of ___.
+   a. power and politics
+   b. change management
+   c. human resource and supply chain management
+   d. no
+
 =================================================================
 ANSWER KEY
 =================================================================
@@ -381,3 +503,9 @@ WEEK 5
 
 WEEK 6
   51-d   52-b   53-a   54-a   55-c   56-a   57-d   58-c   59-a   60-a
+
+WEEK 7
+  61-d   62-c   63-a   64-a   65-c   66-d   67-a   68-d   69-b   70-a
+
+WEEK 8
+  71-d   72-a   73-d   74-a   75-d   76-a   77-a   78-d   79-b   80-a

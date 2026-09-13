@@ -542,6 +542,184 @@ represent?
    c. ABC Analysis
    d. Sell-Through Analysis
 
+WEEK 7
+=================================================================
+
+61. A retail chain is hiring a Store Supervisor. Before advertising the position, HR prepares a document
+that clearly states the daily duties, responsibilities, reporting relationships, performance expectations,
+and activities that the employee will be required to perform. Which HR document is being prepared?
+   a. Job Description
+   b. Job Specification
+   c. Workforce Plan
+   d. Recruitment Strategy
+
+62. A growing supermarket chain plans to open 50 new stores. HR managers estimate future staffing
+needs, identify required competencies, and ensure the workforce supports the company's expansion
+strategy. What is the primary objective of this activity?
+   a. Minimizing employee numbers at all costs
+   b. Aligning workforce capabilities with organizational objectives
+   c. Hiring only external candidates
+   d. Eliminating job descriptions
+
+63. A luxury jewellery retailer wants to recruit highly effective sales consultants. To understand the skills
+and behaviors required, HR interviews successful employees and observes how they interact with
+customers during sales conversations. Which job analysis method is being used?
+   a. Interviews and observation of current performers
+   b. Analysis of only newly hired employees
+   c. Ignoring top performers and studying average workers
+   d. Reviewing external job advertisements only
+
+64. A cosmetics retailer places small accessories, chocolates, and travel-sized products near the billing
+counters because customers often make last-minute purchases while paying for their items. What is this
+retail area called?
+   a. Promotional Zone
+   b. Receiving Area
+   c. Cashwrap
+   d. Merchandise Security Area
+
+65. A large department store wants to improve employee productivity and customer service. To achieve
+this, managers establish monthly sales targets for sales associates, monitor their progress throughout the
+month, conduct periodic performance reviews, and provide constructive feedback to help employees
+improve their results. Which HRM function is the department store primarily implementing?
+   a. Compensation Design
+   b. Performance Management System
+   c. Employee Benefits Administration
+   d. Career Counseling
+
+66. A retail company delays salaries, provides poor working conditions, and offers little job security.
+Employees begin complaining, absenteeism rises, and morale drops significantly. According to Herzberg's
+Two-Factor Theory, what is the most likely outcome of the absence of these hygiene factors?
+   a. Increased job satisfaction
+   b. Greater employee motivation
+   c. Higher productivity
+   d. Dissatisfaction or demotivation
+
+67. A retail organization is undertaking several HR initiatives to improve workforce effectiveness and
+ensure smooth store operations. Choose the correct option-
+   List I: Situations in a Retail Organization                                List II: HR Function
+   A. A retail chain reviews applications and interviews candidates            1. Compensation
+      for store manager positions.
+   B. Sales associates attend customer service and product knowledge           2. Training and Development
+      workshops.
+   C. The HR department develops commission-based incentive plans             3. Selection
+      for sales staff.
+   D. Store managers are required to ensure compliance with labor             4. Compliance
+      laws and workplace regulations.
+   a. A-2, B-3, C-4, D-1
+   b. A-1, B-2, C-3, D-4
+   c. A-3, B-2, C-1, D-4
+   d. A-4, B-1, C-2, D-3
+
+68. Two sales associates in an electronics store perform similar work and generate nearly identical sales.
+One employee discovers that the other receives significantly higher rewards despite contributing the
+same effort. As a result, the employee begins feeling unfairly treated. Which motivational theory best
+explains this reaction?
+   a. Maslow's Need Hierarchy
+   b. Equity Theory of Motivation
+   c. Two-Factor Theory
+   d. ERG Theory
+
+69. A retail chain launches a sustainability initiative to reduce its environmental footprint. As part of the
+program, the company installs renewable energy systems to power store operations and reduces
+reliance on conventional electricity sources. Which initiative best represents Green Retailing?
+   a. Using AI-based customer surveillance
+   b. Distributing stronger plastic bags
+   c. Using solar power for store energy requirements
+   d. Increasing employee commissions
+
+70. Which of the following is considered a motivator that can increase employee satisfaction?
+   a. Salary
+   b. Working conditions
+   c. Company policies
+   d. Achievement
+
+WEEK 8
+=================================================================
+
+71. A customer visits a consumer electronics store to examine a laptop, compare specifications, and test
+its features. Later that evening, the customer purchases the same laptop from an online marketplace
+because of a lower price. This behavior is best described as:
+   a. Online-only shopping
+   b. Webrooming
+   c. Showrooming
+   d. Impulse buying
+
+72. A shopper visits a branded footwear store to evaluate product quality and fit. After confirming the
+preferred model, the shopper purchases the same item online because an e-commerce platform is
+offering a significant discount. Which showrooming motive is primarily driving this behavior?
+   a. Immediate gratification
+   b. Avoiding deception
+   c. Monetary savings
+   d. Social conformity
+
+73. Before purchasing a washing machine, a customer spends several days reading online reviews,
+comparing models, and evaluating specifications. However, the final purchase is made at a nearby retail
+store where the customer can receive immediate delivery. This behaviour is known as:
+   a. Showrooming
+   b. Omnichannel retailing
+   c. Webrooming
+   d. Direct marketing
+
+74. A customer researches premium smartphones online and compares multiple reviews. Although prices
+are similar across channels, the customer decides to purchase from a physical store because seeing the
+device in person increases confidence in the final choice. Which reason for webrooming is best
+illustrated?
+   a. Choice confidence
+   b. Online discounts
+   c. Competitive price wars
+   d. Inventory shortages
+
+75. A consumer checks the online price of a television while standing inside a retail electronics store. To
+prevent losing the sale, the retailer immediately offers to match the online competitor's price. Which
+showrooming management strategy is being used?
+   a. Dynamic Pricing
+   b. Price Matching Guarantee
+   c. Inventory Rationalization
+   d. Product Bundling
+
+76. A luxury fashion retailer launches a digital shopping experience where customers wear headsets and
+are transported into a fully simulated virtual store. While using the system, customers cannot see their
+actual surroundings and interact entirely within a digital environment. Which technology is being used?
+   a. Artificial Intelligence
+   b. Augmented Reality
+   c. Virtual Reality
+   d. Machine Learning
+
+77. A furniture retailer develops a smartphone application that allows customers to view a virtual sofa
+inside their actual living room before making a purchase decision. Customers can see both the real room
+and the digital furniture simultaneously. Which technology enables this experience?
+   a. Virtual Reality
+   b. Artificial Intelligence
+   c. Augmented Reality
+   d. Blockchain Technology
+
+78. An online retailer analyzes customer browsing history, purchase records, and preferences to
+recommend products tailored to each shopper. This practice helps improve conversion rates and
+customer satisfaction. Which impact of AI on retailing is illustrated?
+   a. Virtual Try-On
+   b. Customer Personalization
+   c. Architectural Visualization
+   d. Immersive Environment Creation
+
+79. A leading cosmetics company notices that many customers prefer shopping online and want a more
+personalized buying experience. To strengthen customer relationships and gain better control over pricing
+and branding, the company launches its own website and mobile application, allowing customers to
+purchase products directly from the manufacturer. Industry analysts predict that many brands across
+different sectors will adopt similar strategies in the future. Which trend does this reflect?
+   a. Decline of Omnichannel Retailing
+   b. Reduced Personalization
+   c. Rise of D2C (Direct-to-Consumer) Models
+   d. Elimination of Digital Payments
+
+80. A retailer launches an AI-powered virtual shopping assistant to help customers receive personalized
+product recommendations and real-time support. Shortly after the launch, a small group of customers
+eagerly start using the new feature, explores its capabilities, shares suggestions for improvement with the
+retailer, and recommends it to their friends. Identify whether the following statement is Correct or
+Erroneous:
+"According to the Technology Adoption Life Cycle, these customers can be classified as Innovators."
+   a. Correct
+   b. Erroneous
+
 =================================================================
 ANSWER KEY
 =================================================================
@@ -563,3 +741,9 @@ WEEK 5
 
 WEEK 6
   51-d   52-c   53-a   54-d   55-b   56-d   57-b   58-c   59-b   60-b
+
+WEEK 7
+  61-a   62-b   63-a   64-c   65-b   66-d   67-c   68-b   69-c   70-d
+
+WEEK 8
+  71-c   72-c   73-c   74-a   75-b   76-c   77-c   78-b   79-c   80-a

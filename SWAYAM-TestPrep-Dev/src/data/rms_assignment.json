@@ -1743,5 +1743,577 @@
     ],
     "correct_option": "b",
     "explanation": "No explanation available."
+  },
+  {
+    "id": "61",
+    "text": "A retail chain is hiring a Store Supervisor. Before advertising the position, HR prepares a document that clearly states the daily duties, responsibilities, reporting relationships, performance expectations, and activities that the employee will be required to perform. Which HR document is being prepared?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Job Description",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Job Specification",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Workforce Plan",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Recruitment Strategy",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "62",
+    "text": "A growing supermarket chain plans to open 50 new stores. HR managers estimate future staffing needs, identify required competencies, and ensure the workforce supports the company's expansion strategy. What is the primary objective of this activity?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Minimizing employee numbers at all costs",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Aligning workforce capabilities with organizational objectives",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Hiring only external candidates",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Eliminating job descriptions",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "63",
+    "text": "A luxury jewellery retailer wants to recruit highly effective sales consultants. To understand the skills and behaviors required, HR interviews successful employees and observes how they interact with customers during sales conversations. Which job analysis method is being used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interviews and observation of current performers",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Analysis of only newly hired employees",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ignoring top performers and studying average workers",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Reviewing external job advertisements only",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "64",
+    "text": "A cosmetics retailer places small accessories, chocolates, and travel-sized products near the billing counters because customers often make last-minute purchases while paying for their items. What is this retail area called?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Promotional Zone",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Receiving Area",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Cashwrap",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Merchandise Security Area",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "65",
+    "text": "A large department store wants to improve employee productivity and customer service. To achieve this, managers establish monthly sales targets for sales associates, monitor their progress throughout the month, conduct periodic performance reviews, and provide constructive feedback to help employees improve their results. Which HRM function is the department store primarily implementing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compensation Design",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Performance Management System",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Employee Benefits Administration",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Career Counseling",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "66",
+    "text": "A retail company delays salaries, provides poor working conditions, and offers little job security. Employees begin complaining, absenteeism rises, and morale drops significantly. According to Herzberg's Two-Factor Theory, what is the most likely outcome of the absence of these hygiene factors?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Increased job satisfaction",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Greater employee motivation",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Higher productivity",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Dissatisfaction or demotivation",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "67",
+    "text": "A retail organization is undertaking several HR initiatives to improve workforce effectiveness and ensure smooth store operations. Choose the correct option-",
+    "options": [
+      {
+        "id": "a",
+        "text": "A-2, B-3, C-4, D-1",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A-1, B-2, C-3, D-4",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "A-3, B-2, C-1, D-4",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "A-4, B-1, C-2, D-3",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available.",
+    "table": [
+      [
+        "List I: Situations in a Retail Organization",
+        "List II: HR Function"
+      ],
+      [
+        "A. A retail chain reviews applications and interviews candidates for store manager positions.",
+        "1. Compensation"
+      ],
+      [
+        "B. Sales associates attend customer service and product knowledge workshops.",
+        "2. Training and Development"
+      ],
+      [
+        "C. The HR department develops commission-based incentive plans for sales staff.",
+        "3. Selection"
+      ],
+      [
+        "D. Store managers are required to ensure compliance with labor laws and workplace regulations.",
+        "4. Compliance"
+      ]
+    ]
+  },
+  {
+    "id": "68",
+    "text": "Two sales associates in an electronics store perform similar work and generate nearly identical sales. One employee discovers that the other receives significantly higher rewards despite contributing the same effort. As a result, the employee begins feeling unfairly treated. Which motivational theory best explains this reaction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maslow's Need Hierarchy",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Equity Theory of Motivation",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Two-Factor Theory",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "ERG Theory",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "69",
+    "text": "A retail chain launches a sustainability initiative to reduce its environmental footprint. As part of the program, the company installs renewable energy systems to power store operations and reduces reliance on conventional electricity sources. Which initiative best represents Green Retailing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Using AI-based customer surveillance",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Distributing stronger plastic bags",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Using solar power for store energy requirements",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Increasing employee commissions",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "70",
+    "text": "Which of the following is considered a motivator that can increase employee satisfaction?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Salary",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Working conditions",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Company policies",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Achievement",
+        "is_correct": true
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "71",
+    "text": "A customer visits a consumer electronics store to examine a laptop, compare specifications, and test its features. Later that evening, the customer purchases the same laptop from an online marketplace because of a lower price. This behavior is best described as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Online-only shopping",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Webrooming",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Showrooming",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Impulse buying",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "72",
+    "text": "A shopper visits a branded footwear store to evaluate product quality and fit. After confirming the preferred model, the shopper purchases the same item online because an e-commerce platform is offering a significant discount. Which showrooming motive is primarily driving this behavior?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Immediate gratification",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Avoiding deception",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Monetary savings",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Social conformity",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "73",
+    "text": "Before purchasing a washing machine, a customer spends several days reading online reviews, comparing models, and evaluating specifications. However, the final purchase is made at a nearby retail store where the customer can receive immediate delivery. This behaviour is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Showrooming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Omnichannel retailing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Webrooming",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Direct marketing",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "74",
+    "text": "A customer researches premium smartphones online and compares multiple reviews. Although prices are similar across channels, the customer decides to purchase from a physical store because seeing the device in person increases confidence in the final choice. Which reason for webrooming is best illustrated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Choice confidence",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Online discounts",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Competitive price wars",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Inventory shortages",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "75",
+    "text": "A consumer checks the online price of a television while standing inside a retail electronics store. To prevent losing the sale, the retailer immediately offers to match the online competitor's price. Which showrooming management strategy is being used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dynamic Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Price Matching Guarantee",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Inventory Rationalization",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Product Bundling",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "76",
+    "text": "A luxury fashion retailer launches a digital shopping experience where customers wear headsets and are transported into a fully simulated virtual store. While using the system, customers cannot see their actual surroundings and interact entirely within a digital environment. Which technology is being used?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Artificial Intelligence",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Augmented Reality",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Virtual Reality",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Machine Learning",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "77",
+    "text": "A furniture retailer develops a smartphone application that allows customers to view a virtual sofa inside their actual living room before making a purchase decision. Customers can see both the real room and the digital furniture simultaneously. Which technology enables this experience?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Virtual Reality",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Artificial Intelligence",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Augmented Reality",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Blockchain Technology",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "78",
+    "text": "An online retailer analyzes customer browsing history, purchase records, and preferences to recommend products tailored to each shopper. This practice helps improve conversion rates and customer satisfaction. Which impact of AI on retailing is illustrated?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Virtual Try-On",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Customer Personalization",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Architectural Visualization",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Immersive Environment Creation",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "79",
+    "text": "A leading cosmetics company notices that many customers prefer shopping online and want a more personalized buying experience. To strengthen customer relationships and gain better control over pricing and branding, the company launches its own website and mobile application, allowing customers to purchase products directly from the manufacturer. Industry analysts predict that many brands across different sectors will adopt similar strategies in the future. Which trend does this reflect?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Decline of Omnichannel Retailing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Reduced Personalization",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Rise of D2C (Direct-to-Consumer) Models",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Elimination of Digital Payments",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "80",
+    "text": "A retailer launches an AI-powered virtual shopping assistant to help customers receive personalized product recommendations and real-time support. Shortly after the launch, a small group of customers eagerly start using the new feature, explores its capabilities, shares suggestions for improvement with the retailer, and recommends it to their friends. Identify whether the following statement is Correct or Erroneous: \"According to the Technology Adoption Life Cycle, these customers can be classified as Innovators.\"",
+    "options": [
+      {
+        "id": "a",
+        "text": "Correct",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Erroneous",
+        "is_correct": false
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
   }
 ]
