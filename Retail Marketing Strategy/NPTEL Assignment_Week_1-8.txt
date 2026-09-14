@@ -1,0 +1,701 @@
+WEEK 1
+=================================================================
+
+1. Out of the three statements (S1-S3) given below, which amongst these is not
+true/erroneous about retailing?
+   S1: The word retailing has been derived from a Spanish word, retaillier which means
+   to cut a piece off from the bulk.
+   S2: Retailing takes account of both products and services.
+   S3: Retailing encompasses the coordination of business activities from end to end,
+   from manufacturing to delivery to post-delivery services to the customer.
+   a. S1 is erroneous and not true
+   b. S2 is erroneous and not true
+   c. S3 is erroneous and not true
+   d. None of the above
+
+2. The founder of Walmart is:
+   a. Jeff Bezos
+   b. Sam Walton
+   c. Peter Buck
+   d. Nick Powell
+
+3. Slotting fees can be defined as:
+   a. A fee paid to the manufacturers by retailers to get (some) space on the retail
+      shelves.
+   b. A fee paid by the manufacturers to retailers to get (some) space on the retail
+      shelves.
+   c. A fee paid by the wholesalers to retailers to get (some) space on the retail
+      shelves.
+   d. A fee paid by the retailer to wholesalers to get (some) space on the retail shelve
+
+4. P&G Shiksha can be termed as a:
+   a. CSR Program
+   b. Pseudo Retailing Strategy
+   c. Manufacturing Strategy
+   d. Retailing Intersection 4.0
+
+5. The difference between what a customer pays for a product or service and the bundle
+of benefits the customer receives is termed as:
+   a. Customer Delight
+   b. Customer Value
+   c. Consumer Perception
+   d. Customer Expectation
+
+6. Providing training opportunities to the retail staff can be counted as a
+_______________ in view of the execution of retailing operations.
+   a. Direct impact of retailing
+   b. Indirect impact of retailing
+   c. Pseudo impact of retailing
+   d. None of the above
+
+7. State whether the following is True or False:
+Emotional Labor is all about managing feelings and expressions while at work but is
+only relevant for employees working at back-end operations.
+   a. True
+   b. False
+
+8. State whether the following is True or False:
+'Retail-tainment' is a myth and does not exist.
+   a. True
+   b. False
+
+9. What did Debjani Ghosh, President, Nasscom point out about the Retail 4.0?
+   a. Retail 4.0 is just an extension of Retail 3.0 and has very less offerings to the
+      economic development.
+   b. Retail 4.0 is rapidly evolving to offline+online (O+O) retail models that will
+      bring an incremental economic contribution, job growth, and exports.
+   c. Retail 4.0 is rapidly evolving to only offline retail models that will bring an
+      incremental economic contribution, job growth, and exports.
+   d. Retail 4.0 is rapidly evolving to online (O+O) retail models that will bring an
+      incremental economic contribution, job growth, and exports.
+
+10. Given the 4 statements (S1-S4) given below identify the right combination of True
+and False statements.
+   S1: The only thing strategic about modern-day retailing is pricing.
+   S2: Slotting fee is a myth. It doesn't exist for real.
+   S3: When we discuss the volition of retailing, it excludes shandy markets.
+   S4: Retail sector indeed offers a great deal of both economic and social
+   significance.
+   a. S1 (F), S2 (T), S3 (T) and S4 (F)
+   b. S1 (F), S2 (T), S3 (F) and S4 (F)
+   c. S1 (F), S2 (F), S3 (F) and S4 (T)
+   d. S1 (F), S2 (F), S3 (T) and S4 (F)
+
+WEEK 2
+=================================================================
+
+11. Out of the three statements (S1-S3) given below, which amongst these is not
+true/erroneous about retailing?
+   S1: Customer journey maps can be used to identify spots for creating value for
+   customers.
+   S2: Customer journey maps indicate series of interactions that a customer has with
+   the product or service offering or the brand.
+   S3: Customer journey maps can only be used for customers that are not loyal.
+   a. S1 is erroneous and not true
+   b. S2 is erroneous and not true
+   c. S3 is erroneous and not true
+   d. None of the above
+
+12. Who proposed the Theory of Wheel of Retailing?
+   a. Malcolm P. McNair
+   b. Falcon Dsouza
+   c. Stanly C. Hollander
+   d. None of the Above
+
+13. Identify the context from the words or phrases given below:
+'Innermost zone' 'Commercial and economic hub of the city' 'High population density'
+'High land values'
+   a. Inner City
+   b. Outer City
+   c. Central Business District
+   d. None of the Above
+
+14. ________________ occurs when a firm performs more than one set of activities in
+the channel, like a retailer maintaining its own distribution centers to supply to its
+stores.
+   a. Serial Integration
+   b. Double Counting
+   c. Simultaneous Integration
+   d. Vertical Integration
+
+15. Identify the context from the words or phrases given below:
+'Stores in residential areas' 'Usually offer small, limited line of goods' 'High
+turnover convenience products' 'Operate on low profit margins'
+   a. Convenience Stores
+   b. Hybrid Stores
+   c. Exclusive Stores
+   d. None of the Above
+
+16. The full form of the AIDA Model which describes the four stages of a consumer
+purchase decision is:
+   a. Attention, Interest, Desire, and Action
+   b. Awareness, Interest, Desire, and Action
+   c. Acknowledgement, Identification, Decision and Appreciation
+   d. Acceptance, Interest, Decision and Appraisal
+
+17. State whether the following is True or False:
+Big-bazaar's Tasty Treat, which means launching ones own private label, is an example
+of forward integration in the supply chain.
+   a. True
+   b. False
+
+18. State whether the following is True or False:
+'No' of merchandise categories offered by the retailer is called as assortment.
+   a. True
+   b. False
+
+19. The Retail Accordion Theory was given by:
+   a. Malcolm P. McNair
+   b. Falcon Dsouza
+   c. Stanly C. Hollander
+   d. None of the Above
+
+20. Given the 4 statements (S1-S4) given below identify the right combination of True
+and False statements.
+   S1: In multi-channel retailing, all channels are fully integrated.
+   S2: In Omni-channel retailing, the channels are not only integrated but products are
+   always equally priced on these channels by using 'pay what you want' pricing.
+   S3: Retail marketing strategy is devoid of financial strategy.
+   S4: Personalized Marketing can be used as a means to build loyalty.
+   a. S1 (F), S2 (T), S3 (T) and S4 (F)
+   b. S1 (F), S2 (F), S3 (F) and S4 (T)
+   c. S1 (F), S2 (T), S3 (T) and S4 (T)
+   d. S1 (T), S2 (F), S3 (T) and S4 (F)
+
+WEEK 3
+=================================================================
+
+21. Out of the five statements (S1-S5) given below, which amongst these is not
+true/erroneous about retailing concepts?
+   S1: Kahn's retailing success matrix was proposed by legendary marketing scholar T.
+   Levitt.
+   S2: As per Kahn's retailing success matrix, being frictionless is an aspect of
+   removing or decreasing pain points.
+   S3: Retail proposition is all about the benefits that a retailer offers only to
+   profitable customers.
+   S4: As per the Kahn's retailing success matrix, private labels brands can be
+   associated with offering brand superiority or leading with brands.
+   S5: Product benefits and customer experience are two key facets of Kahn's retailing
+   success matrix.
+   a. Only S1 is erroneous and not true
+   b. S1, S3 and S4 are erroneous and not true
+   c. S1, S2, S3 and S5 are erroneous and not true
+   d. None of the above
+
+22. WOW stories or the Mystique (as an inherent part of culture) in view of creating
+unforgettable customer experiences can be prominently associated with
+________________.
+   a. D-Mart
+   b. Nature's Basket
+   c. Ritz Carton
+   d. None of the Above
+
+23. Identify the context from the words or phrases given below:
+'Point of Sale (POS) Systems' 'E-commerce platforms' 'Mobile technology'
+'Intelligence System' 'Contactless Payments' 'Artificial Intelligence (AI) and
+Chatbots'
+   a. Technology in Retailing
+   b. Geo-fencing
+   c. Both of the above
+   d. None of the Above
+
+24. In view of consumer decision making processes, broadly, _____________ signifies
+the set of strategies which aim at reaching out, and informing and persuading shoppers
+to buy.
+   a. Input
+   b. Process
+   c. Output
+   d. None of the above
+
+25. Identify the context from the words or phrases given below:
+'Perceived as an expert' 'Product category or categories' 'Offers informal advice'
+   a. Reference Group
+   b. Opinion Leader
+   c. Opinion Maker
+   d. None of the Above
+
+26. As per Herzberg Two factor Theory of Motivation, absence of ___________ factors
+lead to dissatisfaction or demotivation.
+   a. Hygiene Factors
+   b. Inequality Factors
+   c. Appreciation Factors
+   d. None of the above
+
+27. State whether the following is True or False:
+Robotics and Automation is a myth and does not exist in retailing.
+   a. True
+   b. False
+
+28. State whether the following is True or False:
+As per the celebrated scholar, Edward M Tauber, 'Role playing is one of the key aspect
+of shopping motives or for understanding why people shop'.
+   a. True
+   b. False
+
+29. State whether the following is True or False:
+The difference between search and experience products can never be minimized via
+using technology in terms of online diagnostics of products.
+   a. True
+   b. False
+
+30. Given the 4 statements (S1-S4) given below identify the right combination of True
+and False statements.
+   S1: Customer centric approach never focuses on new customers.
+   S2: If a retail salesman has a presentations vs. situational questions approach,
+   this ideology can be used as parameter for understanding customer centric approach
+   S3: Theoretically, customer centric approach also focuses on forced closing.
+   S4: Customer centric selling is product focused; it avoids a solutions driven
+   approach.
+   a. S1 (F), S2 (T), S3 (T) and S4 (F)
+   b. S1 (F), S2 (F), S3 (F) and S4 (T)
+   c. S1 (F), S2 (T), S3 (T) and S4 (T)
+   d. S1 (F), S2 (T), S3 (F) and S4 (F)
+
+WEEK 4
+=================================================================
+
+31. Out of the five statements (S1-S5) given below, which amongst these is not
+true/erroneous about Private Label Brands?
+   S1: Private label brands are always inexpensive as compared to National Level
+   Brands.
+   S2: Private label brands even today play no role in making the competition fierce.
+   S3: Private labels were initially seen as a cheap and nasty substitute for the real
+   thing.
+   S4: There is no concept like generic private labels. All private label brands are
+   'copycat' products.
+   S5: There is certainly a distinction between private labels and counterfeit
+   products.
+   a. Only S1 is erroneous and not true
+   b. Only S1, S3 and S4 are erroneous and not true
+   c. S1, S2 and S4 are erroneous and not true
+   d. None of the above
+
+32. 'Best Performance Price Ratio' as an inherent part of the existence or creation of
+those products can be strongly associated with:
+   a. Copycat
+   b. Me too Private Labels
+   c. Value Innovators
+   d. None of the Above
+
+33. Identify the context from the words or phrases given below:
+'An item that is offered at a loss' 'To draw more people' 'Into a store'
+   a. Anchor Product
+   b. Loss Leader
+   c. Freemium Product
+   d. None of the Above
+
+34. ______________ is a process of obtaining input, suggestions, and solutions from a
+large group of people, typically through an open call or online platform.
+   a. Crowd lending
+   b. Crowd picking
+   c. Crowd sourcing
+   d. None of the above
+
+35. Identify the context from the words or phrases given below:
+'the design, deployment, coordination, and evaluation of channels' 'enhance customer
+value' 'effective customer acquisition, retention, and development'
+   a. Multi-channel retailing
+   b. Free riding
+   c. Meta market channel
+   d. None of the Above
+
+36. _______________ focuses on increasing the lifetime value of customers by
+upselling, cross-selling and fostering long-term relationships.
+   a. Customer Equalization
+   b. Customer Development
+   c. Customer Creation
+   d. None of the above
+
+37. State whether the following is True or False:
+Research Shopping Phenomenon cannot be considered as a challenge for retailers.
+   a. True
+   b. False
+
+38. State whether the following is True or False:
+In omni-channel retailing, retailer objectives are always defined in view of cross
+channel objectives.
+   a. True
+   b. False
+
+39. ________________ occurs when customers collect information from online channel of
+company X but purchase from online channel of company Y.
+   a. Loyal Free Riding
+   b. Negative Free Riding
+   c. Cross-Channel Free Riding
+   d. None of the above
+
+40. Given the 4 statements (S1-S4) given below identify the right combination of True
+and False statements.
+   S1: In multi-channel retailing, only product variety for consumers is enhanced,
+   however they only get access to just one touch point.
+   S2: Searching information for products is not an aspect of multi-channel and
+   omni-channel retailing, it only takes account of making a purchase or selling.
+   S3: Jumping across different channels while shopping is called Hybrid shopping.
+   S4: Researching product in one channel and purchasing from other is called research
+   shopping.
+   a. S1 (F), S2 (T), S3 (T) and S4 (F)
+   b. S1 (F), S2 (F), S3 (F) and S4 (T)
+   c. S1 (F), S2 (F), S3 (T) and S4 (T)
+   d. S1 (F), S2 (T), S3 (F) and S4 (F)
+
+WEEK 5
+=================================================================
+
+41. ______________ is shaped by various factors, including its visual identity (logo,
+colors, typography: art of arranging texts and letters), messaging and communication
+strategies, product quality, customer service, corporate social responsibility
+initiatives, and overall customer experiences.
+   a. Brand Re-resonance
+   b. Brand Image
+   c. Brand Mystification
+   d. None of the Above
+
+42. Identify the context from the words or phrases given below:
+'Sincerity' 'Excitement' 'Sophistication' 'Competence' 'Ruggedness'
+   a. Brand Resonance Parameters
+   b. Brand Value Checklist
+   c. Brand Personality Traits
+   d. None of the Above
+
+43. Out of the five statements (S1-S5) given below, which amongst these is not
+true/erroneous in context of Sustainable Competitive Advantage (SCA)?
+   S1: SCA is only applicable in context of multi-national retailers that have
+   presence on global levels.
+   S2: One way to have long-term SCA is to have more employees irrespective of their
+   skills and knowledge.
+   S3: Exclusive offerings can certainly be a source of long-term SCA.
+   S4: Convenient locations as a source of SCA is more sustainable.
+   S5: SCA must be something which should not be easily copied by competitors.
+   a. Only S1 and S2 are erroneous and not true
+   b. Only S1, S3 and S4 are erroneous and not true
+   c. S1, S2 and S4 are erroneous and not true
+   d. None of the above
+
+44. _______________ is precisely used to understand a retailer's standing in relation
+to its competitions
+   a. Positioning Nexus
+   b. Perceptual Map
+   c. Competitive Nexus Map
+   d. None of the above
+
+45. Identify the context from the words or phrases given below:
+'What business are we in?' 'What should our business be in future?' 'Who are our
+customers?' 'What are our capabilities?' 'What is that we want to accomplish?'
+   a. Business Vision
+   b. Business Values
+   c. Business Mission
+   d. None of the Above
+
+46. _______________ is an analysis of threat and opportunities in the retail
+environment in conjunction with the strengths and weaknesses of a retail business
+relative to its competitors.
+   a. Situation Audit
+   b. Business Penetration Audit
+   c. Business Diversification Audit
+   d. None of the above
+
+47. State whether the following is True or False:
+When existing retail formats target new market segments, it is called market
+penetration.
+   a. True
+   b. False
+
+48. State whether the following is True or False:
+Mystery shopping can only be used for luxury products.
+   a. True
+   b. False
+
+49. A segment that a retailer decides to focus its resources on or channelize its
+resources towards is called as a _________________.
+   a. Positioned Market Segment
+   b. Target Market Segment
+   c. Fixated Market Segment
+   d. None of the above
+
+50. Given the 4 statements (S1-S4) below identify the right combination of True and
+False statements.
+   S1: Positioning exists in the mind of retailer only; customers have nothing to do
+   with that.
+   S2: Both points of difference and points of parity can be associated with
+   positioning.
+   S3: Positioning is always focused on pricing.
+   S4: Positioning and Brand equity are the same.
+   a. S1 (F), S2 (T), S3 (F) and S4 (F)
+   b. S1 (F), S2 (F), S3 (F) and S4 (T)
+   c. S1 (F), S2 (F), S3 (T) and S4 (T)
+   d. S1 (F), S2 (T), S3 (F) and S4 (F)
+
+WEEK 6
+=================================================================
+
+51. ______________ is about setting a relatively lower price for the product or
+service to quickly capture market share.
+   a. Price Skimming
+   b. Bundle Pricing
+   c. Penetration Pricing
+   d. None of the above
+
+52. Dr. Bhoomika Ganguly while delivering a lecture to students on pricing at
+Institute of Marketing Studies, Suratkal was telling them how Zensar limited, a
+manufacturer of headphones, charges the highest initial price that customers will pay
+and then lowers the prices over time. Can you recollect which strategy is Dr. Ganguly
+referring to?
+   a. Price Skimming
+   b. Bundle Pricing
+   c. Penetration Pricing
+   d. None of the above
+
+53. Identify the context from the words or phrases given below:
+'Prices' 'Set based on perceived value' 'Provided to customers' 'Quality, features,
+benefits and customer perceptions'
+   a. Perceived Cost Pricing
+   b. Pay When You Want Pricing
+   c. Dynamic Pricing
+   d. None of the Above
+
+54. ______________ is used to supplement a physical store's inventory.
+   a. Additional Aisle
+   b. Endless Aisle
+   c. Aisle E-Section
+   d. None of the above
+
+55. Identify the context from the words or phrases given below:
+'Based upon the number of each SKU in the assortment plan' 'buyer wants to have'
+'available in each store for purchase'
+   a. Model Stock Plan
+   b. Demand Supply Plan
+   c. Sell Through Planning
+   d. None of the Above
+
+56. The practice of monitoring and improving the distribution channels a business uses
+to market its goods or services is referred to as ______________.
+   a. Channel Marketing
+   b. Channel Management
+   c. Channel Decoupling
+   d. None of the above
+
+57. State whether the following is True or False:
+Store within a store is a reality in the present retailing dynamics. It is not a myth.
+   a. True
+   b. False
+
+58. State whether the following is True or False:
+Accessibility to a store only covers natural barriers not artificial.
+   a. True
+   b. False
+
+59. Consumer's ability to see the store from the street is referred to as
+______________.
+   a. Street View
+   b. Visibility
+   c. Eagle's Street View
+   d. None of the above
+
+60. Given the 4 statements (S1-S4) below identify the right combination of True and
+False statements.
+   S1: As per the maintenance increase recoupment lease, landlord can increase the
+   rent if insurance, property taxes or utility bills increase.
+   S2: Concerning the graduated lease agreement, the rent increases by a fixed amount
+   over a specified period of time.
+   S3: A percentage lease can have both specified maximum and specified minimum.
+   S4: On the basis of a fixed rate lease, a retailer pays a fixed amount per month
+   over the life of the lease.
+   a. S1 (T), S2 (T), S3 (T) and S4 (T)
+   b. S1 (F), S2 (F), S3 (F) and S4 (T)
+   c. S1 (F), S2 (F), S3 (T) and S4 (T)
+   d. S1 (F), S2 (T), S3 (F) and S4 (F)
+
+WEEK 7
+=================================================================
+
+61. Rohan Sharma decided to reject the offer for a sales job in a retail establishment
+located at Annapurna Marg in New Delhi because it was primarily based on incentives
+and there was no fixed pay. This can be associated with which of the Maslow's need
+hierarchy facets?
+   a. Social needs
+   b. Self-actualization needs
+   c. Esteem Needs
+   d. None of the above
+
+62. _______________ is referred to as the systematic process of collecting
+information about a job. This also entails identifying essential activities which can
+be associated with a job and are utilized to determine the qualifications of
+potential employees.
+   a. Job Specification
+   b. Job Grouping
+   c. Job Analysis
+   d. None of the Above
+
+63. Identify the context from the words or phrases given below:
+'Tasks, duties, function and responsibilities of a position' 'Activities employees
+need to perform' 'Performance expectations' 'Expressed in quantitative terms'
+   a. Job Description
+   b. Job Specification
+   c. Conjoint Job Analysis
+   d. None of the Above
+
+64. _______________ is the practice of posting job openings on websites like
+LinkedIn, Twitter, Facebook, and Instagram as well as interacting with industry
+insiders and potential applicants through these platforms.
+   a. Social media recruiting
+   b. Dotcom recruiting
+   c. Z Recruiting
+   d. None of the above
+
+65. State whether the following is True or False:
+The Two Factor (Hygiene and Motivation) theory of motivation was proposed by the
+scholar J. Stacey Adams.
+   a. True
+   b. False
+
+66. State whether the following is True or False:
+The insurance sector can be associated with security needs as per Maslow's need
+hierarchy.
+   a. True
+   b. False
+
+67. State whether the following is True or False:
+Equity theory of motivation was proposed by the scholar J. Stacey Adams.
+   a. True
+   b. False
+
+68. State whether the following is True or False:
+"On the Job" Methods of Training can only be used for new employees or new joiners in
+the organization.
+   a. True
+   b. False
+
+69. A retail store's check-out area is referred to as ______________. It can also be
+called a place where check-out counters are placed. In other words, here is where
+customers go to make their payment for their purchases.
+   a. Cash-map
+   b. Cashwrap
+   c. Cash-pay
+   d. None of the above
+
+70. Given the 4 statements (S1-S4) given below identify the right combination of True
+and False statements.
+   S1: Recruitment is often called a negative process by HR practitioners and experts
+   because of its nature of filtering out applicants in large numbers.
+   S2: The facet of development as a part of 'Training and Development' mechanism in
+   an organization only applies to mid-level managers.
+   S3: Hygiene factors can be a source of all three sides; satisfaction,
+   dissatisfaction, and motivation.
+   S4: Employee referrals are an external source of recruitment.
+   a. S1 (F), S2 (F), S3 (F) and S4 (F)
+   b. S1 (F), S2 (F), S3 (F) and S4 (T)
+   c. S1 (F), S2 (F), S3 (T) and S4 (T)
+   d. S1 (F), S2 (T), S3 (F) and S4 (F)
+
+WEEK 8
+=================================================================
+
+71. State whether the following is True or False:
+Ms. Inaya, who recently finished her class on multi-channel retailing, wanted to
+reconfirm the meaning of showrooming from her friends. She asked Dhanalakshmi Iyer if
+showrooming is all about collecting information online and then purchasing the same
+or similar products offline. And Dhanalakshmi nodded on the same, indicating a yes.
+However, their another batchmate, Shrikant who was hearing the conversation said,
+showrooming is about collecting information offline and purchasing online. Who do you
+think is correct?
+   a. Only Shrikant is correct
+   b. Both Inaya and Dhanalakshmi are correct
+   c. None of them is correct
+   d. All of them are correct
+
+72. Showrooming can be associated with both ______________ and ______________ facets.
+   a. Intentional and Situational
+   b. Intentional and Pseudo-Situational
+   c. Pseudo-Intentional and Situational
+   d. None of the above
+
+73. Identify the context from the words or phrases given below:
+'Computer-generated perception of the actual world' 'Interactive experience' 'Users
+may engage with both the actual and virtual world'
+   a. Augmented Reality
+   b. Virtual Reality
+   c. Second World
+   d. None of the Above
+
+74. In case of _________________ users cannot see their surroundings in the real
+world.
+   a. Augmented Reality 3.0
+   b. Virtual Reality
+   c. Both of the above
+   d. None of the above
+
+75. State whether the following is True or False:
+Stimulating feelings of regret concerning 'product mismatch' if they purchase online
+can be used as strategy for countering showrooming customers by offline retailers.
+   a. True
+   b. False
+
+76. State whether the following is True or False:
+Price matching is the only solution for showrooming. In order to handle showrooming
+customers, the retailers can only rely on offering price matching guarantee. No other
+strategies will work out for this.
+   a. True
+   b. False
+
+77. State whether the following is True or False:
+Virtual reality tactics can only be used for luxury products.
+   a. True
+   b. False
+
+78. State whether the following is True or False:
+Raghav Chaddha before purchasing laptop first went to an offline store to collect
+information and then moved to another offline store to buy the laptop. This is a
+critical case of webrooming.
+   a. True
+   b. False
+
+79. ______________ has just the most basic functionality, yet they are sufficient to
+attract customers. Only after receiving adequate input from the product's early
+consumers is the finished product launched into the market.
+   a. Minimum Viable Product
+   b. Minimum Developed Product
+   c. Minimum Sorted Product
+   d. None of the above
+
+80. Given the 4 statements (S1-S4) given below identify the right combination of True
+and False statements.
+   S1: Only Augmented reality can be used in retailing. Virtual retailing mechanics
+   have found least applicability in retailing and shopping world but have been
+   applied to gaming.
+   S2: Both showrooming and webrooming are critical challenges for retailers.
+   S3: Webrooming is always situational, it can never be intentional, unlike
+   showrooming which can be both situational and intentional.
+   S4: Both showrooming and webrooming are outcomes of multi-channel and omni-channel
+   retailing environments.
+   a. S1 (F), S2 (T), S3 (F) and S4 (T)
+   b. S1 (F), S2 (F), S3 (F) and S4 (T)
+   c. S1 (F), S2 (F), S3 (T) and S4 (T)
+   d. S1 (F), S2 (T), S3 (F) and S4 (F)
+
+=================================================================
+ANSWER KEY
+=================================================================
+
+WEEK 1
+  1-a   2-b   3-b   4-a   5-b   6-a   7-b   8-b   9-b   10-c
+
+WEEK 2
+  11-c   12-a   13-c   14-d   15-a   16-b   17-b   18-b   19-c   20-b
+
+WEEK 3
+  21-b   22-c   23-a   24-a   25-b   26-a   27-b   28-a   29-b   30-d
+
+WEEK 4
+  31-c   32-c   33-b   34-c   35-a   36-b   37-b   38-a   39-c   40-c
+
+WEEK 5
+  41-b   42-c   43-a   44-b   45-c   46-a   47-b   48-b   49-b   50-a
+
+WEEK 6
+  51-c   52-a   53-d   54-b   55-a   56-b   57-a   58-b   59-b   60-a
+
+WEEK 7
+  61-d   62-c   63-a   64-a   65-b   66-a   67-b   68-b   69-b   70-a
+
+WEEK 8
+  71-a   72-a   73-a   74-b   75-a   76-b   77-b   78-b   79-a   80-a

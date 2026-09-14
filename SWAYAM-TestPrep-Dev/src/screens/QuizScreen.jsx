@@ -65,6 +65,7 @@ export default function QuizScreen() {
     let raw = [];
     if (mode === 'assignment') raw = subject.data.assignment;
     else if (mode === 'mock') raw = subject.data.mock;
+    else if (mode === 'nptel') raw = subject.data.nptel || [];
     else raw = subject.data.practice;
     
     let filtered = raw.filter(q => q.options && q.options.length > 0 && q.text);
@@ -114,6 +115,9 @@ export default function QuizScreen() {
     if (mode === 'assignment') {
       const week = Math.ceil(qId / 10);
       return `WEEK ${week}`;
+    } else if (mode === 'nptel') {
+      const week = Math.ceil(qId / 10);
+      return `NPTEL WEEK ${week}`;
     } else if (mode === 'mock') {
       const mockNum = Math.ceil(qId / 50);
       return `MOCK EXAM ${mockNum}`;
@@ -124,6 +128,7 @@ export default function QuizScreen() {
   
   const getInitialTime = (currentMode) => {
     if (currentMode === 'assignment') return 60 * 60; // 1 hour
+    if (currentMode === 'nptel') return 60 * 60; // 1 hour
     if (currentMode === 'mock') return 3.5 * 60 * 60; // 3.5 hours
     return 14 * 60 * 60; // practice = 14 hours
   };
@@ -131,7 +136,14 @@ export default function QuizScreen() {
   // Initialize timer based on mode
   const [timeLeft, setTimeLeft] = useState(() => {
     const saved = localStorage.getItem(`timeLeft_${modeKey}`);
-    return saved ? parseInt(saved, 10) : getInitialTime(mode);
+    const initialTime = getInitialTime(mode);
+    if (saved) {
+      const parsed = parseInt(saved, 10);
+      // Safety check: if the saved time is larger than the initial time (due to previous fallback bug), reset it
+      if (parsed > initialTime) return initialTime;
+      return parsed;
+    }
+    return initialTime;
   });
 
   useEffect(() => {
@@ -337,10 +349,10 @@ export default function QuizScreen() {
               <h1 className="font-headline-sm text-[16px] sm:text-headline-sm text-on-surface truncate sm:hidden">{subject.id.toUpperCase()}</h1>
               <div className="flex items-center gap-1 mt-0.5 opacity-80">
                 <span className="material-symbols-outlined text-[12px] text-on-surface-variant">
-                  {mode === 'assignment' ? 'assignment' : mode === 'mock' ? 'timer' : 'checklist'}
+                  {mode === 'assignment' ? 'assignment' : mode === 'mock' ? 'timer' : mode === 'nptel' ? 'history_edu' : 'checklist'}
                 </span>
                 <span className="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-wide font-semibold">
-                  {mode === 'practice' ? 'Practice Questions' : mode === 'assignment' ? 'Assignment' : 'Mock Paper'}
+                  {mode === 'practice' ? 'Practice Questions' : mode === 'assignment' ? 'Assignment' : mode === 'nptel' ? 'NPTEL (old)' : 'Mock Paper'}
                 </span>
               </div>
             </div>

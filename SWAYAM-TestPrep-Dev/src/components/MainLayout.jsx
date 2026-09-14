@@ -19,32 +19,47 @@ export default function MainLayout() {
   const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
 
   const [resetSubject, setResetSubject] = useState('rms');
-  const [resetModes, setResetModes] = useState(['assignment', 'practice', 'mock']);
+  const [resetSelections, setResetSelections] = useState({ rms: [], sh: [] });
 
   useEffect(() => {
     if (showResetPopup) {
       setResetSubject(subjectId || 'rms');
-      setResetModes(['assignment', 'practice', 'mock']);
+      setResetSelections({ rms: [], sh: [] });
     }
   }, [showResetPopup, subjectId]);
 
+  const hasData = (mode, subj) => {
+    return !!(
+      localStorage.getItem(`answers_${mode}_${subj}`) ||
+      localStorage.getItem(`timeLeft_${mode}_${subj}`) ||
+      localStorage.getItem(`currentIndex_${mode}_${subj}`) ||
+      localStorage.getItem(`currentIndex_${mode}_${subj}_shuffled`) ||
+      localStorage.getItem(`currentIndex_${mode}_${subj}_unshuffled`) ||
+      localStorage.getItem(`shuffledOrder_${mode}_${subj}`)
+    );
+  };
+
   const handleReset = () => {
-    resetModes.forEach(mode => {
-      localStorage.removeItem(`answers_${mode}_${resetSubject}`);
-      localStorage.removeItem(`timeLeft_${mode}_${resetSubject}`);
+    ['rms', 'sh'].forEach(subj => {
+      const modes = resetSelections[subj];
+      modes.forEach(mode => {
+        localStorage.removeItem(`answers_${mode}_${subj}`);
+        localStorage.removeItem(`timeLeft_${mode}_${subj}`);
+        
+        // Clear all possible currentIndex keys
+        localStorage.removeItem(`currentIndex_${mode}_${subj}`);
+        localStorage.removeItem(`currentIndex_${mode}_${subj}_shuffled`);
+        localStorage.removeItem(`currentIndex_${mode}_${subj}_unshuffled`);
+        
+        // Clear saved shuffle orders
+        localStorage.removeItem(`shuffledOrder_${mode}_${subj}`);
+      });
       
-      // Clear all possible currentIndex keys
-      localStorage.removeItem(`currentIndex_${mode}_${resetSubject}`);
-      localStorage.removeItem(`currentIndex_${mode}_${resetSubject}_shuffled`);
-      localStorage.removeItem(`currentIndex_${mode}_${resetSubject}_unshuffled`);
-      
-      // Clear saved shuffle orders
-      localStorage.removeItem(`shuffledOrder_${mode}_${resetSubject}`);
+      // Clear global shuffled state for the subject if practice is reset
+      if (modes.includes('practice')) {
+        localStorage.removeItem(`isShuffled_${subj}`);
+      }
     });
-    
-    if (resetModes.length === 3) {
-      localStorage.removeItem(`isShuffled_${resetSubject}`);
-    }
     
     setShowResetPopup(false);
     window.location.reload();
@@ -232,49 +247,64 @@ export default function MainLayout() {
             <div className="flex flex-col w-full gap-space-12 px-space-8 mt-space-8">
               {[
                 { id: 'assignment', label: 'Assignment' },
+                { id: 'nptel', label: 'NPTEL Assignments (old)' },
                 { id: 'practice', label: 'Practice' },
                 { id: 'mock', label: 'Mock Test' }
               ].map(mode => {
-                const isSelected = resetModes.includes(mode.id);
+                const dataExists = hasData(mode.id, resetSubject);
+                const isSelected = resetSelections[resetSubject].includes(mode.id);
                 return (
                   <button
                     key={mode.id}
-                    className="flex items-center gap-space-12 w-full text-left group"
+                    disabled={!dataExists}
+                    className={`flex items-center gap-space-12 w-full text-left group ${!dataExists ? 'opacity-40 cursor-not-allowed' : ''}`}
                     onClick={() => {
-                      setResetModes(prev => 
-                        prev.includes(mode.id) 
-                          ? prev.filter(m => m !== mode.id)
-                          : [...prev, mode.id]
-                      );
+                      if (!dataExists) return;
+                      setResetSelections(prev => {
+                        const current = prev[resetSubject];
+                        const updated = current.includes(mode.id) 
+                          ? current.filter(m => m !== mode.id)
+                          : [...current, mode.id];
+                        return { ...prev, [resetSubject]: updated };
+                      });
                     }}
                   >
                     <div className="relative w-6 h-6 flex shrink-0 items-center justify-center">
                       <span 
-                        className={`material-symbols-outlined absolute text-[24px] transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isSelected ? 'opacity-0 scale-50' : 'opacity-100 scale-100 text-on-surface-variant group-hover:text-primary/70'}`}
+                        className={`material-symbols-outlined absolute text-[24px] transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isSelected && dataExists ? 'opacity-0 scale-50' : 'opacity-100 scale-100 text-on-surface-variant group-hover:text-primary/70'}`}
                       >
                         check_box_outline_blank
                       </span>
                       <span 
-                        className={`material-symbols-outlined absolute text-[24px] text-primary transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isSelected ? 'opacity-100 scale-100' : 'opacity-0 scale-50'}`}
+                        className={`material-symbols-outlined absolute text-[24px] text-primary transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isSelected && dataExists ? 'opacity-100 scale-100' : 'opacity-0 scale-50'}`}
                         style={{ fontVariationSettings: "'FILL' 1" }}
                       >
                         check_box
                       </span>
                     </div>
-                    <span className="font-body-lg text-on-surface">{mode.label}</span>
+                    <span className={`font-label-lg transition-colors ${isSelected && dataExists ? 'text-on-surface' : 'text-on-surface-variant group-hover:text-on-surface'}`}>
+                      {mode.label}
+                    </span>
                   </button>
                 );
               })}
             </div>
 
             <div className="flex gap-space-12 w-full mt-space-8">
-              <button onClick={() => setShowResetPopup(false)} className="flex-1 py-space-12 rounded-full bg-surface-container text-on-surface font-label-lg hover:bg-surface-container-high transition-colors">
+              <button 
+                onClick={() => setShowResetPopup(false)} 
+                className="flex-1 h-12 rounded-full font-label-lg font-bold text-on-surface-variant bg-surface-container hover:bg-surface-container-high transition-colors"
+              >
                 No
               </button>
               <button 
                 onClick={handleReset} 
-                disabled={resetModes.length === 0}
-                className="flex-1 py-space-12 rounded-full bg-red-500 text-white font-label-lg hover:bg-red-600 transition-colors shadow-sm disabled:opacity-50"
+                disabled={resetSelections.rms.length === 0 && resetSelections.sh.length === 0}
+                className={`flex-1 h-12 rounded-full font-label-lg font-bold text-white transition-all shadow-md ${
+                  (resetSelections.rms.length > 0 || resetSelections.sh.length > 0)
+                    ? 'bg-[#FF3B30] hover:bg-[#FF3B30]/90 hover:shadow-lg' 
+                    : 'bg-[#FF3B30]/50 cursor-not-allowed shadow-none'
+                }`}
               >
                 Yes
               </button>

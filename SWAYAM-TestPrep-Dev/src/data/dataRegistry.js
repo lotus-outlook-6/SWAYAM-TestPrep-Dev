@@ -1,8 +1,10 @@
 import rms_assign from './rms_assignment.json';
+import rms_nptel from './rms_nptel.json';
 import rms_prac from './rms_practice.json';
 import rms_mock from './rms_mock.json';
 
 import sh_assign from './sh_assignment.json';
+import sh_nptel from './sh_nptel.json';
 import sh_prac from './sh_practice.json';
 import sh_mock from './sh_mock.json';
 
@@ -13,6 +15,7 @@ export const subjects = {
     icon: 'storefront',
     data: {
       assignment: rms_assign,
+      nptel: rms_nptel,
       practice: rms_prac,
       mock: rms_mock
     },
@@ -30,6 +33,7 @@ export const subjects = {
     icon: 'sentiment_satisfied',
     data: {
       assignment: sh_assign,
+      nptel: sh_nptel,
       practice: sh_prac,
       mock: sh_mock
     },

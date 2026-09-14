@@ -1,0 +1,2067 @@
+[
+  {
+    "id": "1",
+    "text": "The concept of sustainable happiness has been developed by ___",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sigmund Freud",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "John Watson",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "United Nations",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Catherine O'Brien",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "text": "Sustainable happiness takes into account that happiness is interconnected with ___",
+    "options": [
+      {
+        "id": "a",
+        "text": "Other people",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Other species",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Natural environment",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "All of the given",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "text": "___ entails the self being enough (to fulfill needs).",
+    "options": [
+      {
+        "id": "a",
+        "text": "Self-efficacy",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Self-sustenance",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Self-sufficiency",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Self-compassion",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "text": "Sustainable happiness tackles the very idea that quality of life directly depends on constant ___ expansion.",
+    "options": [
+      {
+        "id": "a",
+        "text": "material",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "nutrient",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "pollution",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "city",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "text": "Sustainable happiness is grounded in the view that wellbeing is a/an ___",
+    "options": [
+      {
+        "id": "a",
+        "text": "individual journey",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "collective endeavor",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "genetic product",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "journey towards material possession",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "text": "Which of the following is not a component of the Sustainability Innovation Framework?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Entertain",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Engage",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Design",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Implement",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "text": "___ is the form of happiness which is about fun and the 'feel-good factor' and comes from pleasure and enjoyment.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hedonic wellbeing",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Eudaimonic wellbeing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Instant wellbeing",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Spiritual wellbeing",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "text": "___ is key to Eudaimonia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pleasure",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Entertainment",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Religion",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Transcendence",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "text": "___ is a composite indicator that monitors nine domains of sustainable wellbeing and is given by Bhutan.",
+    "options": [
+      {
+        "id": "a",
+        "text": "National Wellbeing Measure",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Gross Planet Happiness",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Happy Planet Index",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Gross National Happiness Index",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "text": "Which of the following is not one of the three dimensions of happiness as given by Seligman?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Engaged life",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Pleasant life",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Entertaining life",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Meaningful life",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "text": "Education aimed at happiness can be achieved by simply teaching about happiness.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "text": "For formal educational institutions to care for the whole person and their happiness, which of the following should be done?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Promoting extra-curricular activities",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Involving community learning",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Easy access to counselling",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "All of the given",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "text": "Positive education implements components of ___ in schools.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Positive psychology",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Behavioral psychology",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Positive sociology",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Evolutionary psychology",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "text": "Which of the following statements is not true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Schools focus on fostering cognitive development but have no relationship with emotional growth",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Schools serve as a living lab for social behavior",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Schools can help children practice skills that enables them to be caring environmental citizens",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Positive schooling can help children cope with difficulties and become resilient",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "text": "Environmental education assumes that ___",
+    "options": [
+      {
+        "id": "a",
+        "text": "promoting the natural environment's wellbeing will increase the individual's wellbeing",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "promoting an individual's wellbeing will increase overall social good",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "promoting the individual's wellbeing will decrease the natural environment's wellbeing",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "promoting an individual's wellbeing will decrease overall social good",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "text": "One of the main insights of environmental education literature is the importance of promoting ___ that is tightly related to environmental behavior.",
+    "options": [
+      {
+        "id": "a",
+        "text": "nature connectedness",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "social connectedness",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "nature congruence",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "social congruence",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "text": "In the ExConTra learning paradigm, Tra refers to ___",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transformative learning theories",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Traditional learning theories",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Transactional learning theories",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the given",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "text": "Which of the following is not a helpful practice for sustainable teaching?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Avoiding cognitive overload for students",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Discussing environmental success stories",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Engaging students by discussing their definitions of happiness and a quality of life",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Taking a strict moralizing and prescriptive approach to more sustainable lifestyles while teaching students",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "text": "The ___ principle states that, if an action risks causing harm to the public or the environment, and there is no scientific consensus that it is indeed harmful, the burden of proof that it is NOT harmful falls on those taking the action.",
+    "options": [
+      {
+        "id": "a",
+        "text": "eco-rhetoric",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "action",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "prevention",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "precautionary",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "text": "The STHF includes happiness as a consideration to foster more sustainable development outcomes through five distinct stages. Which of the following is not one of them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sustainability interventions",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Participant motivation",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Profit inventory",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Happiness visioning",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "text": "The need hierarchy theory is given by ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Freud",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "O'Brien",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Seligman",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Maslow",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "text": "Happiness as a state of mind includes the following except ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Life satisfaction",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Pleasure",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Positive emotional condition",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Perseverance",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "text": "Which of the following is not one of the ways to promote happiness at work?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Career stagnation",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Work life balance",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Diversity and inclusion",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Flexible culture",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "24",
+    "text": "Which of the following stakeholders do not play a critical and responsible role in building wellbeing at workplace?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Suppliers",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "CEO",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Managers",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "HR professionals",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "25",
+    "text": "______ is an interpersonal process involving the noticing, feeling, sense making, and acting that alleviate the suffering of another person.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Compassion",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Passion",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Psychological safety",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Commitment",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "26",
+    "text": "Which of the following is not a positive emotion?",
+    "options": [
+      {
+        "id": "a",
+        "text": "anger",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "gratitude",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "love",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "amusement",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "27",
+    "text": "___ is the ability to identify, understand, and regulate one's own emotions, as well as the emotions of others.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Emotional smartness",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Self-regulation",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Emotional intelligence",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Self-awareness",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "28",
+    "text": "___ is an individual's ability to adapt and cope with stress, adversity, and challenging life events.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Psychological safety",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Social awareness",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Emotional intelligence",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Resilience",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "29",
+    "text": "___ is the ability to think flexibly and adaptively can help individuals reframe negative experiences and find solutions to challenges.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Emotional flexibility",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Experiential flexibility",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Cognitive flexibility",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Solution flexibility",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "30",
+    "text": "___ competence is the ability to collectively develop and implement innovative actions that further sustainability at the local level and further afield.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strategic",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Collaboration",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Normative",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Systems thinking",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "31",
+    "text": "A key aspect of sustainable organizations is that they are typically led by a ___ model that values transparency and accountability.",
+    "options": [
+      {
+        "id": "a",
+        "text": "government",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "bureaucratic",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "elastic",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "governance",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "text": "CSR stands for ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Corporate social response",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Corporate sustainable response",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Corporate social responsibility",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Conventional sustainable responsibility",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "text": "Which of the following is not one of the common reasons why organizations engage in CSR?",
+    "options": [
+      {
+        "id": "a",
+        "text": "career management",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "reputation management",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "sustain profitability",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "moral obligation",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "text": "CSR is also known as ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Corporate citizenship",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Personal citizenship",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ethical dilemma",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Economic citizenship",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "text": "Corporate sustainability falls under the umbrella term of ESG, which stands for ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Environmental systematic governance",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Ethical and sustainable governance",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Environmental social governance",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Ethical sustainable governance",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "36",
+    "text": "___ refers to a sense of belongingness in an environment where all feel welcomed, accepted, and respected.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inclusion",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Diversity",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Equity",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Equality",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "37",
+    "text": "Which of the following statements is true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Embracing DEI is only a moral imperative, not a strategic one",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "The more diversity in the workplace, the higher number of creative solutions to problems",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Embracing DEI creates rigid and non-flexible organizations",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the given",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "38",
+    "text": "___ refers to the HR practices anchored in the promotion, adoption, and implementation of environmentally sustainable workplace practices which reflect in how the organization manages its people and utilizes their expertise.",
+    "options": [
+      {
+        "id": "a",
+        "text": "White HRM",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Red HRM",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Yellow HRM",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Green HRM",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "39",
+    "text": "Which of the following is not a step that organizations and employers can take to create sustainable workplaces for employee happiness?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Instill a commitment to organizational goals and business ethics",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Give workers lesser control over how they do their work",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Equip team members to take on future challenges and opportunities",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Take steps to foster a sense of social belonging among employees",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "40",
+    "text": "Which of the following is not a core dimension of a resilient organization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Conventional",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Structural",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Strategic",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Emotional",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "text": "Which of the following is not true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sustainable leadership has an activist engagement with the forces that affect it",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Sustainable leaders focus on immediate, short-term gains",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Sustainable leadership is a shared responsibility, that does not unduly deplete human or financial resources",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Sustainable leaders focus on triple bottom line of social, environmental and financial performance",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "42",
+    "text": "Which of the following terms is not commonly used interchangeably with sustainable leadership?",
+    "options": [
+      {
+        "id": "a",
+        "text": "eco-sensitive leadership",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "white leadership",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "green leadership",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "sustainability leadership",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "43",
+    "text": "___ refers to achieving one's highest future potential through a combination of sensing (feeling one's future possibility or purpose) and presence (the state of being in the present moment).",
+    "options": [
+      {
+        "id": "a",
+        "text": "Presencing",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Presenting",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Sensence",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the given",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "44",
+    "text": "___ thinking is often understood with the phrase 'zooming in and out' or seeing the bigger picture.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Systems",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Global",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Transparent",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Formative",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "45",
+    "text": "Which of the following are important while selecting sustainable leaders?",
+    "options": [
+      {
+        "id": "a",
+        "text": "educational level",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "functional/career background",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "international assignment experience",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "all of the given",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "46",
+    "text": "In the Sustainable Leadership Pyramid, which of the following is not a key performance driver?",
+    "options": [
+      {
+        "id": "a",
+        "text": "customer satisfaction",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "quality",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "staff engagement",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "innovation",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "47",
+    "text": "___ is a way of choosing a sustainable lifestyle by making cautious decisions on when, what, and how to consume and prioritizing quality and longevity over quantity.",
+    "options": [
+      {
+        "id": "a",
+        "text": "minimalism",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "maximalism",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "work life balance",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "none of the given",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "48",
+    "text": "The sustainable happiness model in positive psychology by Seligman with five components is referred to by the acronym ___",
+    "options": [
+      {
+        "id": "a",
+        "text": "VERMA",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "XERMA",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "FERMA",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "PERMA",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "49",
+    "text": "Which of the following is not an element of transformative leadership?",
+    "options": [
+      {
+        "id": "a",
+        "text": "service-oriented",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "transference",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "moral responsibility of investigating and applying truth",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "essential nobility of human beings",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "50",
+    "text": "___ is described as a transcendental experience involving meaning in life through service to others or mastery of self-actualization.",
+    "options": [
+      {
+        "id": "a",
+        "text": "calling",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "transposing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "humility",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "charism",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "51",
+    "text": "Seligman distinguishes three aspects of the concept of \"happiness\". Which of the following is not one of them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "pleasure",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "curiosity",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "commitment",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "meaning",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "52",
+    "text": "Strengths like forgiveness, prudence, humility and self-control fall under the virtue of ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "justice",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "temperance",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "courage",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "humanity",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "53",
+    "text": "Which of the following is not one of the components of the competency of critical analysis for sustainability?",
+    "options": [
+      {
+        "id": "a",
+        "text": "compassion and care",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "critical thinking",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "intellectual commitment",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "ethical commitment",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "54",
+    "text": "___ is the production of novel and useful ideas by an individual or small group of individuals.",
+    "options": [
+      {
+        "id": "a",
+        "text": "creativity",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "curiosity",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "zest",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "generosity",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "55",
+    "text": "Which of the following is not a characteristic of the state of flow?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Being unselfconscious",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Time is distorted",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Extreme worry about failure",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Singlemindedness",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "56",
+    "text": "___ refers to a person's advancement in their professional path within an organization.",
+    "options": [
+      {
+        "id": "a",
+        "text": "career growth",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "career way",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "career hill",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "career valley",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "57",
+    "text": "Which of the following statements is not true about nudges?",
+    "options": [
+      {
+        "id": "a",
+        "text": "decision makers should be made to choose a preferred option forcefully",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "should preserve the decision-maker's autonomy",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "steers people in a particular direction without removing options",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "58",
+    "text": "Which of the following is true about Systems 2 thinking?",
+    "options": [
+      {
+        "id": "a",
+        "text": "uncontrolled, effortless",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "unconscious",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "slow and self-aware",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "impulsive",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "59",
+    "text": "Which of the following is true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Happiness is solely determined by external circumstances",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "By adopting positive habits, we can rewire our brains to be happy",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Happiness is not at all dependent on factors like money",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Sustainable happiness comes from outside",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "60",
+    "text": "___ consumption is a form of consumption that is attuned with the safeguard of the environment for the present and future generations.",
+    "options": [
+      {
+        "id": "a",
+        "text": "green",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "white",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "yellow",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "pink",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "61",
+    "text": "On the outer level, sustainable happiness is about a happiness that is ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "focused on individual short term highs",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "impulsive",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "temporary",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "eco-friendly",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "62",
+    "text": "___ is the form of happiness which is about fun and the 'feel-good factor'.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eudaimonic well-being",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Transcendental wellbeing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Hedonic well-being",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "Traditional wellbeing",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "63",
+    "text": "In the HDLB approach by Kasser (2017), which of the following is not a component?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Donating",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Loving",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Being",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Having",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "64",
+    "text": "___ well-being refers to what people have and includes resources such as food, income and assets, among others.",
+    "options": [
+      {
+        "id": "a",
+        "text": "material",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "subjective",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "monetary",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "emotional",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "65",
+    "text": "___ is the sustainable use of ocean resources for economic growth, jobs, ocean health, and to improve livelihoods.",
+    "options": [
+      {
+        "id": "a",
+        "text": "green revolution",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "circular economy",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "blue economy",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "none of the given",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "66",
+    "text": "SLE, an emerging philosophy of learning and teaching founded on principles of sustainability, stands for ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sustainable learning and education",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Sustainability learning enterprise",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Systematic learning and education",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Sustainability for learning and emotional development",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "67",
+    "text": "Which of the following statements is false?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A sustainable curriculum for the future will involve learners intimately in what and how they learn",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A sustainable curriculum for the future aims to thwart awareness about the learning process",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A sustainable curriculum will equip learners to critique the effectiveness of their learning",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the given",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "68",
+    "text": "UNESCO's work on ESD focuses on five main areas. Which of the following is not one of them?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Advancing policy",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Transforming learning environments",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Accelerating local level action",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Building privatization of educational institutions",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "69",
+    "text": "Which of the following is not true?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Religious and cultural values operate together to influence sustainable consumption behavior",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Sustainable consumption behavior is solely dependent on how much money one has",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "There are social and individual motives that lead to sustainable consumption",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Consumption decisions and practices are often guided by trade-offs",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "70",
+    "text": "Which of the following is not a component of the 4P model of sustainable development?",
+    "options": [
+      {
+        "id": "a",
+        "text": "historical",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "human",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "economic",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "environmental",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "71",
+    "text": "ESD in the context of sustainability stands for ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Environment and social development",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Environmental sustainable development",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Education for social development",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Education for sustainable development",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "72",
+    "text": "Target 4.7 of the SDGs- By ___, ensure that all learners acquire knowledge and skills needed to promote sustainable development, including, among others, through education for sustainable development and sustainable lifestyles, human rights, gender equality, promotion of a culture of peace and non-violence, global citizenship and appreciation of cultural diversity and of culture's contribution to sustainable development.",
+    "options": [
+      {
+        "id": "a",
+        "text": "2050",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "2030",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "2040",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "2025",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "73",
+    "text": "Which of the following is not true about ESD?",
+    "options": [
+      {
+        "id": "a",
+        "text": "empowers exclusively the young population",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "is a lifelong learning process",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "enhances the cognitive, socio-emotional and behavioral dimensions of learning",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "encompasses learning content and outcomes, pedagogy and the learning environment itself",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "74",
+    "text": "___, as a facet of ESD, is characterized by the attempt to recognize and partake in a dialogue, inclusive of different viewpoints, on issues related to sustainable development.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pluralism",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Action competence",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Singularism",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Action sustainability",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "75",
+    "text": "A holistic and integrated approach to sustainability with four dimensions includes the following components except ___.",
+    "options": [
+      {
+        "id": "a",
+        "text": "natural",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "social",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "spiritual",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "political",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "76",
+    "text": "Adoption of sustainability principles takes the form of changes in employees' values and beliefs towards more ethical and more responsible values at the ___ level of corporate sustainability.",
+    "options": [
+      {
+        "id": "a",
+        "text": "value",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "surface",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "underlying",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "external",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "77",
+    "text": "Which of the following statements is true with respect to ESD and EST?",
+    "options": [
+      {
+        "id": "a",
+        "text": "EST insist that change must take place at a singular level",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Sustainable behavior will not materialize effectively unless it is supported by community based social structures",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Education must facilitate the structural change exclusively",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "EST is seen as the response for behavioral and spiritual change",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "78",
+    "text": "To coordinate actions and efforts in the field of climate change education the ___ was launched in 2022 during the UN Secretary General's Summit on Transforming Education.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Climate change partnership",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "TrashHack campaign",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Crisis partnership",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Greening Education Partnership",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "79",
+    "text": "Which of the following is not true about ESG?",
+    "options": [
+      {
+        "id": "a",
+        "text": "ESG drives performance",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "ESG increases risk but drives value creation",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "ESG drives investment returns",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "ESG has become an enabler of access to capital",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "80",
+    "text": "The ___ initiative is a framework that helps to identify, understand, communicate, develop, and integrate the inner skills needed for sustainable development.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inner Development Goals",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Inner Sustainability",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Internal development",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Internal Sustainability",
+        "is_correct": false
+      }
+    ]
+  }
+]

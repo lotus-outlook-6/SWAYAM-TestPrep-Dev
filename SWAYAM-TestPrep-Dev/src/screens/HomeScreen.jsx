@@ -113,6 +113,24 @@ export default function HomeScreen() {
             </div>
           </div>
           
+          {/* NPTEL Assignments (old) */}
+          <div 
+            onClick={() => setActiveMode('nptel')}
+            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.97] ${getCardStyle('nptel')}`}
+            role="radio" 
+            aria-checked={activeMode === 'nptel'}
+          >
+            <div className="flex items-center gap-space-16 min-w-0">
+              <div className={`w-12 h-12 rounded-xl flex items-center justify-center transition-colors flex-shrink-0 ${getIconStyle('nptel')}`}>
+                <span className="material-symbols-outlined text-[24px]">history_edu</span>
+              </div>
+              <h3 className="font-headline-sm text-headline-sm text-on-surface truncate">NPTEL Assignments (old)</h3>
+            </div>
+            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${getTickStyle('nptel')}`}>
+              <span className={`material-symbols-outlined text-[16px] font-bold`}>check</span>
+            </div>
+          </div>
+          
           {/* Practice Questions */}
           <div 
             onClick={() => setActiveMode('practice')}

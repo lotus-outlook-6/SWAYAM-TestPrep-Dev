@@ -1,0 +1,1872 @@
+[
+  {
+    "id": "1",
+    "text": "Out of the three statements (S1-S3) given below, which amongst these is not true/erroneous about retailing?\nS1: The word retailing has been derived from a Spanish word, retaillier which means to cut a piece off from the bulk.\nS2: Retailing takes account of both products and services.\nS3: Retailing encompasses the coordination of business activities from end to end, from manufacturing to delivery to post-delivery services to the customer.",
+    "options": [
+      {
+        "id": "a",
+        "text": "S1 is erroneous and not true",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "S2 is erroneous and not true",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S3 is erroneous and not true",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "text": "The founder of Walmart is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jeff Bezos",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Sam Walton",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Peter Buck",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Nick Powell",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "text": "Slotting fees can be defined as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A fee paid to the manufacturers by retailers to get (some) space on the retail shelves.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "A fee paid by the manufacturers to retailers to get (some) space on the retail shelves.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "A fee paid by the wholesalers to retailers to get (some) space on the retail shelves.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "A fee paid by the retailer to wholesalers to get (some) space on the retail shelve",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "text": "P&G Shiksha can be termed as a:",
+    "options": [
+      {
+        "id": "a",
+        "text": "CSR Program",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Pseudo Retailing Strategy",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Manufacturing Strategy",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Retailing Intersection 4.0",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "text": "The difference between what a customer pays for a product or service and the bundle of benefits the customer receives is termed as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Customer Delight",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Customer Value",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Consumer Perception",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Customer Expectation",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "text": "Providing training opportunities to the retail staff can be counted as a _______________ in view of the execution of retailing operations.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Direct impact of retailing",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Indirect impact of retailing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Pseudo impact of retailing",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "text": "State whether the following is True or False: Emotional Labor is all about managing feelings and expressions while at work but is only relevant for employees working at back-end operations.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "text": "State whether the following is True or False: 'Retail-tainment' is a myth and does not exist.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "text": "What did Debjani Ghosh, President, Nasscom point out about the Retail 4.0?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Retail 4.0 is just an extension of Retail 3.0 and has very less offerings to the economic development.",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Retail 4.0 is rapidly evolving to offline+online (O+O) retail models that will bring an incremental economic contribution, job growth, and exports.",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Retail 4.0 is rapidly evolving to only offline retail models that will bring an incremental economic contribution, job growth, and exports.",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Retail 4.0 is rapidly evolving to online (O+O) retail models that will bring an incremental economic contribution, job growth, and exports.",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "text": "Given the 4 statements (S1-S4) given below identify the right combination of True and False statements.\nS1: The only thing strategic about modern-day retailing is pricing.\nS2: Slotting fee is a myth. It doesn't exist for real.\nS3: When we discuss the volition of retailing, it excludes shandy markets.\nS4: Retail sector indeed offers a great deal of both economic and social significance.",
+    "options": [
+      {
+        "id": "a",
+        "text": "S1 (F), S2 (T), S3 (T) and S4 (F)",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "S1 (F), S2 (T), S3 (F) and S4 (F)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S1 (F), S2 (F), S3 (F) and S4 (T)",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "S1 (F), S2 (F), S3 (T) and S4 (F)",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "text": "Out of the three statements (S1-S3) given below, which amongst these is not true/erroneous about retailing?\nS1: Customer journey maps can be used to identify spots for creating value for customers.\nS2: Customer journey maps indicate series of interactions that a customer has with the product or service offering or the brand.\nS3: Customer journey maps can only be used for customers that are not loyal.",
+    "options": [
+      {
+        "id": "a",
+        "text": "S1 is erroneous and not true",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "S2 is erroneous and not true",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S3 is erroneous and not true",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "text": "Who proposed the Theory of Wheel of Retailing?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Malcolm P. McNair",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Falcon Dsouza",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Stanly C. Hollander",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "text": "Identify the context from the words or phrases given below: 'Innermost zone' 'Commercial and economic hub of the city' 'High population density' 'High land values'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inner City",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Outer City",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Central Business District",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "text": "________________ occurs when a firm performs more than one set of activities in the channel, like a retailer maintaining its own distribution centers to supply to its stores.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Serial Integration",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Double Counting",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Simultaneous Integration",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Vertical Integration",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "text": "Identify the context from the words or phrases given below: 'Stores in residential areas' 'Usually offer small, limited line of goods' 'High turnover convenience products' 'Operate on low profit margins'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Convenience Stores",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Hybrid Stores",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Exclusive Stores",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "text": "The full form of the AIDA Model which describes the four stages of a consumer purchase decision is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Attention, Interest, Desire, and Action",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Awareness, Interest, Desire, and Action",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Acknowledgement, Identification, Decision and Appreciation",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "Acceptance, Interest, Decision and Appraisal",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "text": "State whether the following is True or False: Big-bazaar's Tasty Treat, which means launching ones own private label, is an example of forward integration in the supply chain.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "text": "State whether the following is True or False: 'No' of merchandise categories offered by the retailer is called as assortment.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "text": "The Retail Accordion Theory was given by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Malcolm P. McNair",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Falcon Dsouza",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Stanly C. Hollander",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "text": "Given the 4 statements (S1-S4) given below identify the right combination of True and False statements.\nS1: In multi-channel retailing, all channels are fully integrated.\nS2: In Omni-channel retailing, the channels are not only integrated but products are always equally priced on these channels by using 'pay what you want' pricing.\nS3: Retail marketing strategy is devoid of financial strategy.\nS4: Personalized Marketing can be used as a means to build loyalty.",
+    "options": [
+      {
+        "id": "a",
+        "text": "S1 (F), S2 (T), S3 (T) and S4 (F)",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "S1 (F), S2 (F), S3 (F) and S4 (T)",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "S1 (F), S2 (T), S3 (T) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "S1 (T), S2 (F), S3 (T) and S4 (F)",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "text": "Out of the five statements (S1-S5) given below, which amongst these is not true/erroneous about retailing concepts?\nS1: Kahn's retailing success matrix was proposed by legendary marketing scholar T. Levitt.\nS2: As per Kahn's retailing success matrix, being frictionless is an aspect of removing or decreasing pain points.\nS3: Retail proposition is all about the benefits that a retailer offers only to profitable customers.\nS4: As per the Kahn's retailing success matrix, private labels brands can be associated with offering brand superiority or leading with brands.\nS5: Product benefits and customer experience are two key facets of Kahn's retailing success matrix.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only S1 is erroneous and not true",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "S1, S3 and S4 are erroneous and not true",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "S1, S2, S3 and S5 are erroneous and not true",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "text": "WOW stories or the Mystique (as an inherent part of culture) in view of creating unforgettable customer experiences can be prominently associated with ________________.",
+    "options": [
+      {
+        "id": "a",
+        "text": "D-Mart",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Nature's Basket",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ritz Carton",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "text": "Identify the context from the words or phrases given below: 'Point of Sale (POS) Systems' 'E-commerce platforms' 'Mobile technology' 'Intelligence System' 'Contactless Payments' 'Artificial Intelligence (AI) and Chatbots'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Technology in Retailing",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Geo-fencing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Both of the above",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "24",
+    "text": "In view of consumer decision making processes, broadly, _____________ signifies the set of strategies which aim at reaching out, and informing and persuading shoppers to buy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Input",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Process",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Output",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "25",
+    "text": "Identify the context from the words or phrases given below: 'Perceived as an expert' 'Product category or categories' 'Offers informal advice'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reference Group",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Opinion Leader",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Opinion Maker",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "26",
+    "text": "As per Herzberg Two factor Theory of Motivation, absence of ___________ factors lead to dissatisfaction or demotivation.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hygiene Factors",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Inequality Factors",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Appreciation Factors",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "27",
+    "text": "State whether the following is True or False: Robotics and Automation is a myth and does not exist in retailing.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "28",
+    "text": "State whether the following is True or False: As per the celebrated scholar, Edward M Tauber, 'Role playing is one of the key aspect of shopping motives or for understanding why people shop'.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "29",
+    "text": "State whether the following is True or False: The difference between search and experience products can never be minimized via using technology in terms of online diagnostics of products.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "30",
+    "text": "Given the 4 statements (S1-S4) given below identify the right combination of True and False statements.\nS1: Customer centric approach never focuses on new customers.\nS2: If a retail salesman has a presentations vs. situational questions approach, this ideology can be used as parameter for understanding customer centric approach\nS3: Theoretically, customer centric approach also focuses on forced closing.\nS4: Customer centric selling is product focused; it avoids a solutions driven approach.",
+    "options": [
+      {
+        "id": "a",
+        "text": "S1 (F), S2 (T), S3 (T) and S4 (F)",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "S1 (F), S2 (F), S3 (F) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S1 (F), S2 (T), S3 (T) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "S1 (F), S2 (T), S3 (F) and S4 (F)",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "31",
+    "text": "Out of the five statements (S1-S5) given below, which amongst these is not true/erroneous about Private Label Brands?\nS1: Private label brands are always inexpensive as compared to National Level Brands.\nS2: Private label brands even today play no role in making the competition fierce.\nS3: Private labels were initially seen as a cheap and nasty substitute for the real thing.\nS4: There is no concept like generic private labels. All private label brands are 'copycat' products.\nS5: There is certainly a distinction between private labels and counterfeit products.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only S1 is erroneous and not true",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Only S1, S3 and S4 are erroneous and not true",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S1, S2 and S4 are erroneous and not true",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "text": "'Best Performance Price Ratio' as an inherent part of the existence or creation of those products can be strongly associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Copycat",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Me too Private Labels",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Value Innovators",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "text": "Identify the context from the words or phrases given below: 'An item that is offered at a loss' 'To draw more people' 'Into a store'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anchor Product",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Loss Leader",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Freemium Product",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "text": "______________ is a process of obtaining input, suggestions, and solutions from a large group of people, typically through an open call or online platform.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Crowd lending",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Crowd picking",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Crowd sourcing",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "text": "Identify the context from the words or phrases given below: 'the design, deployment, coordination, and evaluation of channels' 'enhance customer value' 'effective customer acquisition, retention, and development'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Multi-channel retailing",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Free riding",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Meta market channel",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "36",
+    "text": "_______________ focuses on increasing the lifetime value of customers by upselling, cross-selling and fostering long-term relationships.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Customer Equalization",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Customer Development",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Customer Creation",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "37",
+    "text": "State whether the following is True or False: Research Shopping Phenomenon cannot be considered as a challenge for retailers.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "38",
+    "text": "State whether the following is True or False: In omni-channel retailing, retailer objectives are always defined in view of cross channel objectives.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "39",
+    "text": "________________ occurs when customers collect information from online channel of company X but purchase from online channel of company Y.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Loyal Free Riding",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Negative Free Riding",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Cross-Channel Free Riding",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "40",
+    "text": "Given the 4 statements (S1-S4) given below identify the right combination of True and False statements.\nS1: In multi-channel retailing, only product variety for consumers is enhanced, however they only get access to just one touch point.\nS2: Searching information for products is not an aspect of multi-channel and omni-channel retailing, it only takes account of making a purchase or selling.\nS3: Jumping across different channels while shopping is called Hybrid shopping.\nS4: Researching product in one channel and purchasing from other is called research shopping.",
+    "options": [
+      {
+        "id": "a",
+        "text": "S1 (F), S2 (T), S3 (T) and S4 (F)",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "S1 (F), S2 (F), S3 (F) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S1 (F), S2 (F), S3 (T) and S4 (T)",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "S1 (F), S2 (T), S3 (F) and S4 (F)",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "text": "______________ is shaped by various factors, including its visual identity (logo, colors, typography: art of arranging texts and letters), messaging and communication strategies, product quality, customer service, corporate social responsibility initiatives, and overall customer experiences.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Brand Re-resonance",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Brand Image",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Brand Mystification",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "42",
+    "text": "Identify the context from the words or phrases given below: 'Sincerity' 'Excitement' 'Sophistication' 'Competence' 'Ruggedness'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Brand Resonance Parameters",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Brand Value Checklist",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Brand Personality Traits",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "43",
+    "text": "Out of the five statements (S1-S5) given below, which amongst these is not true/erroneous in context of Sustainable Competitive Advantage (SCA)?\nS1: SCA is only applicable in context of multi-national retailers that have presence on global levels.\nS2: One way to have long-term SCA is to have more employees irrespective of their skills and knowledge.\nS3: Exclusive offerings can certainly be a source of long-term SCA.\nS4: Convenient locations as a source of SCA is more sustainable.\nS5: SCA must be something which should not be easily copied by competitors.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only S1 and S2 are erroneous and not true",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Only S1, S3 and S4 are erroneous and not true",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S1, S2 and S4 are erroneous and not true",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "44",
+    "text": "_______________ is precisely used to understand a retailer's standing in relation to its competitions",
+    "options": [
+      {
+        "id": "a",
+        "text": "Positioning Nexus",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Perceptual Map",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Competitive Nexus Map",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "45",
+    "text": "Identify the context from the words or phrases given below: 'What business are we in?' 'What should our business be in future?' 'Who are our customers?' 'What are our capabilities?' 'What is that we want to accomplish?'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Business Vision",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Business Values",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Business Mission",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "46",
+    "text": "_______________ is an analysis of threat and opportunities in the retail environment in conjunction with the strengths and weaknesses of a retail business relative to its competitors.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Situation Audit",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Business Penetration Audit",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Business Diversification Audit",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "47",
+    "text": "State whether the following is True or False: When existing retail formats target new market segments, it is called market penetration.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "48",
+    "text": "State whether the following is True or False: Mystery shopping can only be used for luxury products.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "49",
+    "text": "A segment that a retailer decides to focus its resources on or channelize its resources towards is called as a _________________.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Positioned Market Segment",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Target Market Segment",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Fixated Market Segment",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "50",
+    "text": "Given the 4 statements (S1-S4) below identify the right combination of True and False statements.\nS1: Positioning exists in the mind of retailer only; customers have nothing to do with that.\nS2: Both points of difference and points of parity can be associated with positioning.\nS3: Positioning is always focused on pricing.\nS4: Positioning and Brand equity are the same.",
+    "options": [
+      {
+        "id": "a",
+        "text": "S1 (F), S2 (T), S3 (F) and S4 (F)",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "S1 (F), S2 (F), S3 (F) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S1 (F), S2 (F), S3 (T) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "S1 (F), S2 (T), S3 (F) and S4 (F)",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "51",
+    "text": "______________ is about setting a relatively lower price for the product or service to quickly capture market share.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Price Skimming",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Bundle Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Penetration Pricing",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "52",
+    "text": "Dr. Bhoomika Ganguly while delivering a lecture to students on pricing at Institute of Marketing Studies, Suratkal was telling them how Zensar limited, a manufacturer of headphones, charges the highest initial price that customers will pay and then lowers the prices over time. Can you recollect which strategy is Dr. Ganguly referring to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Price Skimming",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Bundle Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Penetration Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "53",
+    "text": "Identify the context from the words or phrases given below: 'Prices' 'Set based on perceived value' 'Provided to customers' 'Quality, features, benefits and customer perceptions'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Perceived Cost Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Pay When You Want Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Dynamic Pricing",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "54",
+    "text": "______________ is used to supplement a physical store's inventory.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Additional Aisle",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Endless Aisle",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Aisle E-Section",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "55",
+    "text": "Identify the context from the words or phrases given below: 'Based upon the number of each SKU in the assortment plan' 'buyer wants to have' 'available in each store for purchase'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Model Stock Plan",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Demand Supply Plan",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Sell Through Planning",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "56",
+    "text": "The practice of monitoring and improving the distribution channels a business uses to market its goods or services is referred to as ______________.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Channel Marketing",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Channel Management",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Channel Decoupling",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "57",
+    "text": "State whether the following is True or False: Store within a store is a reality in the present retailing dynamics. It is not a myth.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "58",
+    "text": "State whether the following is True or False: Accessibility to a store only covers natural barriers not artificial.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "59",
+    "text": "Consumer's ability to see the store from the street is referred to as ______________.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Street View",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Visibility",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Eagle's Street View",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "60",
+    "text": "Given the 4 statements (S1-S4) below identify the right combination of True and False statements.\nS1: As per the maintenance increase recoupment lease, landlord can increase the rent if insurance, property taxes or utility bills increase.\nS2: Concerning the graduated lease agreement, the rent increases by a fixed amount over a specified period of time.\nS3: A percentage lease can have both specified maximum and specified minimum.\nS4: On the basis of a fixed rate lease, a retailer pays a fixed amount per month over the life of the lease.",
+    "options": [
+      {
+        "id": "a",
+        "text": "S1 (T), S2 (T), S3 (T) and S4 (T)",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "S1 (F), S2 (F), S3 (F) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S1 (F), S2 (F), S3 (T) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "S1 (F), S2 (T), S3 (F) and S4 (F)",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "61",
+    "text": "Rohan Sharma decided to reject the offer for a sales job in a retail establishment located at Annapurna Marg in New Delhi because it was primarily based on incentives and there was no fixed pay. This can be associated with which of the Maslow's need hierarchy facets?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Social needs",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Self-actualization needs",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Esteem Needs",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "62",
+    "text": "_______________ is referred to as the systematic process of collecting information about a job. This also entails identifying essential activities which can be associated with a job and are utilized to determine the qualifications of potential employees.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Job Specification",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Job Grouping",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Job Analysis",
+        "is_correct": true
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "63",
+    "text": "Identify the context from the words or phrases given below: 'Tasks, duties, function and responsibilities of a position' 'Activities employees need to perform' 'Performance expectations' 'Expressed in quantitative terms'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Job Description",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Job Specification",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Conjoint Job Analysis",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "64",
+    "text": "_______________ is the practice of posting job openings on websites like LinkedIn, Twitter, Facebook, and Instagram as well as interacting with industry insiders and potential applicants through these platforms.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Social media recruiting",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Dotcom recruiting",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Z Recruiting",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "65",
+    "text": "State whether the following is True or False: The Two Factor (Hygiene and Motivation) theory of motivation was proposed by the scholar J. Stacey Adams.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "66",
+    "text": "State whether the following is True or False: The insurance sector can be associated with security needs as per Maslow's need hierarchy.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "67",
+    "text": "State whether the following is True or False: Equity theory of motivation was proposed by the scholar J. Stacey Adams.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "68",
+    "text": "State whether the following is True or False: \"On the Job\" Methods of Training can only be used for new employees or new joiners in the organization.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "69",
+    "text": "A retail store's check-out area is referred to as ______________. It can also be called a place where check-out counters are placed. In other words, here is where customers go to make their payment for their purchases.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cash-map",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Cashwrap",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Cash-pay",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "70",
+    "text": "Given the 4 statements (S1-S4) given below identify the right combination of True and False statements.\nS1: Recruitment is often called a negative process by HR practitioners and experts because of its nature of filtering out applicants in large numbers.\nS2: The facet of development as a part of 'Training and Development' mechanism in an organization only applies to mid-level managers.\nS3: Hygiene factors can be a source of all three sides; satisfaction, dissatisfaction, and motivation.\nS4: Employee referrals are an external source of recruitment.",
+    "options": [
+      {
+        "id": "a",
+        "text": "S1 (F), S2 (F), S3 (F) and S4 (F)",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "S1 (F), S2 (F), S3 (F) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S1 (F), S2 (F), S3 (T) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "S1 (F), S2 (T), S3 (F) and S4 (F)",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "71",
+    "text": "State whether the following is True or False: Ms. Inaya, who recently finished her class on multi-channel retailing, wanted to reconfirm the meaning of showrooming from her friends. She asked Dhanalakshmi Iyer if showrooming is all about collecting information online and then purchasing the same or similar products offline. And Dhanalakshmi nodded on the same, indicating a yes. However, their another batchmate, Shrikant who was hearing the conversation said, showrooming is about collecting information offline and purchasing online. Who do you think is correct?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Only Shrikant is correct",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Both Inaya and Dhanalakshmi are correct",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "None of them is correct",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "All of them are correct",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "72",
+    "text": "Showrooming can be associated with both ______________ and ______________ facets.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Intentional and Situational",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Intentional and Pseudo-Situational",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Pseudo-Intentional and Situational",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "73",
+    "text": "Identify the context from the words or phrases given below: 'Computer-generated perception of the actual world' 'Interactive experience' 'Users may engage with both the actual and virtual world'",
+    "options": [
+      {
+        "id": "a",
+        "text": "Augmented Reality",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Virtual Reality",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Second World",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the Above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "74",
+    "text": "In case of _________________ users cannot see their surroundings in the real world.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Augmented Reality 3.0",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "Virtual Reality",
+        "is_correct": true
+      },
+      {
+        "id": "c",
+        "text": "Both of the above",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "75",
+    "text": "State whether the following is True or False: Stimulating feelings of regret concerning 'product mismatch' if they purchase online can be used as strategy for countering showrooming customers by offline retailers.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "76",
+    "text": "State whether the following is True or False: Price matching is the only solution for showrooming. In order to handle showrooming customers, the retailers can only rely on offering price matching guarantee. No other strategies will work out for this.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "77",
+    "text": "State whether the following is True or False: Virtual reality tactics can only be used for luxury products.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "78",
+    "text": "State whether the following is True or False: Raghav Chaddha before purchasing laptop first went to an offline store to collect information and then moved to another offline store to buy the laptop. This is a critical case of webrooming.",
+    "options": [
+      {
+        "id": "a",
+        "text": "True",
+        "is_correct": false
+      },
+      {
+        "id": "b",
+        "text": "False",
+        "is_correct": true
+      }
+    ]
+  },
+  {
+    "id": "79",
+    "text": "______________ has just the most basic functionality, yet they are sufficient to attract customers. Only after receiving adequate input from the product's early consumers is the finished product launched into the market.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Minimum Viable Product",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "Minimum Developed Product",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "Minimum Sorted Product",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "None of the above",
+        "is_correct": false
+      }
+    ]
+  },
+  {
+    "id": "80",
+    "text": "Given the 4 statements (S1-S4) given below identify the right combination of True and False statements.\nS1: Only Augmented reality can be used in retailing. Virtual retailing mechanics have found least applicability in retailing and shopping world but have been applied to gaming.\nS2: Both showrooming and webrooming are critical challenges for retailers.\nS3: Webrooming is always situational, it can never be intentional, unlike showrooming which can be both situational and intentional.\nS4: Both showrooming and webrooming are outcomes of multi-channel and omni-channel retailing environments.",
+    "options": [
+      {
+        "id": "a",
+        "text": "S1 (F), S2 (T), S3 (F) and S4 (T)",
+        "is_correct": true
+      },
+      {
+        "id": "b",
+        "text": "S1 (F), S2 (F), S3 (F) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "c",
+        "text": "S1 (F), S2 (F), S3 (T) and S4 (T)",
+        "is_correct": false
+      },
+      {
+        "id": "d",
+        "text": "S1 (F), S2 (T), S3 (F) and S4 (F)",
+        "is_correct": false
+      }
+    ]
+  }
+]
