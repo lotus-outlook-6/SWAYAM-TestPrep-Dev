@@ -28,12 +28,13 @@ yarn-debug.log*
 yarn-error.log*
 
 # Python cache (if any)
-# Large PDF resources (excluded from repo)
-Sustainable Happiness/*.pdf
-!Sustainable Happiness/SH Week 1-8.pdf
-Retail Marketing Strategy/*.pdf
-!Retail Marketing Strategy/RMS Week 1-8.pdf
-SWAYAM-TestPrep-Dev/public/pdfs/*notes.pdf
+# Large PDF resources
+# (Removed to allow tracking these files in git)
+# Sustainable Happiness/*.pdf
+# !Sustainable Happiness/SH Week 1-8.pdf
+# Retail Marketing Strategy/*.pdf
+# !Retail Marketing Strategy/RMS Week 1-8.pdf
+# SWAYAM-TestPrep-Dev/public/pdfs/*notes.pdf
 
 __pycache__/
 *.py[cod]

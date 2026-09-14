@@ -27,93 +27,23 @@ export default function QuizScreen() {
   const [streak, setStreak] = useState(0);
   
   // Timer Animation Logic
-  const [isSpinning, setIsSpinning] = useState(false);
   const handRef = useRef(null);
-  const rotationRef = useRef(0);
-  const targetRotationRef = useRef(720); // 2 rotations
-  const rafRef = useRef(null);
 
   useEffect(() => {
-    let lastTime = null;
-    
-    const applySimulatedTheme = (deg) => {
-      const normalized = deg % 720;
-      let theme = 'amoled'; // 12 AM - 4 AM
-      if (normalized >= 120 && normalized < 450) theme = 'light'; // 4 AM - 3 PM
-      else if (normalized >= 450 && normalized < 540) theme = 'sepia'; // 3 PM - 6 PM
-      else if (normalized >= 540 && normalized < 720) theme = 'grey'; // 6 PM - 12 AM
-      
-      document.documentElement.setAttribute('data-theme', theme);
-    };
-
-    if (isSpinning) {
-      document.documentElement.setAttribute('data-easter-egg', 'true');
-      
-      const animate = (time) => {
-        if (lastTime === null) lastTime = time;
-        const delta = time - lastTime;
-        lastTime = time;
-        
-        rotationRef.current += delta * 0.006;
-        applySimulatedTheme(rotationRef.current);
-        
-        if (rotationRef.current >= targetRotationRef.current) {
-          rotationRef.current = targetRotationRef.current;
-          if (handRef.current) {
-            handRef.current.style.transition = 'none';
-            handRef.current.style.transform = `rotate(${rotationRef.current}deg)`;
-          }
-          setIsSpinning(false);
-          return;
-        }
-
-        if (handRef.current) {
-          handRef.current.style.transition = 'none';
-          handRef.current.style.transform = `rotate(${rotationRef.current}deg)`;
-        }
-        rafRef.current = requestAnimationFrame(animate);
-      };
-      rafRef.current = requestAnimationFrame(animate);
-    } else {
-      document.documentElement.removeAttribute('data-easter-egg');
-      document.documentElement.setAttribute('data-theme', getThemeForTime());
-      
-      const mod = rotationRef.current % 360;
-      let targetRot = rotationRef.current;
-      if (mod > 0 && mod < 360) {
-          if (mod < 180) targetRot -= mod;
-          else targetRot += (360 - mod);
-      }
-      rotationRef.current = targetRot;
+    const handleRotation = (e) => {
+      const { angle, spinning } = e.detail;
       if (handRef.current) {
-        handRef.current.style.transition = 'transform 0.4s cubic-bezier(0.4, 0, 0.2, 1)';
-        handRef.current.style.transform = `rotate(${targetRot}deg)`;
+        handRef.current.style.transition = spinning ? 'none' : 'transform 0.4s cubic-bezier(0.4, 0, 0.2, 1)';
+        handRef.current.style.transform = `rotate(${angle}deg)`;
       }
-    }
+    };
     
-    return () => {
-      if (rafRef.current) cancelAnimationFrame(rafRef.current);
-    };
-  }, [isSpinning]);
-
-  // Clean up easter egg overrides if user navigates away mid-spin
-  useEffect(() => {
-    return () => {
-      document.documentElement.removeAttribute('data-easter-egg');
-      document.documentElement.setAttribute('data-theme', getThemeForTime());
-    };
+    window.addEventListener('clockRotation', handleRotation);
+    return () => window.removeEventListener('clockRotation', handleRotation);
   }, []);
 
   const toggleSpinning = () => {
-    setIsSpinning(prev => {
-       if (!prev) {
-           // Start a new 720deg cycle from current rotation
-           const currentMod = rotationRef.current % 360;
-           // Treat nearest snap position as the start of 12 AM (0 deg)
-           targetRotationRef.current = (rotationRef.current - currentMod) + 720;
-       }
-       return !prev;
-    });
+    window.dispatchEvent(new Event('toggleEasterEgg'));
   };
   
   // Store all answers for state preservation
@@ -214,11 +144,13 @@ export default function QuizScreen() {
 
   // Timer effect
   useEffect(() => {
+    if (isFinished || hasEvaluated) return;
+    
     const timerId = setInterval(() => {
       setTimeLeft(prev => Math.max(0, prev - 1));
     }, 1000);
     return () => clearInterval(timerId);
-  }, []);
+  }, [isFinished, hasEvaluated]);
 
   const formatTime = (seconds) => {
     const h = Math.floor(seconds / 3600);

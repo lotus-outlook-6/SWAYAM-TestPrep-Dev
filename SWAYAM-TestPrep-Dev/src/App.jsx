@@ -39,11 +39,118 @@ export function getThemeForTime(date = new Date()) {
 function App() {
   const [locked, setLocked] = useState(!getIsUnlocked());
   const timerRef = useRef(null);
+  const [isSpinning, setIsSpinning] = useState(false);
+  const [easterEggType, setEasterEggType] = useState('assessment');
+  const rotationRef = useRef(0);
+  const rafRef = useRef(null);
+
+  useEffect(() => {
+    let lastTime = null;
+    let intervalId = null;
+    
+    const applySimulatedTheme = (deg) => {
+      const normalized = deg % 720;
+      let theme = 'amoled'; // 12 AM - 4 AM
+      if (normalized >= 120 && normalized < 450) theme = 'light'; // 4 AM - 3 PM
+      else if (normalized >= 450 && normalized < 540) theme = 'sepia'; // 3 PM - 6 PM
+      else if (normalized >= 540 && normalized < 720) theme = 'grey'; // 6 PM - 12 AM
+      
+      document.documentElement.setAttribute('data-theme', theme);
+    };
+
+    if (isSpinning) {
+      document.documentElement.setAttribute('data-easter-egg', 'true');
+      const startTime = performance.now();
+      
+      if (easterEggType === 'assessment') {
+        const animate = (time) => {
+          if (lastTime === null) lastTime = time;
+          const delta = time - lastTime;
+          lastTime = time;
+          
+          rotationRef.current += delta * 0.006; // Slow 2 cycles over 2 minutes
+          applySimulatedTheme(rotationRef.current);
+          window.dispatchEvent(new CustomEvent('clockRotation', { detail: { angle: rotationRef.current, spinning: true }}));
+          
+          if (time - startTime >= 120000) {
+            setIsSpinning(false);
+            return;
+          }
+
+          rafRef.current = requestAnimationFrame(animate);
+        };
+        rafRef.current = requestAnimationFrame(animate);
+      } else {
+        // Global mode: cycle every 5 seconds
+        const themes = ['light', 'sepia', 'grey', 'amoled'];
+        let currentIndex = 0;
+        document.documentElement.setAttribute('data-theme', themes[currentIndex]);
+        
+        intervalId = setInterval(() => {
+          const elapsed = performance.now() - startTime;
+          if (elapsed >= 60000) { // Stop after 1 minute
+            setIsSpinning(false);
+            return;
+          }
+          currentIndex = (currentIndex + 1) % themes.length;
+          document.documentElement.setAttribute('data-theme', themes[currentIndex]);
+        }, 5000);
+      }
+    } else {
+      document.documentElement.removeAttribute('data-easter-egg');
+      document.documentElement.setAttribute('data-theme', getThemeForTime());
+      
+      if (easterEggType === 'assessment') {
+        const mod = rotationRef.current % 360;
+        let targetRot = rotationRef.current;
+        if (mod > 0 && mod < 360) {
+            if (mod < 180) targetRot -= mod;
+            else targetRot += (360 - mod);
+        }
+        rotationRef.current = targetRot;
+        window.dispatchEvent(new CustomEvent('clockRotation', { detail: { angle: targetRot, spinning: false }}));
+      }
+    }
+    
+    return () => {
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+      if (intervalId) clearInterval(intervalId);
+    };
+  }, [isSpinning, easterEggType]);
+
+  useEffect(() => {
+    const handleToggle = () => {
+      setIsSpinning(prev => {
+        if (!prev) {
+          const isAssessment = window.location.pathname.endsWith('/assessment');
+          setEasterEggType(isAssessment ? 'assessment' : 'global');
+        }
+        return !prev;
+      });
+    };
+
+    const handleKeyDown = (e) => {
+      if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+      if (e.key === 'T') {
+        const isAssessment = window.location.pathname.endsWith('/assessment');
+        if (isAssessment) return; // 'T' key disabled in assessment mode
+        handleToggle();
+      }
+    };
+    
+    window.addEventListener('keydown', handleKeyDown);
+    window.addEventListener('toggleEasterEgg', handleToggle);
+    
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      window.removeEventListener('toggleEasterEgg', handleToggle);
+    };
+  }, []);
 
   useEffect(() => {
     // Apply global time-based theme
     const applyTheme = () => {
-      // Don't override if easter egg is active (handled via a global class or just let easter egg override data-theme directly)
+      // Don't override if easter egg is active
       if (document.documentElement.hasAttribute('data-easter-egg')) return;
       document.documentElement.setAttribute('data-theme', getThemeForTime());
     };

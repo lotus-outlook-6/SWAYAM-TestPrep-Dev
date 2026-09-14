@@ -66,9 +66,9 @@ export default function HomeScreen() {
     const isCompleted = completedModes[mode];
     
     if (isCompleted) {
-      return 'bg-[#4caf50] text-white opacity-100';
+      return 'bg-[#4caf50] text-white scale-100 opacity-100';
     }
-    return isActive ? 'bg-primary text-on-primary opacity-100' : 'bg-surface-container text-surface-container-lowest opacity-0';
+    return isActive ? 'bg-primary text-on-primary scale-100 opacity-100' : 'bg-surface-container text-surface-container-lowest scale-50 opacity-0';
   };
 
   const getButtonStyle = () => {
@@ -98,7 +98,7 @@ export default function HomeScreen() {
           {/* Assignment */}
           <div 
             onClick={() => setActiveMode('assignment')}
-            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.98] ${getCardStyle('assignment')}`}
+            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.97] ${getCardStyle('assignment')}`}
             role="radio" 
             aria-checked={activeMode === 'assignment'}
           >
@@ -108,7 +108,7 @@ export default function HomeScreen() {
               </div>
               <h3 className="font-headline-sm text-headline-sm text-on-surface truncate">Assignment</h3>
             </div>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-colors ${getTickStyle('assignment')}`}>
+            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${getTickStyle('assignment')}`}>
               <span className={`material-symbols-outlined text-[16px] font-bold`}>check</span>
             </div>
           </div>
@@ -116,7 +116,7 @@ export default function HomeScreen() {
           {/* Practice Questions */}
           <div 
             onClick={() => setActiveMode('practice')}
-            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.98] ${getCardStyle('practice')}`}
+            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.97] ${getCardStyle('practice')}`}
             role="radio" 
             aria-checked={activeMode === 'practice'}
           >
@@ -126,7 +126,7 @@ export default function HomeScreen() {
               </div>
               <h3 className="font-headline-sm text-headline-sm text-on-surface truncate">Practice Questions</h3>
             </div>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-colors ${getTickStyle('practice')}`}>
+            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${getTickStyle('practice')}`}>
               <span className={`material-symbols-outlined text-[16px] font-bold`}>check</span>
             </div>
           </div>
@@ -134,7 +134,7 @@ export default function HomeScreen() {
           {/* Mock Exam */}
           <div 
             onClick={() => setActiveMode('mock')}
-            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.98] ${getCardStyle('mock')}`}
+            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.97] ${getCardStyle('mock')}`}
             role="radio" 
             aria-checked={activeMode === 'mock'}
           >
@@ -144,7 +144,7 @@ export default function HomeScreen() {
               </div>
               <h3 className="font-headline-sm text-headline-sm text-on-surface truncate">Mock Exam</h3>
             </div>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-colors ${getTickStyle('mock')}`}>
+            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${getTickStyle('mock')}`}>
               <span className={`material-symbols-outlined text-[16px] font-bold`}>check</span>
             </div>
           </div>

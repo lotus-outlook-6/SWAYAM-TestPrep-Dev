@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { Outlet, useNavigate, useLocation, useParams } from 'react-router-dom';
 import { subjects, getSubject } from '../data/dataRegistry';
 
@@ -18,20 +18,35 @@ export default function MainLayout() {
 
   const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
 
+  const [resetSubject, setResetSubject] = useState('rms');
+  const [resetModes, setResetModes] = useState(['assignment', 'practice', 'mock']);
+
+  useEffect(() => {
+    if (showResetPopup) {
+      setResetSubject(subjectId || 'rms');
+      setResetModes(['assignment', 'practice', 'mock']);
+    }
+  }, [showResetPopup, subjectId]);
+
   const handleReset = () => {
-    ['assignment', 'practice', 'mock'].forEach(mode => {
-      localStorage.removeItem(`answers_${mode}_${subjectId}`);
-      localStorage.removeItem(`timeLeft_${mode}_${subjectId}`);
+    resetModes.forEach(mode => {
+      localStorage.removeItem(`answers_${mode}_${resetSubject}`);
+      localStorage.removeItem(`timeLeft_${mode}_${resetSubject}`);
       
       // Clear all possible currentIndex keys
-      localStorage.removeItem(`currentIndex_${mode}_${subjectId}`);
-      localStorage.removeItem(`currentIndex_${mode}_${subjectId}_shuffled`);
-      localStorage.removeItem(`currentIndex_${mode}_${subjectId}_unshuffled`);
+      localStorage.removeItem(`currentIndex_${mode}_${resetSubject}`);
+      localStorage.removeItem(`currentIndex_${mode}_${resetSubject}_shuffled`);
+      localStorage.removeItem(`currentIndex_${mode}_${resetSubject}_unshuffled`);
       
       // Clear saved shuffle orders
-      localStorage.removeItem(`shuffledOrder_${mode}_${subjectId}`);
+      localStorage.removeItem(`shuffledOrder_${mode}_${resetSubject}`);
     });
-    localStorage.removeItem(`isShuffled_${subjectId}`);
+    
+    if (resetModes.length === 3) {
+      localStorage.removeItem(`isShuffled_${resetSubject}`);
+    }
+    
+    setShowResetPopup(false);
     window.location.reload();
   };
 
@@ -186,16 +201,81 @@ export default function MainLayout() {
       {/* Reset Popup Modal */}
       {showResetPopup && (
         <div className="fixed inset-0 z-[100] flex items-center justify-center p-space-16 bg-black/60 backdrop-blur-sm">
-          <div className="bg-surface rounded-2xl p-space-24 shadow-lg max-w-sm w-full flex flex-col items-center text-center gap-space-16 border border-outline-variant/30">
-            <div className="w-12 h-12 rounded-full bg-error/10 text-error flex items-center justify-center">
+          <div className="bg-surface-container-lowest rounded-2xl p-space-24 shadow-lg max-w-sm w-full flex flex-col items-center gap-space-16 border border-outline-variant/60">
+            <div className="w-12 h-12 rounded-full bg-red-500/15 text-red-500 flex items-center justify-center">
               <span className="material-symbols-outlined text-[24px]">warning</span>
             </div>
-            <h3 className="font-title-lg text-on-surface">Do you want to reset all data?</h3>
+            <h3 className="font-title-lg text-on-surface text-center">Do you want to reset all data?</h3>
+            
+            {/* Subject Segmented Control */}
+            <div className="relative flex w-full p-1 bg-surface-container-low rounded-xl border border-outline-variant/50">
+              {/* Sliding background */}
+              <div 
+                className="absolute top-1 bottom-1 w-[calc(50%-4px)] bg-primary rounded-lg shadow-sm transition-transform duration-300 ease-in-out"
+                style={{ transform: resetSubject === 'rms' ? 'translateX(0)' : 'translateX(100%)' }}
+              ></div>
+              <button 
+                className={`relative z-10 flex-1 py-2 font-label-lg transition-colors duration-300 ${resetSubject === 'rms' ? 'text-on-primary' : 'text-on-surface-variant hover:text-on-surface/80'}`}
+                onClick={() => setResetSubject('rms')}
+              >
+                RMS
+              </button>
+              <button 
+                className={`relative z-10 flex-1 py-2 font-label-lg transition-colors duration-300 ${resetSubject === 'sh' ? 'text-on-primary' : 'text-on-surface-variant hover:text-on-surface/80'}`}
+                onClick={() => setResetSubject('sh')}
+              >
+                SH
+              </button>
+            </div>
+
+            {/* Modes List */}
+            <div className="flex flex-col w-full gap-space-12 px-space-8 mt-space-8">
+              {[
+                { id: 'assignment', label: 'Assignment' },
+                { id: 'practice', label: 'Practice' },
+                { id: 'mock', label: 'Mock Test' }
+              ].map(mode => {
+                const isSelected = resetModes.includes(mode.id);
+                return (
+                  <button
+                    key={mode.id}
+                    className="flex items-center gap-space-12 w-full text-left group"
+                    onClick={() => {
+                      setResetModes(prev => 
+                        prev.includes(mode.id) 
+                          ? prev.filter(m => m !== mode.id)
+                          : [...prev, mode.id]
+                      );
+                    }}
+                  >
+                    <div className="relative w-6 h-6 flex shrink-0 items-center justify-center">
+                      <span 
+                        className={`material-symbols-outlined absolute text-[24px] transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isSelected ? 'opacity-0 scale-50' : 'opacity-100 scale-100 text-on-surface-variant group-hover:text-primary/70'}`}
+                      >
+                        check_box_outline_blank
+                      </span>
+                      <span 
+                        className={`material-symbols-outlined absolute text-[24px] text-primary transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${isSelected ? 'opacity-100 scale-100' : 'opacity-0 scale-50'}`}
+                        style={{ fontVariationSettings: "'FILL' 1" }}
+                      >
+                        check_box
+                      </span>
+                    </div>
+                    <span className="font-body-lg text-on-surface">{mode.label}</span>
+                  </button>
+                );
+              })}
+            </div>
+
             <div className="flex gap-space-12 w-full mt-space-8">
               <button onClick={() => setShowResetPopup(false)} className="flex-1 py-space-12 rounded-full bg-surface-container text-on-surface font-label-lg hover:bg-surface-container-high transition-colors">
                 No
               </button>
-              <button onClick={handleReset} className="flex-1 py-space-12 rounded-full bg-error text-white font-label-lg hover:bg-error/90 transition-colors shadow-sm">
+              <button 
+                onClick={handleReset} 
+                disabled={resetModes.length === 0}
+                className="flex-1 py-space-12 rounded-full bg-red-500 text-white font-label-lg hover:bg-red-600 transition-colors shadow-sm disabled:opacity-50"
+              >
                 Yes
               </button>
             </div>
