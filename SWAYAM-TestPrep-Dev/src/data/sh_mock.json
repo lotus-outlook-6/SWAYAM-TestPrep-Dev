@@ -1,6 +1,8 @@
 [
   {
     "id": "1",
+    "display_id": "1",
+    "tag": "MOCK EXAM 1",
     "text": "According to Catherine O'Brien's definition, what is 'Sustainable Happiness'?",
     "options": [
       {
@@ -29,6 +31,8 @@
   },
   {
     "id": "2",
+    "display_id": "2",
+    "tag": "MOCK EXAM 1",
     "text": "What is the key difference between Eudaimonic and Hedonic well-being?",
     "options": [
       {
@@ -57,6 +61,8 @@
   },
   {
     "id": "3",
+    "display_id": "3",
+    "tag": "MOCK EXAM 1",
     "text": "The Sustainable Happiness Model proposed by Lyubomirsky (and mentioned as Lumbeski in the notes) suggests that the largest portion of an individual's happiness is determined by what?",
     "options": [
       {
@@ -85,6 +91,8 @@
   },
   {
     "id": "4",
+    "display_id": "4",
+    "tag": "MOCK EXAM 1",
     "text": "In the context of decision-making, what is the term for individuals who strive to make the absolute best choice among all possible options, often leading to regret?",
     "options": [
       {
@@ -113,6 +121,8 @@
   },
   {
     "id": "5",
+    "display_id": "5",
+    "tag": "MOCK EXAM 1",
     "text": "According to the lecture on Education for Sustainable Happiness, what is the core philosophy behind Catherine O'Brien's vision?",
     "options": [
       {
@@ -141,6 +151,8 @@
   },
   {
     "id": "6",
+    "display_id": "6",
+    "tag": "MOCK EXAM 1",
     "text": "What is the primary difference in focus between traditional Environmental Education (E",
     "options": [
       {
@@ -174,6 +186,8 @@
   },
   {
     "id": "7",
+    "display_id": "7",
+    "tag": "MOCK EXAM 1",
     "text": "The lecture on contemplative learning describes the 'Head, Heart, Hand' framework. What do these three components represent?",
     "options": [
       {
@@ -202,6 +216,8 @@
   },
   {
     "id": "8",
+    "display_id": "8",
+    "tag": "MOCK EXAM 1",
     "text": "Why is contemplative learning considered a 'responsive pedagogy' for addressing the gaps in traditional education?",
     "options": [
       {
@@ -230,6 +246,8 @@
   },
   {
     "id": "9",
+    "display_id": "9",
+    "tag": "MOCK EXAM 1",
     "text": "In the Sustainability Through Happiness Framework (STH",
     "options": [
       {
@@ -263,6 +281,8 @@
   },
   {
     "id": "10",
+    "display_id": "10",
+    "tag": "MOCK EXAM 1",
     "text": "What are the three primary pillars of the Happy School Framework?",
     "options": [
       {
@@ -291,6 +311,8 @@
   },
   {
     "id": "11",
+    "display_id": "11",
+    "tag": "MOCK EXAM 1",
     "text": "According to Maslow's Hierarchy of Needs as applied to the workplace, what level of need are employees seeking when they desire social inclusion and affiliation with groups?",
     "options": [
       {
@@ -319,6 +341,8 @@
   },
   {
     "id": "12",
+    "display_id": "12",
+    "tag": "MOCK EXAM 1",
     "text": "What is the significance of 'Psychological Safety' in a work culture?",
     "options": [
       {
@@ -347,6 +371,8 @@
   },
   {
     "id": "13",
+    "display_id": "13",
+    "tag": "MOCK EXAM 1",
     "text": "What are the two foundational components of emotional intelligence that form the basis for other EI skills?",
     "options": [
       {
@@ -375,6 +401,8 @@
   },
   {
     "id": "14",
+    "display_id": "14",
+    "tag": "MOCK EXAM 1",
     "text": "What is the key difference between Eustress and Distress in the workplace?",
     "options": [
       {
@@ -403,6 +431,8 @@
   },
   {
     "id": "15",
+    "display_id": "15",
+    "tag": "MOCK EXAM 1",
     "text": "Which UNESCO sustainability competence is defined as the ability to understand and reflect on the underlying norms and values guiding one's actions?",
     "options": [
       {
@@ -431,6 +461,8 @@
   },
   {
     "id": "16",
+    "display_id": "16",
+    "tag": "MOCK EXAM 1",
     "text": "How does the lecture on sustainable organizations distinguish between Corporate Social Responsibility (CSR) and the broader concept of sustainability?",
     "options": [
       {
@@ -459,6 +491,8 @@
   },
   {
     "id": "17",
+    "display_id": "17",
+    "tag": "MOCK EXAM 1",
     "text": "What is the primary role of the 'Social Pillar' in the framework of corporate sustainability?",
     "options": [
       {
@@ -487,6 +521,8 @@
   },
   {
     "id": "18",
+    "display_id": "18",
+    "tag": "MOCK EXAM 1",
     "text": "What is the fundamental philosophy behind waste management practices like 'reduce, reuse, recycle'?",
     "options": [
       {
@@ -515,6 +551,8 @@
   },
   {
     "id": "19",
+    "display_id": "19",
+    "tag": "MOCK EXAM 1",
     "text": "How does Sustainable Human Resource Management (HRM) differ from traditional HRM, according to the lecture?",
     "options": [
       {
@@ -543,6 +581,8 @@
   },
   {
     "id": "20",
+    "display_id": "20",
+    "tag": "MOCK EXAM 1",
     "text": "What are the four fundamental pillars that define a resilient organization?",
     "options": [
       {
@@ -571,6 +611,8 @@
   },
   {
     "id": "21",
+    "display_id": "21",
+    "tag": "MOCK EXAM 1",
     "text": "What is the primary purpose of the PERMA model developed by Martin Seligman?",
     "options": [
       {
@@ -599,6 +641,8 @@
   },
   {
     "id": "22",
+    "display_id": "22",
+    "tag": "MOCK EXAM 1",
     "text": "According to the lecture on 'Transforming Self & Other', what are the three core principles successful leaders prioritize to avoid transformation fatigue?",
     "options": [
       {
@@ -627,6 +671,8 @@
   },
   {
     "id": "23",
+    "display_id": "23",
+    "tag": "MOCK EXAM 1",
     "text": "What is the significance of a leader viewing work as a 'Calling' for an altruistic goal?",
     "options": [
       {
@@ -655,6 +701,8 @@
   },
   {
     "id": "24",
+    "display_id": "24",
+    "tag": "MOCK EXAM 1",
     "text": "According to Seligman and Peterson's virtues, which virtue includes character strengths like persistence, enthusiasm, and passion?",
     "options": [
       {
@@ -683,6 +731,8 @@
   },
   {
     "id": "25",
+    "display_id": "25",
+    "tag": "MOCK EXAM 1",
     "text": "In the 'Six P's Framework' for creativity, what is the significance of the 'Press' component?",
     "options": [
       {
@@ -711,6 +761,8 @@
   },
   {
     "id": "26",
+    "display_id": "26",
+    "tag": "MOCK EXAM 1",
     "text": "What is the primary purpose of a 'Leadership from Within' strategy in an organization?",
     "options": [
       {
@@ -739,6 +791,8 @@
   },
   {
     "id": "27",
+    "display_id": "27",
+    "tag": "MOCK EXAM 1",
     "text": "How does the concept of 'nudging' leverage 'System 1 Thinking' to influence behavior?",
     "options": [
       {
@@ -767,6 +821,8 @@
   },
   {
     "id": "28",
+    "display_id": "28",
+    "tag": "MOCK EXAM 1",
     "text": "What is the primary goal of the '4 E approach' (Enable, Engage, Exemplify, Encourage) for behavioral change?",
     "options": [
       {
@@ -795,6 +851,8 @@
   },
   {
     "id": "29",
+    "display_id": "29",
+    "tag": "MOCK EXAM 1",
     "text": "Why is a sustainable curriculum described as being 'responsive and organic' in nature?",
     "options": [
       {
@@ -823,6 +881,8 @@
   },
   {
     "id": "30",
+    "display_id": "30",
+    "tag": "MOCK EXAM 1",
     "text": "What 'missing link' in achieving the UN's Sustainable Development Goals (SDGs) are the Inner Development Goals (IDGs) designed to address?",
     "options": [
       {
@@ -847,10 +907,12 @@
       }
     ],
     "correct_option": "c",
-    "explanation": "=== Mock Exam 2 ==="
+    "explanation": "No explanation available."
   },
   {
-    "id": "1",
+    "id": "31",
+    "display_id": "1",
+    "tag": "MOCK EXAM 2",
     "text": "According to Catherine O'Brien's definition provided in the lecture, what is the core principle of 'Sustainable Happiness'?",
     "options": [
       {
@@ -878,7 +940,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "2",
+    "id": "32",
+    "display_id": "2",
+    "tag": "MOCK EXAM 2",
     "text": "What is the primary definition of 'Psychological Safety' in a workplace context?",
     "options": [
       {
@@ -906,7 +970,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "3",
+    "id": "33",
+    "display_id": "3",
+    "tag": "MOCK EXAM 2",
     "text": "The lecture on emotional intelligence distinguishes between two types of stress. What is 'eustress'?",
     "options": [
       {
@@ -934,7 +1000,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "4",
+    "id": "34",
+    "display_id": "4",
+    "tag": "MOCK EXAM 2",
     "text": "What is the primary aim of 'Environmental Sustainability Policies' within an organization?",
     "options": [
       {
@@ -962,7 +1030,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "5",
+    "id": "35",
+    "display_id": "5",
+    "tag": "MOCK EXAM 2",
     "text": "How does 'Sustainable Leadership' primarily differ from traditional leadership styles like autocratic or transformational leadership?",
     "options": [
       {
@@ -990,7 +1060,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "6",
+    "id": "36",
+    "display_id": "6",
+    "tag": "MOCK EXAM 2",
     "text": "The lecture on good health mentions several Indian government initiatives. The 'Swachh Bharat Abhiyan' campaign is primarily focused on which area of public well-being?",
     "options": [
       {
@@ -1018,7 +1090,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "7",
+    "id": "37",
+    "display_id": "7",
+    "tag": "MOCK EXAM 2",
     "text": "According to Maslow's Need Hierarchy Theory as applied in the workplace, what forms the most basic, foundational level of employee needs?",
     "options": [
       {
@@ -1046,7 +1120,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "8",
+    "id": "38",
+    "display_id": "8",
+    "tag": "MOCK EXAM 2",
     "text": "What is the definition of 'Green Creativity'?",
     "options": [
       {
@@ -1074,7 +1150,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "9",
+    "id": "39",
+    "display_id": "9",
+    "tag": "MOCK EXAM 2",
     "text": "The lecture on habits of mind defines 'Mindfulness' as the practice of what?",
     "options": [
       {
@@ -1102,7 +1180,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "10",
+    "id": "40",
+    "display_id": "10",
+    "tag": "MOCK EXAM 2",
     "text": "The 'Triple Bottom Line' framework for sustainable organizations is often referred to as the '3 P's'. What do these three P's stand for?",
     "options": [
       {
@@ -1130,7 +1210,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "11",
+    "id": "41",
+    "display_id": "11",
+    "tag": "MOCK EXAM 2",
     "text": "What is the key distinction between eudaimonic and hedonic well-being?",
     "options": [
       {
@@ -1158,7 +1240,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "12",
+    "id": "42",
+    "display_id": "12",
+    "tag": "MOCK EXAM 2",
     "text": "The Happy Planet Index (HPI) measures sustainable well-being by combining life satisfaction, life expectancy, and equality. What fourth factor is this combination measured against?",
     "options": [
       {
@@ -1186,7 +1270,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "13",
+    "id": "43",
+    "display_id": "13",
+    "tag": "MOCK EXAM 2",
     "text": "In the context of Positive Education, why are schools sometimes referred to as 'living labs'?",
     "options": [
       {
@@ -1214,7 +1300,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "14",
+    "id": "44",
+    "display_id": "14",
+    "tag": "MOCK EXAM 2",
     "text": "According to the Denier et al. (2020) framework, positive emotions enhance 'state-like resources' which then become 'enduring resources'. Which of the following is an example of an enduring resource?",
     "options": [
       {
@@ -1242,7 +1330,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "15",
+    "id": "45",
+    "display_id": "15",
+    "tag": "MOCK EXAM 2",
     "text": "The 'Social Pillar' of corporate sustainability primarily focuses on which of the following?",
     "options": [
       {
@@ -1270,7 +1360,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "16",
+    "id": "46",
+    "display_id": "16",
+    "tag": "MOCK EXAM 2",
     "text": "What is a major challenge associated with 'Supply Chain Complexity' when an organization tries to implement sustainable practices?",
     "options": [
       {
@@ -1298,7 +1390,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "17",
+    "id": "47",
+    "display_id": "17",
+    "tag": "MOCK EXAM 2",
     "text": "In the quadrant model for 'Boundary Control' and well-being, which quadrant represents the ideal state for achieving a sustainable work-life balance?",
     "options": [
       {
@@ -1326,7 +1420,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "18",
+    "id": "48",
+    "display_id": "18",
+    "tag": "MOCK EXAM 2",
     "text": "What is the primary distinction between 'Career Growth' and 'Career Development' as discussed in the lecture on nurturing talent?",
     "options": [
       {
@@ -1354,7 +1450,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "19",
+    "id": "49",
+    "display_id": "19",
+    "tag": "MOCK EXAM 2",
     "text": "How does a 'pro-social nudge' differ from a 'pro-self nudge'?",
     "options": [
       {
@@ -1382,7 +1480,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "20",
+    "id": "50",
+    "display_id": "20",
+    "tag": "MOCK EXAM 2",
     "text": "What is the primary aim of Sustainable Development Goal 4.7 (SDG 4.7), as highlighted in the lecture on Education for Sustainable Development (ES",
     "options": [
       {
@@ -1410,7 +1510,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "21",
+    "id": "51",
+    "display_id": "21",
+    "tag": "MOCK EXAM 2",
     "text": "According to the lecture, how does the ESG framework differ from the earlier concept of Corporate Social Responsibility (CSR)?",
     "options": [
       {
@@ -1438,7 +1540,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "22",
+    "id": "52",
+    "display_id": "22",
+    "tag": "MOCK EXAM 2",
     "text": "A 'Culture of Well-being' in an organization is built by integrating well-being into three core areas. What are these three areas?",
     "options": [
       {
@@ -1466,7 +1570,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "23",
+    "id": "53",
+    "display_id": "23",
+    "tag": "MOCK EXAM 2",
     "text": "According to the research on happy and unhappy people, how do 'Satisficers' differ from 'Maximizers' in their decision-making and resulting well-being?",
     "options": [
       {
@@ -1494,7 +1600,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "24",
+    "id": "54",
+    "display_id": "24",
+    "tag": "MOCK EXAM 2",
     "text": "The Sustainability Through Happiness Framework (STH",
     "options": [
       {
@@ -1527,7 +1635,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "25",
+    "id": "55",
+    "display_id": "25",
+    "tag": "MOCK EXAM 2",
     "text": "UNESCO advocates for a set of core sustainability competencies. Which competence is defined as the ability to understand and reflect on the underlying norms and values guiding one's actions and to negotiate sustainability values?",
     "options": [
       {
@@ -1555,7 +1665,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "26",
+    "id": "56",
+    "display_id": "26",
+    "tag": "MOCK EXAM 2",
     "text": "The lecture on sustainable leadership describes a competency called 'Presencing'. What does this competency involve?",
     "options": [
       {
@@ -1583,7 +1695,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "27",
+    "id": "57",
+    "display_id": "27",
+    "tag": "MOCK EXAM 2",
     "text": "The lecture on self-transformation discusses 'Metacognition' as a crucial method for change. What is the significance of this ability?",
     "options": [
       {
@@ -1611,7 +1725,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "28",
+    "id": "58",
+    "display_id": "28",
+    "tag": "MOCK EXAM 2",
     "text": "The 'Six P's Framework' for creativity includes a component called 'Press'. What does the 'Press' component refer to in this context?",
     "options": [
       {
@@ -1639,7 +1755,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "29",
+    "id": "59",
+    "display_id": "29",
+    "tag": "MOCK EXAM 2",
     "text": "The Four-Pillar Sustainability Model expands on the Triple Bottom Line by adding a distinct fourth pillar. What is this fourth pillar and what does it emphasize?",
     "options": [
       {
@@ -1667,7 +1785,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "30",
+    "id": "60",
+    "display_id": "30",
+    "tag": "MOCK EXAM 2",
     "text": "The Inner Development Goals (IDGs) framework is organized into five dimensions to cultivate the inner skills needed for sustainable development. The skill of cultivating 'empathy and compassion' falls under which dimension?",
     "options": [
       {
@@ -1692,10 +1812,12 @@
       }
     ],
     "correct_option": "c",
-    "explanation": "=== Mock Exam 3 ==="
+    "explanation": "No explanation available."
   },
   {
-    "id": "1",
+    "id": "61",
+    "display_id": "1",
+    "tag": "MOCK EXAM 3",
     "text": "According to the lecture, what is the definition of Sustainable Happiness as conceptualized by Catherine O'Brien?",
     "options": [
       {
@@ -1723,7 +1845,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "2",
+    "id": "62",
+    "display_id": "2",
+    "tag": "MOCK EXAM 3",
     "text": "Which of the following best describes eudaimonic well-being as discussed in the lecture?",
     "options": [
       {
@@ -1751,7 +1875,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "3",
+    "id": "63",
+    "display_id": "3",
+    "tag": "MOCK EXAM 3",
     "text": "According to the Sustainable Happiness Model (Lumbeski's Pie Chart), what percentage of an individual's happiness is determined by intentional activities?",
     "options": [
       {
@@ -1779,7 +1905,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "4",
+    "id": "64",
+    "display_id": "4",
+    "tag": "MOCK EXAM 3",
     "text": "In the context of decision-making styles, how does the lecture differentiate between 'Satisficers' and 'Maximizers'?",
     "options": [
       {
@@ -1807,7 +1935,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "5",
+    "id": "65",
+    "display_id": "5",
+    "tag": "MOCK EXAM 3",
     "text": "According to Martin Seligman's three dimensions of happiness, which dimension is considered the highest and is marked by serving a cause larger than oneself?",
     "options": [
       {
@@ -1835,7 +1965,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "6",
+    "id": "66",
+    "display_id": "6",
+    "tag": "MOCK EXAM 3",
     "text": "The meta-analysis by Waters et al. identified six pathways for positive education interventions. Which of the following is NOT one of those six pathways?",
     "options": [
       {
@@ -1863,7 +1995,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "7",
+    "id": "67",
+    "display_id": "7",
+    "tag": "MOCK EXAM 3",
     "text": "What is the core idea behind the mindset of 'learning as a path, not a goal'?",
     "options": [
       {
@@ -1891,7 +2025,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "8",
+    "id": "68",
+    "display_id": "8",
+    "tag": "MOCK EXAM 3",
     "text": "The lecture on the Happiness Curriculum identifies a core ethos for contemplative learning. What does this ethos primarily consist of?",
     "options": [
       {
@@ -1919,7 +2055,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "9",
+    "id": "69",
+    "display_id": "9",
+    "tag": "MOCK EXAM 3",
     "text": "What is the first stage of the Sustainability Through Happiness Framework (STH",
     "options": [
       {
@@ -1952,7 +2090,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "10",
+    "id": "70",
+    "display_id": "10",
+    "tag": "MOCK EXAM 3",
     "text": "The Happy School Framework is built on three primary pillars. What are they?",
     "options": [
       {
@@ -1980,7 +2120,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "11",
+    "id": "71",
+    "display_id": "11",
+    "tag": "MOCK EXAM 3",
     "text": "According to Maslow's Hierarchy of Needs as applied to the workplace, what need typically follows the fulfillment of basic physiological and safety needs?",
     "options": [
       {
@@ -2008,7 +2150,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "12",
+    "id": "72",
+    "display_id": "12",
+    "tag": "MOCK EXAM 3",
     "text": "The Denier et al. (2020) framework on positive emotions suggests that when state-like resources (cognitive, behavioral, emotional) are strengthened, what do they transform into?",
     "options": [
       {
@@ -2036,7 +2180,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "13",
+    "id": "73",
+    "display_id": "13",
+    "tag": "MOCK EXAM 3",
     "text": "What is the definition of 'Psychological Safety' in a workplace context?",
     "options": [
       {
@@ -2064,7 +2210,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "14",
+    "id": "74",
+    "display_id": "14",
+    "tag": "MOCK EXAM 3",
     "text": "What is the key difference between eustress and distress as described in the lecture on emotional intelligence?",
     "options": [
       {
@@ -2092,7 +2240,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "15",
+    "id": "75",
+    "display_id": "15",
+    "tag": "MOCK EXAM 3",
     "text": "Which of UNESCO's sustainability competencies is defined as the ability to understand and reflect on the underlying norms and values guiding one's actions and to negotiate sustainability values?",
     "options": [
       {
@@ -2120,7 +2270,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "16",
+    "id": "76",
+    "display_id": "16",
+    "tag": "MOCK EXAM 3",
     "text": "What are the three dimensions of performance measured by the 'Triple Bottom Line' framework?",
     "options": [
       {
@@ -2148,7 +2300,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "17",
+    "id": "77",
+    "display_id": "17",
+    "tag": "MOCK EXAM 3",
     "text": "What are the three components of the DEI parameters discussed in the context of corporate sustainability?",
     "options": [
       {
@@ -2176,7 +2330,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "18",
+    "id": "78",
+    "display_id": "18",
+    "tag": "MOCK EXAM 3",
     "text": "What is the vital role of Employee Resource Groups (ERGs) in fostering diversity and inclusion?",
     "options": [
       {
@@ -2204,7 +2360,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "19",
+    "id": "79",
+    "display_id": "19",
+    "tag": "MOCK EXAM 3",
     "text": "According to the lecture, how do Artificial Intelligence (AI) and data analytics contribute to sustainability in organizations?",
     "options": [
       {
@@ -2232,7 +2390,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "20",
+    "id": "80",
+    "display_id": "20",
+    "tag": "MOCK EXAM 3",
     "text": "The lecture on building resilient organizations identifies four pillars that are fundamental to their definition. What are these four pillars?",
     "options": [
       {
@@ -2260,7 +2420,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "21",
+    "id": "81",
+    "display_id": "21",
+    "tag": "MOCK EXAM 3",
     "text": "How does sustainable leadership primarily differ from traditional leadership styles like transformational or autocratic approaches?",
     "options": [
       {
@@ -2288,7 +2450,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "22",
+    "id": "82",
+    "display_id": "22",
+    "tag": "MOCK EXAM 3",
     "text": "What is meant by 'Enlightened Self-Interest' as a competency of a sustainable leader?",
     "options": [
       {
@@ -2316,7 +2480,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "23",
+    "id": "83",
+    "display_id": "23",
+    "tag": "MOCK EXAM 3",
     "text": "Martin Seligman's PERMA model provides a framework for sustainable happiness. What do the letters in PERMA stand for?",
     "options": [
       {
@@ -2344,7 +2510,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "24",
+    "id": "84",
+    "display_id": "24",
+    "tag": "MOCK EXAM 3",
     "text": "What is 'peer mentoring' as described in the lecture on transformation?",
     "options": [
       {
@@ -2372,7 +2540,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "25",
+    "id": "85",
+    "display_id": "25",
+    "tag": "MOCK EXAM 3",
     "text": "In the context of self-transformation, what is a 'Calling'?",
     "options": [
       {
@@ -2400,7 +2570,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "26",
+    "id": "86",
+    "display_id": "26",
+    "tag": "MOCK EXAM 3",
     "text": "According to Seligman and Peterson's classification of virtues and strengths, which virtue encompasses kindness, generosity, compassion, and love?",
     "options": [
       {
@@ -2428,7 +2600,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "27",
+    "id": "87",
+    "display_id": "27",
+    "tag": "MOCK EXAM 3",
     "text": "What is the second step in Amabel's 5-step process for creative problem-solving?",
     "options": [
       {
@@ -2456,7 +2630,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "28",
+    "id": "88",
+    "display_id": "28",
+    "tag": "MOCK EXAM 3",
     "text": "What is the key distinction between 'Career Growth' and 'Career Development' as explained in the lecture?",
     "options": [
       {
@@ -2484,7 +2660,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "29",
+    "id": "89",
+    "display_id": "29",
+    "tag": "MOCK EXAM 3",
     "text": "What is the primary characteristic of a 'pro-social nudge'?",
     "options": [
       {
@@ -2512,7 +2690,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "30",
+    "id": "90",
+    "display_id": "30",
+    "tag": "MOCK EXAM 3",
     "text": "The lecture on Habits of Mind introduces the '4 E approach' for catalyzing behavioral change. What are the four 'E's?",
     "options": [
       {
@@ -2537,10 +2717,12 @@
       }
     ],
     "correct_option": "b",
-    "explanation": "=== Mock Exam 4 ==="
+    "explanation": "No explanation available."
   },
   {
-    "id": "1",
+    "id": "91",
+    "display_id": "1",
+    "tag": "MOCK EXAM 4",
     "text": "According to Catherine O'Brien's definition, what is 'Sustainable Happiness'?",
     "options": [
       {
@@ -2568,7 +2750,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "2",
+    "id": "92",
+    "display_id": "2",
+    "tag": "MOCK EXAM 4",
     "text": "The Triple Bottom Line (TBL) framework is a fundamental concept in sustainability. What are its three core pillars, often referred to as the '3 P's'?",
     "options": [
       {
@@ -2596,7 +2780,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "3",
+    "id": "93",
+    "display_id": "3",
+    "tag": "MOCK EXAM 4",
     "text": "In the context of decision-making styles discussed in the lecture on Sustainable Happiness Theory, what is the term for individuals who choose an option that is 'good enough' rather than striving for the absolute best?",
     "options": [
       {
@@ -2624,7 +2810,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "4",
+    "id": "94",
+    "display_id": "4",
+    "tag": "MOCK EXAM 4",
     "text": "What is 'Psychological Safety' in a workplace context?",
     "options": [
       {
@@ -2652,7 +2840,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "5",
+    "id": "95",
+    "display_id": "5",
+    "tag": "MOCK EXAM 4",
     "text": "The lecture on Emotional Intelligence distinguishes between two types of stress. What is the term for a positive form of stress that is motivating and enhances performance?",
     "options": [
       {
@@ -2680,7 +2870,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "6",
+    "id": "96",
+    "display_id": "6",
+    "tag": "MOCK EXAM 4",
     "text": "What is the fundamental philosophy behind the waste management practices mentioned in the lecture on sustainability policies?",
     "options": [
       {
@@ -2708,7 +2900,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "7",
+    "id": "97",
+    "display_id": "7",
+    "tag": "MOCK EXAM 4",
     "text": "What is the definition of 'Green HRM' as presented in the lecture on building resilient organizations?",
     "options": [
       {
@@ -2736,7 +2930,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "8",
+    "id": "98",
+    "display_id": "8",
+    "tag": "MOCK EXAM 4",
     "text": "What is meant by 'Enlightened Self-Interest' as a competency of sustainable leaders?",
     "options": [
       {
@@ -2764,7 +2960,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "9",
+    "id": "99",
+    "display_id": "9",
+    "tag": "MOCK EXAM 4",
     "text": "In the context of self-transformation, what is 'Active Acceptance'?",
     "options": [
       {
@@ -2792,7 +2990,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "10",
+    "id": "100",
+    "display_id": "10",
+    "tag": "MOCK EXAM 4",
     "text": "What does the acronym ESG stand for in the context of corporate sustainability?",
     "options": [
       {
@@ -2820,7 +3020,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "11",
+    "id": "101",
+    "display_id": "11",
+    "tag": "MOCK EXAM 4",
     "text": "What is the key difference between Hedonic and Eudaimonic well-being as described in the lecture?",
     "options": [
       {
@@ -2848,7 +3050,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "12",
+    "id": "102",
+    "display_id": "12",
+    "tag": "MOCK EXAM 4",
     "text": "According to the Sustainable Happiness Model (Lumbeski's Pie Chart), what percentage of an individual's happiness is attributed to intentional activities?",
     "options": [
       {
@@ -2876,7 +3080,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "13",
+    "id": "103",
+    "display_id": "13",
+    "tag": "MOCK EXAM 4",
     "text": "What is the core philosophy behind Catherine O'Brien's vision of sustainable happiness?",
     "options": [
       {
@@ -2904,7 +3110,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "14",
+    "id": "104",
+    "display_id": "14",
+    "tag": "MOCK EXAM 4",
     "text": "What is 'Organizational Citizenship Behavior'?",
     "options": [
       {
@@ -2932,7 +3140,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "15",
+    "id": "105",
+    "display_id": "15",
+    "tag": "MOCK EXAM 4",
     "text": "Which UNESCO sustainability competence is defined as the capacity to understand and evaluate multiple future possibilities and create a vision for the future?",
     "options": [
       {
@@ -2960,7 +3170,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "16",
+    "id": "106",
+    "display_id": "16",
+    "tag": "MOCK EXAM 4",
     "text": "The 'Social Pillar' of corporate sustainability primarily focuses on which of the following?",
     "options": [
       {
@@ -2988,7 +3200,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "17",
+    "id": "107",
+    "display_id": "17",
+    "tag": "MOCK EXAM 4",
     "text": "How does sustainable leadership primarily differ from traditional leadership styles?",
     "options": [
       {
@@ -3016,7 +3230,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "18",
+    "id": "108",
+    "display_id": "18",
+    "tag": "MOCK EXAM 4",
     "text": "In the quadrant model for work-life balance, what does the ideal state of 'High Boundary Control & High Well-being' represent?",
     "options": [
       {
@@ -3044,7 +3260,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "19",
+    "id": "109",
+    "display_id": "19",
+    "tag": "MOCK EXAM 4",
     "text": "How does nudging leverage the two systems of thinking described in behavioral economics?",
     "options": [
       {
@@ -3072,7 +3290,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "20",
+    "id": "110",
+    "display_id": "20",
+    "tag": "MOCK EXAM 4",
     "text": "What is the core concept of 'Flipped Learning' as a pedagogical approach?",
     "options": [
       {
@@ -3100,7 +3320,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "21",
+    "id": "111",
+    "display_id": "21",
+    "tag": "MOCK EXAM 4",
     "text": "To build a 'Culture of Well-being,' into which three core areas must well-being be integrated according to the lecture on ESG?",
     "options": [
       {
@@ -3128,7 +3350,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "22",
+    "id": "112",
+    "display_id": "22",
+    "tag": "MOCK EXAM 4",
     "text": "According to Seligman's research, what are the three aspects of happiness that contribute to a fuller life?",
     "options": [
       {
@@ -3156,7 +3380,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "23",
+    "id": "113",
+    "display_id": "23",
+    "tag": "MOCK EXAM 4",
     "text": "The lecture on work culture discusses a shift from 'happiness at work' to 'sustainable workplace well-being.' What is the key distinction in this shift?",
     "options": [
       {
@@ -3184,7 +3410,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "24",
+    "id": "114",
+    "display_id": "24",
+    "tag": "MOCK EXAM 4",
     "text": "The lecture poses the question of whether education is a 'problem or a solution' regarding unsustainability. What fundamental change is required for education to be considered a solution?",
     "options": [
       {
@@ -3212,7 +3440,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "25",
+    "id": "115",
+    "display_id": "25",
+    "tag": "MOCK EXAM 4",
     "text": "Contemplative learning is presented as a response to gaps in traditional education. What specific deficiency does it primarily aim to address?",
     "options": [
       {
@@ -3240,7 +3470,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "26",
+    "id": "116",
+    "display_id": "26",
+    "tag": "MOCK EXAM 4",
     "text": "What is the key difference between 'career growth' and 'career development' as explained in the lecture on nurturing talent?",
     "options": [
       {
@@ -3268,7 +3500,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "27",
+    "id": "117",
+    "display_id": "27",
+    "tag": "MOCK EXAM 4",
     "text": "According to UNESCO, what is required for genuine social transformation?",
     "options": [
       {
@@ -3296,7 +3530,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "28",
+    "id": "118",
+    "display_id": "28",
+    "tag": "MOCK EXAM 4",
     "text": "What is the core focus of 'Sustainable HRM' that distinguishes it from traditional HRM?",
     "options": [
       {
@@ -3324,7 +3560,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "29",
+    "id": "119",
+    "display_id": "29",
+    "tag": "MOCK EXAM 4",
     "text": "The lecture on consumer trends states that sustainability initiatives build stronger trust, particularly with younger generations. Why is this the case according to the text?",
     "options": [
       {
@@ -3352,7 +3590,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "30",
+    "id": "120",
+    "display_id": "30",
+    "tag": "MOCK EXAM 4",
     "text": "The Inner Development Goals (IDGs) framework consists of 5 dimensions. What are these five dimensions?",
     "options": [
       {
@@ -3377,10 +3617,12 @@
       }
     ],
     "correct_option": "c",
-    "explanation": "=== Mock Exam 5 ==="
+    "explanation": "No explanation available."
   },
   {
-    "id": "1",
+    "id": "121",
+    "display_id": "1",
+    "tag": "MOCK EXAM 5",
     "text": "According to Catherine O'Brien's definition, what is 'Sustainable Happiness'?",
     "options": [
       {
@@ -3408,7 +3650,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "2",
+    "id": "122",
+    "display_id": "2",
+    "tag": "MOCK EXAM 5",
     "text": "What is the key difference between Hedonic and Eudaimonic well-being as described in the lecture?",
     "options": [
       {
@@ -3436,7 +3680,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "3",
+    "id": "123",
+    "display_id": "3",
+    "tag": "MOCK EXAM 5",
     "text": "In the context of decision-making styles, what term is used to describe individuals who choose an option that is 'good enough' rather than striving for the absolute best?",
     "options": [
       {
@@ -3464,7 +3710,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "4",
+    "id": "124",
+    "display_id": "4",
+    "tag": "MOCK EXAM 5",
     "text": "According to Maslow's Hierarchy of Needs as applied to the workplace, which need follows the fulfillment of physiological and safety needs?",
     "options": [
       {
@@ -3492,7 +3740,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "5",
+    "id": "125",
+    "display_id": "5",
+    "tag": "MOCK EXAM 5",
     "text": "What is 'Psychological Safety' in a workplace context?",
     "options": [
       {
@@ -3520,7 +3770,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "6",
+    "id": "126",
+    "display_id": "6",
+    "tag": "MOCK EXAM 5",
     "text": "What are the three components of the 'Triple Bottom Line' framework for sustainable organizations?",
     "options": [
       {
@@ -3548,7 +3800,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "7",
+    "id": "127",
+    "display_id": "7",
+    "tag": "MOCK EXAM 5",
     "text": "What is the primary focus of a leader practicing 'Enlightened Self-Interest'?",
     "options": [
       {
@@ -3576,7 +3830,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "8",
+    "id": "128",
+    "display_id": "8",
+    "tag": "MOCK EXAM 5",
     "text": "What is the defining characteristic of a 'pro-social nudge'?",
     "options": [
       {
@@ -3604,7 +3860,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "9",
+    "id": "129",
+    "display_id": "9",
+    "tag": "MOCK EXAM 5",
     "text": "What does ESG stand for in the context of corporate sustainability?",
     "options": [
       {
@@ -3632,7 +3890,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "10",
+    "id": "130",
+    "display_id": "10",
+    "tag": "MOCK EXAM 5",
     "text": "What are Inner Development Goals (IDGs) designed to address?",
     "options": [
       {
@@ -3660,7 +3920,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "11",
+    "id": "131",
+    "display_id": "11",
+    "tag": "MOCK EXAM 5",
     "text": "According to the Sustainable Happiness Model (Lumbeski's Pie Chart), what percentage of an individual's happiness is determined by intentional activities?",
     "options": [
       {
@@ -3688,7 +3950,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "12",
+    "id": "132",
+    "display_id": "12",
+    "tag": "MOCK EXAM 5",
     "text": "Which of the following is NOT one of the nine domains of Bhutan's Gross National Happiness (GNH) index?",
     "options": [
       {
@@ -3716,7 +3980,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "13",
+    "id": "133",
+    "display_id": "13",
+    "tag": "MOCK EXAM 5",
     "text": "In the context of the Happiness Curriculum, what is the core ethos of contemplative learning?",
     "options": [
       {
@@ -3744,7 +4010,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "14",
+    "id": "134",
+    "display_id": "14",
+    "tag": "MOCK EXAM 5",
     "text": "The 'Happy School Framework' is built on three primary pillars. What are they?",
     "options": [
       {
@@ -3772,7 +4040,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "15",
+    "id": "135",
+    "display_id": "15",
+    "tag": "MOCK EXAM 5",
     "text": "In the 'Workplace Happiness Matrix', which quadrant is characterized by high employee happiness and high employer contribution?",
     "options": [
       {
@@ -3800,7 +4070,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "16",
+    "id": "136",
+    "display_id": "16",
+    "tag": "MOCK EXAM 5",
     "text": "What is the primary role of Employee Resource Groups (ERGs) in fostering social sustainability within an organization?",
     "options": [
       {
@@ -3828,7 +4100,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "17",
+    "id": "137",
+    "display_id": "17",
+    "tag": "MOCK EXAM 5",
     "text": "The lecture describes a quadrant model for 'Boundary Control' and its relation to well-being. Which quadrant represents the ideal state?",
     "options": [
       {
@@ -3856,7 +4130,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "18",
+    "id": "138",
+    "display_id": "18",
+    "tag": "MOCK EXAM 5",
     "text": "The 'Six P's Framework' for creativity includes Product, Process, Persons, Partnership, Possibilities, and what other 'P'?",
     "options": [
       {
@@ -3884,7 +4160,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "19",
+    "id": "139",
+    "display_id": "19",
+    "tag": "MOCK EXAM 5",
     "text": "What is the primary focus of the 'Blue Economy'?",
     "options": [
       {
@@ -3912,7 +4190,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "20",
+    "id": "140",
+    "display_id": "20",
+    "tag": "MOCK EXAM 5",
     "text": "According to the lecture, what are the two main aspects that define sustainable learning?",
     "options": [
       {
@@ -3940,7 +4220,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "21",
+    "id": "141",
+    "display_id": "21",
+    "tag": "MOCK EXAM 5",
     "text": "How does the Four-Pillar Sustainability Model expand upon the traditional Triple Bottom Line (TBL) framework?",
     "options": [
       {
@@ -3968,7 +4250,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "22",
+    "id": "142",
+    "display_id": "22",
+    "tag": "MOCK EXAM 5",
     "text": "What are the five key priority action areas for Education for Sustainable Development (ES",
     "options": [
       {
@@ -3996,7 +4280,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "23",
+    "id": "143",
+    "display_id": "23",
+    "tag": "MOCK EXAM 5",
     "text": "The lecture contrasts Environmental Education (E",
     "options": [
       {
@@ -4029,7 +4315,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "24",
+    "id": "144",
+    "display_id": "24",
+    "tag": "MOCK EXAM 5",
     "text": "What is the primary purpose of the five-stage 'Sustainability Through Happiness Framework' (STH",
     "options": [
       {
@@ -4062,7 +4350,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "25",
+    "id": "145",
+    "display_id": "25",
+    "tag": "MOCK EXAM 5",
     "text": "The lecture discusses the Denier et al. (2020) framework for positive emotion at work. How do 'state-like resources' transform into 'enduring resources'?",
     "options": [
       {
@@ -4090,7 +4380,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "26",
+    "id": "146",
+    "display_id": "26",
+    "tag": "MOCK EXAM 5",
     "text": "According to the lecture, what is the strategic value of leveraging workplace diversity?",
     "options": [
       {
@@ -4118,7 +4410,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "27",
+    "id": "147",
+    "display_id": "27",
+    "tag": "MOCK EXAM 5",
     "text": "How does 'Sustainable HRM' differ from traditional HRM practices, according to the lecture?",
     "options": [
       {
@@ -4146,7 +4440,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "28",
+    "id": "148",
+    "display_id": "28",
+    "tag": "MOCK EXAM 5",
     "text": "The lecture describes a 'Pyramid Model of Competencies' for sustainable leaders. What is at the apex of this pyramid, representing the ultimate outcome?",
     "options": [
       {
@@ -4174,7 +4470,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "29",
+    "id": "149",
+    "display_id": "29",
+    "tag": "MOCK EXAM 5",
     "text": "How does a sustainable leader 'Embrace Creative Tension' to drive transformative change?",
     "options": [
       {
@@ -4202,7 +4500,9 @@
     "explanation": "No explanation available."
   },
   {
-    "id": "30",
+    "id": "150",
+    "display_id": "30",
+    "tag": "MOCK EXAM 5",
     "text": "According to the lecture, why does UNESCO argue that social transformation requires attacking the 'root causes' of problems rather than just their symptoms?",
     "options": [
       {

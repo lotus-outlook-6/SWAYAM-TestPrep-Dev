@@ -8,7 +8,7 @@ export default function HomeScreen() {
   const data = subject.data;
 
   const [activeMode, setActiveMode] = useState(null);
-  const [completedModes, setCompletedModes] = useState({ assignment: false, practice: false, mock: false });
+  const [completedModes, setCompletedModes] = useState({ assignment: false, nptel: false, practice: false, mock: false });
   const [isShuffled, setIsShuffled] = useState(() => {
     return localStorage.getItem(`isShuffled_${subject.id}`) === 'true';
   });
@@ -23,6 +23,11 @@ export default function HomeScreen() {
   useEffect(() => {
     const checkCompletion = (mode, modeData) => {
       try {
+        const isCompleted = localStorage.getItem(`isCompleted_${mode}_${subject.id}`) === 'true';
+        if (isCompleted) return true;
+        
+        if (!modeData || !Array.isArray(modeData)) return false;
+
         const saved = localStorage.getItem(`answers_${mode}_${subject.id}`);
         if (!saved) return false;
         const answers = JSON.parse(saved);
@@ -36,6 +41,7 @@ export default function HomeScreen() {
 
     setCompletedModes({
       assignment: checkCompletion('assignment', data.assignment),
+      nptel: checkCompletion('nptel', data.nptel),
       practice: checkCompletion('practice', data.practice),
       mock: checkCompletion('mock', data.mock)
     });

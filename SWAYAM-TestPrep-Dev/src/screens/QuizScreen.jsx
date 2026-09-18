@@ -109,6 +109,7 @@ export default function QuizScreen() {
 
   const getQuestionTag = () => {
     if (!currentQuestion) return "SINGLE CHOICE";
+    if (currentQuestion.tag) return currentQuestion.tag;
     const qId = parseInt(currentQuestion.id, 10);
     if (isNaN(qId)) return "SINGLE CHOICE";
 
@@ -206,6 +207,7 @@ export default function QuizScreen() {
       setDetailsOpen(false);
     } else {
       setIsFinished(true);
+      localStorage.setItem(`isCompleted_${modeKey}`, 'true');
     }
   };
 
@@ -293,7 +295,7 @@ export default function QuizScreen() {
                     <div key={key} className="p-space-16 rounded-xl bg-surface-container-lowest shadow-sm border border-outline-variant/30 flex flex-col gap-space-12">
                       <div className="flex items-start gap-space-8">
                         <div className="h-6 px-2 min-w-[24px] rounded bg-error/10 text-error flex items-center justify-center font-label-sm font-bold shrink-0 mt-0.5">
-                          Q{q.id}
+                          Q{q.display_id || q.id}
                         </div>
                         <span className="font-label-lg text-on-surface leading-snug">{q.text}</span>
                       </div>
@@ -406,7 +408,7 @@ export default function QuizScreen() {
               <span className="px-space-8 py-space-2 rounded bg-surface-container font-label-sm text-label-sm text-primary font-semibold uppercase tracking-wider">{getQuestionTag()}</span>
             </div>
             <p className="font-question-stem text-question-stem text-on-surface whitespace-pre-wrap">
-              <span className="font-bold mr-2 opacity-70">Q{currentQuestion.id}.</span>
+              <span className="font-bold mr-2 opacity-70">Q{currentQuestion.display_id || currentQuestion.id}.</span>
               {currentQuestion.text}
             </p>
             {currentQuestion.table && currentQuestion.table.length > 0 && (
