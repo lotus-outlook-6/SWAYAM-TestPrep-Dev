@@ -97,7 +97,7 @@ export default function LockScreen({ onUnlock }) {
     setError("");
 
     // Localhost-only bypass for testing
-    if (fullCode === "862026" && window.location.hostname === "localhost") {
+    if (fullCode === "862026" && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1")) {
       document.activeElement?.blur();
       setFadingOut(true);
       setTimeout(() => {

@@ -1,0 +1,518 @@
+================================================================
+Questions
+================================================================
+1. A switched-capacitor (SC) circuit is best characterized as a:
+   a. discrete-time signal processor that can operate without A/D or D/A converters
+   b. continuous-time RC network whose coefficients are set by transistor widths
+   c. purely digital processor implemented only with logic gates
+   d. continuous-time processor that requires an ADC at its input
+2. Which mathematical tool is emphasized for analyzing SC circuits because their behavior is discrete-time?
+   a. z-transform techniques
+   b. DC load-line analysis
+   c. Fourier series only
+   d. Laplace transform only
+3. When an SC circuit is interfaced with continuous-time circuits, which combination is typically required around the interface?
+   a. Anti-aliasing and smoothing filters
+   b. A comparator and latch
+   c. Only a DC blocking capacitor
+   d. A current mirror and cascode
+4. The coefficient accuracy of an integrated SC filter is primarily attractive because its coefficients are set by:
+   a. capacitance ratios
+   b. absolute transistor threshold voltages
+   c. clock duty cycle alone
+   d. op-amp output resistance
+5. According to the material, capacitance ratios in an integrated circuit can typically be set with an accuracy on the order of:
+   a. 0.1 percent
+   b. 5 percent
+   c. 20 percent
+   d. 1 percent
+6. A major reason SC filters can outperform integrated RC filters in coefficient accuracy is that integrated RC time constants can vary by as much as approximately:
+   a. 2 percent
+   b. 0.1 percent
+   c. 50 percent
+   d. 20 percent
+7. Once the coefficients of an SC discrete-time filter are accurately determined, its overall frequency response remains a function of the:
+   a. clock or sampling frequency
+   b. substrate resistance only
+   c. threshold voltage only
+   d. op-amp offset only
+8. Which set contains the basic SC building blocks highlighted in the material?
+   a. Op-amps, capacitors, switches, nonoverlapping clocks
+   b. Transformers, diodes, BJTs, and clocks
+   c. Only MOSFETs and resistors
+   d. Comparators, inductors, DACs, PLLs
+9. For an op-amp using a MOSFET input stage, the input impedance is generally described as:
+   a. strongly inductive
+   b. zero
+   c. purely resistive
+   d. capacitive
+10. Which item is NOT listed as an important op-amp nonideality for SC circuits in the material?
+   a. Unity-gain frequency and phase margin
+   b. Collector current gain beta
+   c. DC gain
+   d. Slew rate
+11. The typical DC gain range quoted for MOS op-amps intended for SC circuits is approximately:
+   a. 4 to 8 dB
+   b. 0.4 to 0.8 dB
+   c. 40 to 80 dB
+   d. 140 to 180 dB
+12. Low DC gain of the op-amp primarily degrades:
+   a. the logic-high level of the clock
+   b. the physical capacitor dielectric
+   c. the substrate connection
+   d. the coefficient accuracy of the discrete-time transfer function
+13. The op-amp unity-gain frequency and phase margin provide an indication of its:
+   a. junction leakage current only
+   b. small-signal settling behavior
+   c. large-signal output swing only
+   d. capacitor matching accuracy
+14. Under the stated rule of thumb, the SC clock frequency should be approximately:
+   a. independent of the unity-gain frequency
+   b. equal to the unity-gain frequency
+   c. at least five times lower than the unity-gain frequency
+   d. at least five times higher than the op-amp unity-gain frequency
+15. The rule relating clock frequency to op-amp unity-gain frequency assumes, among other things, a phase margin greater than approximately:
+   a. 60 degrees
+   b. 30 degrees
+   c. 45 degrees
+   d. 70 degrees
+16. If the load capacitance of the described single-stage op-amp is doubled, what happens ideally to its unity-gain frequency?
+   a. It doubles
+   b. It halves
+   c. It remains unchanged
+   d. It becomes four times larger
+17. The same doubling of load capacitance is stated to:
+   a. improve phase margin
+   b. degrade phase margin
+   c. eliminate slew-rate limitation
+   d. force zero DC gain
+18. Finite op-amp slew rate can limit the upper clock rate because SC circuits:
+   a. use only continuous-time resistors
+   b. must keep both clocks high simultaneously
+   c. require charge to be transferred quickly between capacitors
+   d. depend on inductive energy storage
+19. A nonzero op-amp DC offset can produce:
+   a. only a clock amplitude error
+   b. zero output signal
+   c. a high output DC offset depending on topology
+   d. automatic suppression of all low-frequency noise
+20. Correlated double sampling (CDS), as described, can significantly reduce output offset while also reducing:
+   a. high-frequency quantization noise only
+   b. clock frequency error
+   c. low-frequency 1/f noise
+   d. thermal noise only
+21. For an integrated capacitor, the relatively large parasitic capacitance associated with the substrate is called the:
+   a. top-plate capacitance
+   b. Miller capacitance
+   c. bottom-plate capacitance
+   d. gate-oxide capacitance
+22. The bottom-plate parasitic capacitance of the integrated capacitor may be as large as about:
+   a. 0.5 percent of C
+   b. 20 percent of C
+   c. 80 percent of C
+   d. 5 percent of C
+23. The top-plate parasitic capacitance in the described integrated capacitor is generally:
+   a. larger than the bottom-plate capacitance
+   b. less than about 5 percent of C
+   c. always exactly zero
+   d. roughly equal to the desired capacitance
+24. For an SC switch, a desirable OFF-state characteristic is:
+   a. very low resistance to maximize leakage
+   b. very high resistance to minimize charge leakage
+   c. a fixed voltage drop
+   d. negative resistance
+25. For an SC switch, a desirable ON-state characteristic is:
+   a. an intentional offset voltage
+   b. very high resistance to isolate the capacitor
+   c. relatively low resistance so settling can occur in less than half a clock period
+   d. zero transconductance
+26. The material notes that an MOSFET switch, unlike a bipolar switch, can avoid introducing:
+   a. a clock frequency
+   b. charge storage
+   c. an offset ON voltage
+   d. parasitic capacitance
+27. By convention in the SC discussion, a switch is assumed to be ON when its clock signal is:
+   a. low
+   b. high
+   c. tri-stated
+   d. sinusoidal
+28. For a 0-to-1.8 V supply and Vtn = 0.45 V, an ideal NMOS pass switch has a signal range limited approximately to:
+   a. 0 to 1.80 V exactly
+   b. 0.45 to 1.80 V
+   c. 0 to 1.30 V
+   d. 0 to 0.45 V
+29. For the same 0-to-1.8 V supply example, the corresponding PMOS-only switch has a signal range approximately:
+   a. 0 to 0.50 V
+   b. 0 to 1.30 V
+   c. 0.50 to 1.80 V
+   d. 0.45 to 1.80 V
+30. The full 0-to-1.8 V signal range can be achieved using:
+   a. an NMOS and PMOS in parallel
+   b. a single PMOS transistor
+   c. two NMOS transistors in series
+   d. a BJT emitter follower
+31. The combination of parallel n-channel and p-channel devices used for full signal swing is commonly called a:
+   a. source follower
+   b. cascode switch
+   c. current-steering cell
+   d. CMOS transmission gate
+32. Which set contains important nonideal switch effects explicitly identified in the material?
+   a. Junction capacitance, channel charge injection, and capacitive coupling from the logic signal
+   b. Only thermal noise in the op-amp
+   c. Only finite op-amp gain and slew rate
+   d. Only substrate resistance and inductance
+33. At least one pair of nonoverlapping clocks is essential primarily to:
+   a. increase the op-amp DC gain
+   b. eliminate all kT/C noise
+   c. guarantee charge is not inadvertently lost
+   d. make the capacitors physically smaller
+34. Two clocks are called nonoverlapping when:
+   a. their edges must be exactly one-half period apart
+   b. one clock is always twice the amplitude of the other
+   c. they have different frequencies and both remain high
+   d. they have the same frequency and are never high at the same time
+35. Which statement about the falling edges of the two nonoverlapping clocks is consistent with the material?
+   a. They must occur at the same instant
+   b. Only the rising edges matter
+   c. They must be exactly one-half clock period apart in every implementation
+   d. They need only be moderately controlled to allow complete charge settling
+36. A simple way to generate nonoverlapping clocks is to use delay blocks implemented, for example, by:
+   a. an even number of inverter stages or an RC network
+   b. a DAC followed by a comparator
+   c. an inductor-capacitor resonator
+   d. only an odd number of NAND gates
+37. For an SC capacitor used as a resistor equivalent, the charge on the capacitor is described by:
+   a. Q = CV
+   b. Q = V/C
+   c. Q = C/V
+   d. Q = C + V
+38. In the basic SC resistor equivalent, the charge transferred in one clock period is:
+   a. ΔQ = (V1 - V2)/C1
+   b. ΔQ = C1(V1 + V2)
+   c. ΔQ = C1/(V1 - V2)
+   d. ΔQ = C1(V1 - V2)
+39. The average current produced by repeatedly transferring ΔQ once every period T is:
+   a. Iavg = T/ΔQ
+   b. Iavg = ΔQ/T
+   c. Iavg = ΔQ·T
+   d. Iavg = 1/(ΔQ·T)
+40. The equivalent resistance of the basic SC resistor is:
+   a. Req = C1/fs
+   b. Req = 1/(C1fs)
+   c. Req = C1fs
+   d. Req = fs/C1
+41. What is the equivalent resistance of a 5 pF switched capacitor clocked at 100 kHz?
+   a. 2 MΩ
+   b. 200 kΩ
+   c. 20 MΩ
+   d. 0.2 MΩ
+42. If the clock frequency is doubled while C remains unchanged, the SC equivalent resistance:
+   a. is unchanged
+   b. doubles
+   c. is halved
+   d. becomes infinite
+43. If the sampling capacitance is doubled while clock frequency remains unchanged, the SC equivalent resistance:
+   a. is unchanged
+   b. doubles
+   c. changes sign
+   d. is halved
+44. The resistor approximation of an SC branch is most useful when:
+   a. only a single charge transfer occurs
+   b. the clocks overlap substantially
+   c. signal voltages change very slowly compared with the clock frequency
+   d. signal frequency is close to or above the clock frequency
+45. When signal voltages change appreciably from one clock cycle to the next, the preferred analysis is:
+   a. a static DC resistor approximation only
+   b. a thermal equilibrium model
+   c. a discrete-time analysis
+   d. a small-signal BJT model
+46. One practical advantage of realizing a very large SC resistance instead of an integrated resistor is that the SC implementation can use:
+   a. only a BJT and no clock
+   b. a large silicon resistor occupying extensive area
+   c. a large inductor and transformer
+   d. two transistors, a clock, and a relatively small capacitor
+47. For the 5 pF, 100 kHz example, increasing the capacitor to 10 pF while keeping the clock unchanged gives approximately:
+   a. 1 MΩ
+   b. 0.5 MΩ
+   c. 4 MΩ
+   d. 2 MΩ
+48. In the basic SC integrator, a positive sampled input voltage produces what sign of output change?
+   a. No change, because the op-amp blocks DC
+   b. Random sign because of switch noise
+   c. Positive, because the circuit is noninverting
+   d. Negative, because the basic integrator is inverting
+49. In the described SC integrator, the output is considered valid for sampling at the end of:
+   a. φ1
+   b. both phases simultaneously
+   c. the nonoverlap interval only
+   d. φ2
+50. The basic SC integrator samples a quantity of charge proportional to:
+   a. op-amp output resistance and frequency
+   b. clock amplitude only
+   c. input voltage and sampling capacitance
+   d. parasitic capacitance only
+51. For the ideal basic SC integrator, the discrete-time difference equation is:
+   a. vo(n) = vo(n-1) - (C1/C2)vi(n-1)
+   b. vo(n) = (C2/C1)vi(n)
+   c. vo(n) = vo(n-1) + (C1/C2)vi(n-1)
+   d. vo(n) = vi(n) - vo(n-1)
+52. The transfer function of the basic inverting SC integrator contains which characteristic factor?
+   a. (C2/C1)(1-z^-1)
+   b. -(C1/C2)z^-1/(1-z^-1)
+   c. -C2/C1
+   d. (C1/C2)(1+z^-1)
+53. The pole of the ideal SC integrator transfer function is located at:
+   a. z = 1
+   b. z = 0.5
+   c. z = 0
+   d. z = -1
+54. Why is the gain coefficient of the ideal SC integrator accurately definable in integrated circuits?
+   a. It depends on absolute resistor values
+   b. It is set by transistor beta
+   c. It depends only on op-amp slew rate
+   d. It is determined by a ratio of capacitances
+55. For frequencies much less than the sampling frequency, the SC integrator approaches a continuous-time integrator because:
+   a. the capacitor becomes an inductor
+   b. the clocks stop switching
+   c. z becomes exactly zero
+   d. sin(ωT/2) can be approximated using the small-angle relation
+56. Which parasitic effect in the integrated capacitor is immediately discarded in the integrator analysis because it remains connected to ground?
+   a. The op-amp input capacitance
+   b. The nonlinear switch capacitance at the input
+   c. The parasitic at the op-amp output
+   d. The parasitic at the node continuously connected to ground
+57. A parasitic capacitance connected to the op-amp virtual-ground node has relatively little effect on the final transfer function because:
+   a. the capacitor is physically absent
+   b. the virtual-ground voltage is approximately fixed
+   c. the op-amp has zero bandwidth
+   d. the clock is DC
+58. A parasitic capacitance connected to the op-amp output can primarily affect:
+   a. the speed of the op-amp rather than the final settled point
+   b. the clock frequency directly
+   c. the capacitor ratio definition
+   d. the exact DC gain coefficient only
+59. For the parasitic-sensitive inverting integrator, the important gain coefficient becomes affected by a parasitic capacitance that is:
+   a. exactly equal to the op-amp offset
+   b. always connected to digital ground
+   c. in parallel with the integrating capacitor and not well controlled
+   d. well controlled and perfectly linear
+60. The purpose of a parasitic-insensitive SC structure is primarily to:
+   a. increase charge injection
+   b. make the transfer function insensitive to parasitic capacitances to ground
+   c. eliminate the need for a clock
+   d. replace the op-amp with a comparator
+61. How many switches are required per switched capacitor in the parasitic-insensitive integrator discussed?
+   a. Three
+   b. One
+   c. Four
+   d. Two
+62. In the parasitic-insensitive delayed integrator, a positive input produces a:
+   a. negative output contribution
+   b. positive output contribution
+   c. purely common-mode contribution only
+   d. zero output contribution
+63. The delayed parasitic-insensitive integrator is called 'delaying' because its numerator contains:
+   a. a zero-order term only
+   b. a direct feedthrough of z
+   c. a one-period delay factor
+   d. a double pole at z=1
+64. The delay-free and delayed integrators can be realized from the same SC circuit mainly by:
+   a. changing capacitor values only
+   b. removing the op-amp
+   c. doubling the supply voltage
+   d. changing the clock phases applied to two switches
+65. In a fully differential implementation, changing the sign of an effective SC gain can be accomplished simply by:
+   a. changing the dielectric thickness
+   b. adding a resistor
+   c. turning off common-mode feedback
+   d. interchanging output wires
+66. A fully differential signal represents its information primarily in the:
+   a. difference between the two signal lines
+   b. clock duty cycle
+   c. sum of the two signal lines
+   d. absolute voltage of one line only
+67. A balanced fully differential circuit is expected to operate symmetrically around a:
+   a. negative supply rail exclusively
+   b. random switching level
+   c. threshold voltage of one MOSFET only
+   d. DC common-mode voltage
+68. A major noise advantage of fully differential SC circuits is that common-mode noise:
+   a. does not affect the differential signal ideally
+   b. is converted automatically to differential signal
+   c. always increases the differential gain
+   d. must be amplified by two
+69. For two identical nonlinear elements driven by +v1 and -v1, the differential output contains ideally which distortion orders?
+   a. Only odd-order terms along with the linear term
+   b. Only even-order terms
+   c. Only a DC term
+   d. Only the fourth-order term
+70. One practical area-related advantage of the fully differential first-order filter is that:
+   a. it still needs only one op-amp, although common-mode feedback is added
+   b. it removes all switches
+   c. it uses two op-amps instead of one
+   d. it requires no extra wiring
+71. If a single-ended signal is limited to ±1 V, the single-ended peak-to-peak swing is 2 V. In the cited fully differential case, the differential peak-to-peak swing is:
+   a. 1 V
+   b. 4 V
+   c. 2 V
+   d. 3 V
+72. To maintain the same dynamic range due to kT/C noise in the cited fully differential example, the capacitors can be approximately:
+   a. four times as large
+   b. twice as large
+   c. the same size only
+   d. half the size
+73. For a basic sampled capacitor in an SC circuit, thermal switch noise is stored as a sampled noise voltage with rms magnitude related to:
+   a. kT/C
+   b. C/kT
+   c. kT·C
+   d. sqrt(kT/C)
+74. The sampled kT/C noise contributions from the two clock phases combine to give a total mean-squared input-referred noise of:
+   a. C/(2kT)
+   b. (kT/C)^2
+   c. 2kT/C
+   d. kT/C
+75. Why can the noise contributions from the two clock phases be added in mean-square form in the simplified analysis?
+   a. The op-amp forces them to cancel
+   b. They are uncorrelated
+   c. They have equal signs
+   d. They are assumed coherent
+76. The statement 'switched capacitors accumulate thermal noise of the switches' refers to the fact that:
+   a. only the clock generator contributes noise
+   b. thermal noise develops during the ON interval and is then sampled on the capacitor
+   c. noise is removed completely when a switch turns off
+   d. the capacitor itself generates DC offset
+77. The input-referred noise of the delay-free SC branch, under the idealized analysis in the material, is:
+   a. twice that of the delayed branch
+   b. zero
+   c. the same as that of the delayed branch
+   d. dependent only on op-amp offset
+78. To derive a first-order SC filter from an active-RC filter, the resistors are replaced with:
+   a. open circuits
+   b. inductors
+   c. delaying switched-capacitor inputs
+   d. delay-free switched-capacitor inputs
+79. For the first-order SC filter in the material, the pole is:
+   a. zp = -C2/C3
+   b. zp = CA/(CA+C3)
+   c. zp = C1/(C1+C2)
+   d. zp = C3/(CA+C3)
+80. With all capacitances positive, the first-order filter pole lies:
+   a. on the imaginary axis
+   b. only at z=1
+   c. on the real axis below -1
+   d. on the real axis between 0 and 1
+81. If C3 = 0 in the first-order SC filter, the pole moves to:
+   a. z = 0
+   b. z = -1
+   c. z = 1
+   d. z = 2
+82. The zero of the first-order SC filter described in the material is:
+   a. zz = C2/(C1+C2)
+   b. zz = C1/(C1+C2)
+   c. zz = CA/(CA+C3)
+   d. zz = -C2/C3
+83. The DC gain of the first-order filter is given by:
+   a. -C3/C2
+   b. CA/(CA+C3)
+   c. C1/C2
+   d. -C2/C3
+84. For C2 = 3 pF and C3 = 6 pF, the DC gain H(1) is:
+   a. -0.5
+   b. -2
+   c. 0.5
+   d. 2
+85. A zero at z = -1 in the first-order SC filter can be obtained using a fully differential realization by choosing:
+   a. C2 = -C3
+   b. C1 = -0.5C2
+   c. C1 = +0.5C2
+   d. C3 = -0.5CA
+86. In the design example with CA = 10 pF, a 3-dB point at 10 kHz, zero gain at 50 kHz, and unity DC gain, the resulting capacitor values are:
+   a. C1 = 10 pF, C2 = 9.628 pF, C3 = -4.814 pF
+   b. C1 = 0 pF, C2 = 1.032 pF, C3 = 1.032 pF
+   c. C1 = 4.814 pF, C2 = -9.628 pF, C3 = 9.628 pF
+   d. C1 = 9.628 pF, C2 = 4.814 pF, C3 = 10 pF
+87. For the approximate first-order low-pass design with C1 = 0, pole at one sixty-fourth of the sampling frequency, and CA = 10 pF, the material gives approximately:
+   a. C3 = 10.32 pF and C2 = 0.1032 pF
+   b. C3 = 0.1032 pF and C2 = 10.32 pF
+   c. C3 = 1.032 pF and C2 = 1.032 pF
+   d. C3 = 2 pF and C2 = 4 pF
+88. In the first-order filter simplification shown as Fig. 14.19, switch sharing is obtained because the top plates of C2 and C3 are:
+   a. always switched to the virtual-ground and true-ground nodes at the same times
+   b. never connected to the op-amp
+   c. clocked at different frequencies
+   d. permanently connected to VDD
+89. The main purpose of switch sharing in the first-order SC filter is to:
+   a. remove the integrating capacitor
+   b. eliminate redundant switches and reduce implementation overhead
+   c. increase charge injection
+   d. increase the number of switches
+90. In the charge-injection reduction example, the slightly advanced clocks are denoted:
+   a. φ1a and φ2a
+   b. φ1b and φ2b
+   c. only φ2
+   d. φ0 and φ3
+91. For the ground-connected NMOS switches Q3 and Q4, the material treats their channel-charge injection as approximately:
+   a. signal dependent because VGS varies with vi
+   b. purely capacitive with no channel charge
+   c. signal independent because VGS and threshold remain effectively constant
+   d. zero for every clock cycle
+92. The channel charge of an NMOS transistor in triode is given in the material by:
+   a. QCH = CV/T
+   b. QCH = -C/(WLVGS)
+   c. QCH = +WLCox(VGS + Vt)
+   d. QCH = -WLCox(VGS - Vt)
+93. With the stated five-time-constant settling rule, the upper clock-frequency bound is:
+   a. fclk < 1/(Ron+C)
+   b. fclk < 10RonC
+   c. fclk < RonC/10
+   d. fclk < 1/(10RonC)
+94. For the example in which the maximum voltage change due to channel-charge injection is limited to 1 mV, the approximate upper frequencies listed for 0.8 μm, 0.35 μm, and 0.18 μm technologies are respectively:
+   a. 7.4 MHz, 34.5 MHz, and 98 MHz
+   b. 14.8 MHz, 69 MHz, and 196 MHz
+   c. 196 MHz, 69 MHz, and 14.8 MHz
+   d. 14.8 MHz, 196 MHz, and 69 MHz
+95. Correlated double sampling (CDS) minimizes errors by first:
+   a. removing the feedback capacitor
+   b. sampling and storing the op-amp input error during a calibration phase
+   c. shorting the input to VDD permanently
+   d. doubling the clock frequency
+96. During the operation phase of CDS, the stored error voltage is:
+   a. subtracted from the signal voltage by appropriate capacitor switching
+   b. converted into common-mode gain
+   c. added to the error
+   d. ignored completely
+97. The SC gain amplifier using CDS is specifically described as reducing the effects of:
+   a. only switch ON resistance
+   b. only clock frequency drift
+   c. finite offset, 1/f noise, and finite op-amp gain
+   d. only thermal noise and quantization
+98. When CDS is used, the op-amp should preferably be designed to minimize:
+   a. only output resistance
+   b. both by setting all transistors to zero width
+   c. thermal noise rather than 1/f noise
+   d. 1/f noise rather than thermal noise
+99. In high-order SC filters using CDS, the material suggests that:
+   a. only a couple of stages may require CDS while others can be simpler
+   b. every integrator must always use CDS
+   c. CDS makes all switch timing unnecessary
+   d. CDS is used only in digital logic
+100. A differential switched-capacitor gain stage described in the material can, to first order, also cancel:
+   a. the op-amp DC gain
+   b. the capacitor ratio
+   c. clock feedthrough of the switches
+   d. the sampling frequency
+
+================================================================
+ANSWER KEY
+================================================================
+
+   1-a   2-a   3-a   4-a   5-a   6-d   7-a   8-a   9-d   10-b
+   11-c   12-d   13-b   14-c   15-d   16-b   17-a   18-c   19-c   20-c
+   21-c   22-b   23-b   24-b   25-c   26-c   27-b   28-c   29-c   30-a
+   31-d   32-a   33-c   34-d   35-d   36-a   37-a   38-d   39-b   40-b
+   41-a   42-c   43-d   44-c   45-c   46-d   47-a   48-d   49-a   50-c
+   51-a   52-b   53-a   54-d   55-d   56-d   57-b   58-a   59-c   60-b
+   61-c   62-b   63-c   64-d   65-d   66-a   67-d   68-a   69-a   70-a
+   71-b   72-d   73-d   74-c   75-b   76-b   77-c   78-d   79-b   80-d
+   81-c   82-b   83-d   84-a   85-b   86-c   87-c   88-a   89-b   90-a
+   91-c   92-d   93-d   94-b   95-b   96-a   97-c   98-c   99-a   100-c

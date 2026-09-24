@@ -62,11 +62,7 @@ export default function QuizScreen() {
   const [isFinished, setIsFinished] = useState(false);
 
   const [validQuestions, setValidQuestions] = useState(() => {
-    let raw = [];
-    if (mode === 'assignment') raw = subject.data.assignment;
-    else if (mode === 'mock') raw = subject.data.mock;
-    else if (mode === 'nptel') raw = subject.data.nptel || [];
-    else raw = subject.data.practice;
+    let raw = subject.data[mode] || [];
     
     let filtered = raw.filter(q => q.options && q.options.length > 0 && q.text);
     
@@ -123,7 +119,8 @@ export default function QuizScreen() {
       const mockNum = Math.ceil(qId / 50);
       return `MOCK EXAM ${mockNum}`;
     } else {
-      return `PRACTICE QUESTIONS`;
+      const modeLabel = subject.modes?.find(m => m.id === mode)?.label || 'PRACTICE QUESTIONS';
+      return modeLabel.toUpperCase();
     }
   };
   
@@ -131,6 +128,7 @@ export default function QuizScreen() {
     if (currentMode === 'assignment') return 60 * 60; // 1 hour
     if (currentMode === 'nptel') return 60 * 60; // 1 hour
     if (currentMode === 'mock') return 3.5 * 60 * 60; // 3.5 hours
+    if (currentMode === 'chatgpt' || currentMode === 'claude') return 120 * 60; // 120 minutes
     return 14 * 60 * 60; // practice = 14 hours
   };
   
@@ -351,10 +349,10 @@ export default function QuizScreen() {
               <h1 className="font-headline-sm text-[16px] sm:text-headline-sm text-on-surface truncate sm:hidden">{subject.id.toUpperCase()}</h1>
               <div className="flex items-center gap-1 mt-0.5 opacity-80">
                 <span className="material-symbols-outlined text-[12px] text-on-surface-variant">
-                  {mode === 'assignment' ? 'assignment' : mode === 'mock' ? 'timer' : mode === 'nptel' ? 'history_edu' : 'checklist'}
+                  {subject.modes?.find(m => m.id === mode)?.icon || 'checklist'}
                 </span>
                 <span className="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-wide font-semibold">
-                  {mode === 'practice' ? 'Practice Questions' : mode === 'assignment' ? 'Assignment' : mode === 'nptel' ? 'NPTEL (old)' : 'Mock Paper'}
+                  {subject.modes?.find(m => m.id === mode)?.label || mode}
                 </span>
               </div>
             </div>

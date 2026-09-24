@@ -1,0 +1,2802 @@
+[
+  {
+    "id": "1",
+    "text": "What is the primary advantage of switched-capacitor (SC) circuits over integrated RC circuits for filter implementation?",
+    "options": [
+      {
+        "text": "They completely eliminate the need for op-amps",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "They do not require any clock signals",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Filter coefficients are set by capacitor ratios, which can be precisely controlled on-chip",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "They consume no static power",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "2",
+    "text": "Switched-capacitor circuits are most conveniently analyzed using:",
+    "options": [
+      {
+        "text": "Fourier series expansion",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Nyquist stability criterion only",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "z-transform techniques",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Laplace transform techniques only",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "3",
+    "text": "The accuracy of capacitor ratios achievable in an integrated circuit is typically on the order of:",
+    "options": [
+      {
+        "text": "5 percent",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "20 percent",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "1 part per billion",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "0.1 percent",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "4",
+    "text": "Integrated RC time constants (used in continuous-time filters) can vary by as much as:",
+    "options": [
+      {
+        "text": "5 percent",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "0.1 percent",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "20 percent",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "1 percent",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "5",
+    "text": "Once the coefficients of a discrete-time SC filter are fixed, its overall frequency response becomes primarily a function of:",
+    "options": [
+      {
+        "text": "Supply voltage variation",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "The clock (sampling) frequency",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Op-amp open-loop gain",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Ambient temperature only",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "6",
+    "text": "Which of the following is NOT one of the basic building blocks of a switched-capacitor circuit?",
+    "options": [
+      {
+        "text": "Capacitors",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Inductors",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Op-amps",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Nonoverlapping clocks",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "7",
+    "text": "Besides filtering functions, switched-capacitor techniques are also used to realize:",
+    "options": [
+      {
+        "text": "Only digital shift registers",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "High-power switching regulators only",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Only passive attenuators",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Gain stages, voltage-controlled oscillators, and modulators",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "8",
+    "text": "A switched-capacitor circuit is best described as operating as:",
+    "options": [
+      {
+        "text": "A fully digital signal processor",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "A purely continuous-time analog processor",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "An RF mixer stage exclusively",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "A discrete-time signal processor, without using A/D or D/A converters",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "9",
+    "text": "The typical dc open-loop gain of op-amps used in MOS switched-capacitor circuits is on the order of:",
+    "options": [
+      {
+        "text": "100 to 140 dB",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "40 to 80 dB",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "150 to 200 dB",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "0 to 10 dB",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "10",
+    "text": "A general rule of thumb states that the clock frequency of an SC circuit should be:",
+    "options": [
+      {
+        "text": "Completely unrelated to the unity-gain frequency",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "At least ten times higher than the unity-gain frequency",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "At least five times lower than the op-amp's unity-gain frequency",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Equal to the op-amp's unity-gain frequency",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "11",
+    "text": "For the clock-frequency rule of thumb (item 10 above) to be valid, the op-amp's phase margin should be:",
+    "options": [
+      {
+        "text": "Greater than 180 degrees",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Greater than about 70 degrees",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Exactly 0 degrees",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Less than 30 degrees",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "12",
+    "text": "In modern high-frequency single-stage op-amps used in SC circuits, the unity-gain frequency and phase margin are mainly set by:",
+    "options": [
+      {
+        "text": "The power-supply voltage",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "The substrate doping profile",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "The load (compensation) capacitance",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "The bias current source only",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "13",
+    "text": "If the load capacitance of a single-stage SC op-amp is doubled, the effect is generally to:",
+    "options": [
+      {
+        "text": "Double the unity-gain frequency",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Leave the unity-gain frequency unchanged",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Halve the dc gain of the op-amp",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Halve the unity-gain frequency and improve the phase margin",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "14",
+    "text": "The finite slew rate of an op-amp in an SC circuit primarily limits:",
+    "options": [
+      {
+        "text": "The parasitic bottom-plate capacitance",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "The input capacitance of the switches",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "The maximum usable clock rate",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "The dc gain of the amplifier",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "15",
+    "text": "A technique that significantly reduces both op-amp dc offset and low-frequency (1/f) input noise in SC circuits is:",
+    "options": [
+      {
+        "text": "Dynamic element matching of resistors",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Cascode biasing only",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Correlated double sampling",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Bandgap voltage referencing",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "16",
+    "text": "Assuming MOSFET input stages, the input impedance of an op-amp used in SC circuits is generally:",
+    "options": [
+      {
+        "text": "Purely capacitive",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Purely resistive",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "A short circuit at all frequencies",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Purely inductive",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "17",
+    "text": "The essential requirements for a switch used in SC circuits are:",
+    "options": [
+      {
+        "text": "Infinite resistance in both the on and off states",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "High on-resistance and low off-resistance",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "High off-resistance, relatively low on-resistance, and no offset voltage when turned on",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Zero resistance regardless of switch state",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "18",
+    "text": "Compared to a bipolar switch, a key advantage of using a MOSFET as a switch in SC circuits is that it:",
+    "options": [
+      {
+        "text": "Has a higher breakdown voltage always",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Switches faster under all conditions",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Requires no gate drive voltage",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Introduces no offset voltage (unlike VCE(sat) in bipolar devices) when turned on",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "19",
+    "text": "Off resistances achievable using MOSFET switches can be as high as the range of:",
+    "options": [
+      {
+        "text": "Gigohms",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "A few megohms",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Milliohms",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "A few kilohms",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "20",
+    "text": "For an NMOS switch with VDD = 1.8 V and threshold voltage Vtn = 0.45 V, the usable signal range for the switch to remain fully on (accounting approximately for body effect) is roughly:",
+    "options": [
+      {
+        "text": "0 V to about 1.3 V",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "-0.45 V to 0 V",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "0 V to 1.8 V (full rail-to-rail)",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "0.5 V to 1.8 V",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "21",
+    "text": "A switch formed from an NMOS and a PMOS transistor connected in parallel, driven by complementary clock signals, is commonly called:",
+    "options": [
+      {
+        "text": "A cascode switch pair",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "A CMOS transmission gate",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "A current-mode switch",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "A Darlington switch",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "22",
+    "text": "The main benefit of a CMOS transmission gate over a single NMOS switch is that it:",
+    "options": [
+      {
+        "text": "Consumes less silicon area",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Requires no clock signal at all",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Can pass the full rail-to-rail signal swing",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Eliminates charge injection completely",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "23",
+    "text": "Which of the following is NOT typically listed as an important nonideal switch effect in SC circuits?",
+    "options": [
+      {
+        "text": "Magnetic flux leakage through the substrate",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Capacitive coupling from the clock (logic) signal",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Nonlinear junction capacitance at the switch terminals",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Channel charge injection",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "24",
+    "text": "Nonlinear capacitance effects associated with switches are alleviated mainly through the use of:",
+    "options": [
+      {
+        "text": "Parasitic-insensitive circuit structures",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Larger transistor sizing only",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "A slower clock frequency only",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "A higher supply voltage",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "25",
+    "text": "\"Nonoverlapping clocks\" refers to a pair of logic signals running at the same frequency such that:",
+    "options": [
+      {
+        "text": "Both signals are high at the same time for half the period",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "At no instant are both signals simultaneously high",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "One signal is always the exact inverse of the other with zero delay",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "They operate at two completely different frequencies",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "26",
+    "text": "It is essential that the two clock phases in an SC circuit never overlap in order to:",
+    "options": [
+      {
+        "text": "Guarantee that charge is not inadvertently lost during switching transitions",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Increase the op-amp's open-loop dc gain",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Eliminate the need for any capacitors",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Reduce power-supply ripple",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "27",
+    "text": "A simple and common method for generating nonoverlapping clock phases uses:",
+    "options": [
+      {
+        "text": "A Schmitt-trigger comparator alone",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "A phase-locked loop exclusively",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Delay blocks, such as a cascade of an even number of inverters or an RC network",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "A single inverter stage",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "28",
+    "text": "Regarding the precise timing between the falling edges of \u03c61 and \u03c62, it is:",
+    "options": [
+      {
+        "text": "Irrelevant to the operation of any SC circuit",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Required that they fall at exactly the same instant",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Not critical; only moderate control of the clock edges is needed to allow complete charge settling",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Strictly required that \u03c62 fall exactly one-half period after \u03c61 falls",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "29",
+    "text": "According to the standard sampling-time convention, the discrete sample \"n\" of a signal is generally taken:",
+    "options": [
+      {
+        "text": "Only at the midpoint between \u03c61 and \u03c62",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "At the very start of clock phase \u03c62",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Just before the end of clock phase \u03c61",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "At an arbitrary point chosen randomly each cycle",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "30",
+    "text": "The relationship between the sampling (clock) frequency fs and the clock period T is:",
+    "options": [
+      {
+        "text": "fs = 1/T",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "fs = T squared",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "fs = T",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "fs = 2T",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "31",
+    "text": "If the two clock phases of an SC circuit were allowed to briefly overlap, the most likely consequence is:",
+    "options": [
+      {
+        "text": "No effect at all, since capacitors buffer any transient",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "The circuit would spontaneously self-calibrate",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "The op-amp's dc gain would automatically increase",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Charge could be inadvertently lost, or an unintended direct signal path could momentarily form",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "32",
+    "text": "For a capacitor C1 switched between two voltage nodes at clock frequency fs, the equivalent resistance Req of the switched-capacitor resistor is given by:",
+    "options": [
+      {
+        "text": "Req = C1 / fs",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Req = fs / C1",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Req = 1 / (C1 x fs)",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Req = C1 x fs",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "33",
+    "text": "What is the equivalent resistance of a 5 pF capacitor sampled at a clock frequency of 100 kHz?",
+    "options": [
+      {
+        "text": "20 megohms",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "500 kilohms",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "2 megohms",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "200 kilohms",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "34",
+    "text": "If the clock frequency of a switched-capacitor resistor is doubled while the capacitance is held fixed, the equivalent resistance:",
+    "options": [
+      {
+        "text": "Is halved",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Doubles",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Remains unchanged",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Quadruples",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "35",
+    "text": "If the switched capacitance is doubled while the clock frequency is held fixed, the equivalent resistance:",
+    "options": [
+      {
+        "text": "Becomes zero",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Doubles",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Is halved",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Remains unchanged",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "36",
+    "text": "In one clock period, the charge transferred through capacitor C1 between two dc voltage sources V1 and V2 is given by:",
+    "options": [
+      {
+        "text": "Delta-Q = C1 x (V1 - V2)",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Delta-Q = C1 squared x (V1 - V2)",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Delta-Q = C1 x (V1 + V2)",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Delta-Q = (V1 - V2) / C1",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "37",
+    "text": "The average current in the switched-capacitor resistor equivalent is obtained by:",
+    "options": [
+      {
+        "text": "Dividing the charge transferred per cycle by the clock period T",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Taking the time-derivative of the capacitance value",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Integrating the applied voltage over one full period",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Multiplying the charge transferred per cycle by the clock period T",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "38",
+    "text": "The resistor-equivalence approximation for a switched capacitor is accurate mainly for:",
+    "options": [
+      {
+        "text": "Signals exactly equal to the clock frequency",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Input signals that change slowly compared to the clock frequency",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Any input frequency, without restriction",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Pure dc signals with zero ac component only",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "39",
+    "text": "For input frequencies moderately close to the sampling frequency, accurate prediction of SC circuit behavior requires:",
+    "options": [
+      {
+        "text": "A small-signal h-parameter model",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "A discrete-time (z-domain) analysis",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Steady-state dc bias-point analysis only",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The simple resistor approximation alone",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "40",
+    "text": "A key benefit of implementing a very large resistance using the switched-capacitor technique on an IC is:",
+    "options": [
+      {
+        "text": "It removes the requirement for any clock signal",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "It eliminates the need for capacitors altogether",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "A large equivalent resistance can be realized with a small capacitor and two transistors, saving silicon area compared to a physical resistor",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "It inherently produces a negative resistance value",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "41",
+    "text": "In the basic (parasitic-sensitive) SC integrator, the input signal is sampled onto the input capacitor during phase \u03c61, and this charge is then transferred to the integrating capacitor during phase:",
+    "options": [
+      {
+        "text": "\u03c62",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Both \u03c61 and \u03c62 simultaneously",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Neither phase; the transfer is asynchronous",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "\u03c61 again, in the same interval",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "42",
+    "text": "The basic switched-capacitor integrator shown in Fig. 14.5 (Hosticka-type) realizes:",
+    "options": [
+      {
+        "text": "A pure differentiator stage",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "A purely resistive attenuator",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "A noninverting, delay-free integrator",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "An inverting integrator",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "43",
+    "text": "The discrete-time transfer function Vo(z)/Vi(z) of the basic inverting SC integrator is given by:",
+    "options": [
+      {
+        "text": "(C2/C1) x (z + 1)",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "-(C2/C1) x z",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "(C1/C2) x z / (z - 1)",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "-(C1/C2) x z^-1 / (1 - z^-1)",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "44",
+    "text": "The discrete-time transfer function of a switched-capacitor integrator has a pole located at:",
+    "options": [
+      {
+        "text": "z = 0",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "z = -1",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "z = j (the imaginary unit)",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "z = 1 (i.e., at dc)",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "45",
+    "text": "A fully parasitic-insensitive switched-capacitor branch requires how many switches (total) per capacitor?",
+    "options": [
+      {
+        "text": "Four",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Two",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Three",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "One",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "46",
+    "text": "The development of the parasitic-insensitive integrator was considered a critical breakthrough because it:",
+    "options": [
+      {
+        "text": "Completely eliminated the need for any clock phases",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Allowed accurate integrated filters whose response is insensitive to parasitic (stray) capacitances",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Doubled the maximum achievable clock frequency automatically",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Reduced the total number of op-amps needed per filter",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "47",
+    "text": "The transfer function of the delay-free (delayless), parasitic-insensitive SC integrator is given by:",
+    "options": [
+      {
+        "text": "Simply (C1/C2) with no z-dependence",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "-(C1/C2) x z / (z - 1)",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "(C1/C2) x z^-1 / (1 - z^-1)",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "1 / (C1 x C2)",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "48",
+    "text": "In a parasitic-sensitive inverting integrator, which parasitic capacitance can typically be ignored because it remains connected to ground?",
+    "options": [
+      {
+        "text": "The top-plate parasitic capacitance at the virtual-ground node",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "None of the parasitic capacitances can ever be ignored",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "The parasitic capacitance across the integrating capacitor",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The bottom-plate parasitic capacitance at the input node",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "49",
+    "text": "For input frequencies that are a moderate fraction of the sampling frequency, the frequency response of a real SC integrator:",
+    "options": [
+      {
+        "text": "Deviates noticeably from the ideal continuous-time integrator response",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Becomes completely undefined",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Exactly matches that of an ideal continuous-time integrator at all frequencies",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Becomes purely resistive in nature",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "50",
+    "text": "For omega x T much less than 1, the gain constant KI of an SC integrator approximates to:",
+    "options": [
+      {
+        "text": "KI is approximately equal to -C1 / (C2 x T)",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "KI is approximately equal to C1 x C2 x T",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "KI is approximately equal to -C2 / (C1 x T)",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "KI is approximately equal to C1 + C2",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "51",
+    "text": "In the delaying (noninverting), parasitic-insensitive integrator, the z^-1 factor appearing in the numerator of the transfer function indicates:",
+    "options": [
+      {
+        "text": "That the circuit is inherently unstable",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "A delay of exactly two clock periods",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "That there is no delay whatsoever",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "A full one-clock-period delay from input to output",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "52",
+    "text": "In the delay-free, parasitic-insensitive integrator, the absence of a z^-1/2 factor in the numerator indicates that the circuit is:",
+    "options": [
+      {
+        "text": "Delayed by half a clock period",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Restricted to noninverting operation only",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Unconditionally unstable",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Delay-free (no half or full period delay)",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "53",
+    "text": "The gain coefficient of an SC integrator (such as C1/C2) is accurately set on an integrated circuit primarily because it depends on:",
+    "options": [
+      {
+        "text": "The ratio of two capacitances rather than their absolute values",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "The exact value of the switch on-resistance",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "The parasitic capacitance to the substrate",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The absolute values of the individual capacitors",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "54",
+    "text": "In the three-input SC integrator analyzed using superposition, the gain factors used to represent a nonswitched input, a delaying switched-capacitor input, and a delay-free switched-capacitor input are respectively:",
+    "options": [
+      {
+        "text": "C1 / (1 - z^-1), C2, and C3 x z",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "All three inputs use an identical gain factor of C x z^-1",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "C1 x z, C2 / z, and C3",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "C1, C2 x z^-1 / (1 - z^-1), and C3 / (1 - z^-1)",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "55",
+    "text": "The rms thermal noise voltage sampled onto a capacitor C, from a switch of on-resistance Ron, is given by:",
+    "options": [
+      {
+        "text": "The square root of (kT/C)",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "kT/C directly (no square root)",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "kT multiplied by Ron",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The square root of (kT x C)",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "56",
+    "text": "For complete and accurate settling of a switch-capacitor pair, the switch on-time should satisfy:",
+    "options": [
+      {
+        "text": "Ton much greater than Ron x C",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Ton is independent of Ron x C entirely",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Ton much less than Ron x C",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Ton exactly equal to Ron x C",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "57",
+    "text": "Considering both clock phases of a parasitic-insensitive SC branch, the total mean-squared input-referred noise is:",
+    "options": [
+      {
+        "text": "4kT/C",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "kT/C",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "2kT/C",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "kT/(2C)",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "58",
+    "text": "Noise contributions from the \u03c61 and \u03c62 clock phases of a switched-capacitor branch add as mean-squared quantities because:",
+    "options": [
+      {
+        "text": "The noise samples from the two phases are uncorrelated, so their mean-square values add directly",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "The op-amp completely cancels the noise contributed during one of the two phases",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Noise is present only during \u03c61 and is completely absent during \u03c62",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The switches are assumed to be entirely noiseless",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "59",
+    "text": "To reduce kT/C noise for a given bandwidth requirement in an SC circuit, a designer should generally:",
+    "options": [
+      {
+        "text": "Increase the size of the sampling capacitor",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Decrease the size of the sampling capacitor",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Increase the switch on-resistance",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Reduce the supply voltage only",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "60",
+    "text": "Noise analysis of switched-capacitor circuits differs from standard continuous-time noise analysis mainly because:",
+    "options": [
+      {
+        "text": "Thermal noise does not exist in MOS switches",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "SC circuits are assumed to have no internal noise sources whatsoever",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Continuous-time circuits inherently contain more noise sources than SC circuits",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The circuit configuration is constantly changing due to switch opening/closing, so stationarity assumptions do not directly apply",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "61",
+    "text": "Once a switch opens after sampling a noisy signal onto a capacitor, the resulting stored noise voltage is:",
+    "options": [
+      {
+        "text": "Always exactly equal to kT x Ron",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Immediately reduced to exactly zero",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "A \"frozen\" discrete-time random value with an rms value of the square root of kT/C",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Continuously varying even after the switch is fully open",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "62",
+    "text": "A general first-order switched-capacitor filter is obtained from its active-RC counterpart by:",
+    "options": [
+      {
+        "text": "Adding a second op-amp stage in cascade",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Replacing the resistors with delay-free switched capacitors while leaving the nonswitched feed-in capacitor unchanged",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Removing all resistors and leaving the circuit purely capacitive with no feed-in path",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Replacing every capacitor in the circuit with a resistor of equal value",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "63",
+    "text": "In the general first-order SC filter, the pole location zp is given by:",
+    "options": [
+      {
+        "text": "zp = C3 / CA",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "zp = CA / (CA + C3)",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "zp = C1 / C2",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "zp = 1 - CA",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "64",
+    "text": "For positive capacitance values, the pole of the first-order SC filter transfer function is restricted to:",
+    "options": [
+      {
+        "text": "The imaginary axis exclusively",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Exactly at z = -1 always",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Lie strictly outside the unit circle, guaranteeing instability",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The real axis, between zero and one, guaranteeing stability",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "65",
+    "text": "Setting z = 1 in the first-order SC filter transfer function, the dc gain of the circuit is found to be:",
+    "options": [
+      {
+        "text": "C3 / C1",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "-C2 / C3",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "CA / C2",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "C1 / CA",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "66",
+    "text": "To realize a zero at z = -1 (a notch at half the sampling frequency) in a fully differential first-order SC filter, one common technique is to:",
+    "options": [
+      {
+        "text": "Add a second, identical op-amp in the feedback path",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Remove capacitor C3 from the circuit entirely",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Set C1 equal to -0.5 x C2 and interchange the corresponding input wires",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Simply double the applied clock frequency",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "67",
+    "text": "In the \"switch sharing\" technique applied to a first-order SC filter, redundant switches can be eliminated because:",
+    "options": [
+      {
+        "text": "Two capacitor top plates are always switched to ground/virtual ground simultaneously, so they can share the same pair of switches",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Only a single capacitor is ever actually required",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Every switch in the circuit is inherently redundant by design",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Switch sharing actually requires adding more switches, not fewer",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "68",
+    "text": "The primary benefit of switch sharing in switched-capacitor filters is a reduction in:",
+    "options": [
+      {
+        "text": "The required op-amp open-loop gain",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Circuit area and power consumption",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "The minimum clock frequency needed for operation",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The number of capacitors needed for the filter's frequency response",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "69",
+    "text": "Using the approximate design equations (valid for omega x T much less than 1), the pole frequency ratio C3/CA is approximately related to omega_p x T by:",
+    "options": [
+      {
+        "text": "C3/CA is a constant, independent of the desired pole frequency",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "C3/CA is approximately proportional to 1 / (omega_p x T) squared",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "C3/CA is approximately equal to (omega_p x T) / (1 - omega_p x T / 2)",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "C3/CA is approximately equal to CA divided by omega_p",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "70",
+    "text": "When the desired pole or zero frequency of an SC filter is a significant fraction of the sampling frequency (e.g., one-half fs), accurate design generally requires:",
+    "options": [
+      {
+        "text": "Using the simple low-frequency resistor approximation only",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Relying solely on a continuous-time RC design procedure",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Completely ignoring the effect of sampling frequency",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Pre-warping the specifications using the bilinear transform",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "71",
+    "text": "In the low-Q switched-capacitor biquad, the input capacitor branch that forms the major signal path for realizing a low-pass response is:",
+    "options": [
+      {
+        "text": "K3C2",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "K6C2",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "K1C1",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "K5C2",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "72",
+    "text": "The high-Q switched-capacitor biquad topology was primarily developed to:",
+    "options": [
+      {
+        "text": "Completely eliminate the need for two integrator stages",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Reduce the large capacitance spread caused by a high damping resistance in the low-Q design",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Remove all switches from the signal path",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Intentionally increase the capacitance spread relative to the low-Q design",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "73",
+    "text": "In the low-Q biquad circuit, the largest-to-smallest capacitance spread is primarily determined by:",
+    "options": [
+      {
+        "text": "The total number of switches employed in the circuit",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "The op-amp's open-loop dc gain alone",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "The pole Q-factor together with the ratio of sampling frequency to pole frequency",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "The nominal supply voltage used",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "74",
+    "text": "The \"lossless discrete integrator\" (LDI) design approach for SC biquads requires that the two-integrator feedback loop contain:",
+    "options": [
+      {
+        "text": "An arbitrarily large, unspecified number of delays",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Exactly a single delay around the loop",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "No delay elements at all around the loop",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Two full-period delays around the loop",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "75",
+    "text": "If every resistor in a continuous-time biquad prototype (including the negative/damping resistor) is replaced with a delay-free feed-in stage, the resulting SC biquad tends to suffer from:",
+    "options": [
+      {
+        "text": "A perfectly damped response regardless of the chosen Q",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "A delay-free loop around the two integrators, which can cause excessive settling-time problems",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Excellent settling behavior due to the extra added delay",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Being physically unrealizable under any circumstances",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "76",
+    "text": "In a switched-capacitor biquad filter, the ratios between capacitors primarily determine:",
+    "options": [
+      {
+        "text": "The total dc power consumption of the circuit",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "The absolute output voltage swing in volts",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "The amount of clock jitter present",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The pole and zero locations, i.e., the filter's frequency characteristics",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "77",
+    "text": "A key advantage of fully differential SC circuits compared to single-ended designs is:",
+    "options": [
+      {
+        "text": "Rejection of common-mode noise and suppression of even-order distortion terms",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "They require exactly half as many capacitors for the same function",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "They can be implemented entirely without any op-amp",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "They completely eliminate the need for a nonoverlapping clock generator",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "78",
+    "text": "If each single-ended output of a fully differential pair is distorted symmetrically about the common-mode voltage, the resulting differential output signal contains:",
+    "options": [
+      {
+        "text": "Only even-order distortion terms",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Only odd-order distortion terms",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Equal amounts of even- and odd-order distortion terms",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "No distortion terms of any order",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "79",
+    "text": "A fully differential SC filter can realize an overall gain of -1 (a sign inversion) simply by:",
+    "options": [
+      {
+        "text": "Inserting an additional inverting op-amp stage",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Applying a negative power-supply rail",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Interchanging the two differential input wires",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Doubling the value of every capacitor in the signal path",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "80",
+    "text": "To maintain the same dynamic range with respect to noise while doubling the achievable signal swing, the capacitors in a fully differential SC implementation can typically be:",
+    "options": [
+      {
+        "text": "Increased fourfold relative to the single-ended version",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Halved in size relative to the single-ended version",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Left exactly the same size as in the single-ended version",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Doubled in size relative to the single-ended version",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "81",
+    "text": "A notable disadvantage of fully differential SC circuits compared to single-ended circuits is that they:",
+    "options": [
+      {
+        "text": "Are fundamentally unable to realize a negative gain",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Require additional common-mode feedback circuitry and extra wiring/switches",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Cannot reject any common-mode noise whatsoever",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Always require exactly twice the silicon area with absolutely no exceptions",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "82",
+    "text": "If a single-ended signal is restricted to a maximum peak-to-peak swing of 2 V, the corresponding fully differential signal can achieve a peak-to-peak swing of approximately:",
+    "options": [
+      {
+        "text": "4 V",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "1 V",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "2 V",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "8 V",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "83",
+    "text": "Channel charge injection in a MOS switch is primarily caused by:",
+    "options": [
+      {
+        "text": "Parasitic capacitance from the switch to the substrate only",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Thermal (Johnson) noise generated within the switch's channel resistance",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "The finite input-offset voltage of the op-amp",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The channel charge of the MOS switch being released into the surrounding circuit nodes as the switch turns off",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "84",
+    "text": "To minimize distortion caused by charge injection, switches connected to ground or virtual-ground nodes should be:",
+    "options": [
+      {
+        "text": "Turned off slightly earlier (advanced in time) relative to the other switches",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Replaced with bipolar junction transistor switches",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Turned off slightly later than the other, signal-dependent switches",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Made physically larger to increase their channel charge",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "85",
+    "text": "Charge injected by switches connected to a fixed dc node (such as ground) is generally considered to be:",
+    "options": [
+      {
+        "text": "Strongly signal-dependent and highly nonlinear",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Signal-independent, appearing essentially as a constant dc offset",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Completely eliminated automatically by circuit symmetry",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Purely random and unpredictable from cycle to cycle",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "86",
+    "text": "Charge injected by switches connected to a signal-dependent node (such as the input voltage node) tends to cause:",
+    "options": [
+      {
+        "text": "Gain error and distortion, due to the signal-dependent variation of the threshold voltage",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "No measurable effect on circuit performance",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Only a fixed, constant dc offset with no distortion",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "A reduction in the circuit's overall thermal noise",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "87",
+    "text": "The channel charge of an NMOS transistor operating in the triode region is approximately proportional to:",
+    "options": [
+      {
+        "text": "The reciprocal of (W x L)",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "W x L x Cox x (VGS - Vt)",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Cox squared, independent of transistor dimensions",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "The switch's off-state resistance",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "88",
+    "text": "Charge-injection effects become especially problematic in SC circuits at:",
+    "options": [
+      {
+        "text": "Very low switching frequencies only",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Higher switching frequencies, which demand larger switches and hence inject more charge",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Exactly zero frequency (pure dc operation)",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "All frequencies equally, with no dependence on switching speed",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "89",
+    "text": "As fabrication technology scales to smaller minimum channel lengths, for a fixed allowed charge-injection voltage error, the maximum usable clock frequency generally:",
+    "options": [
+      {
+        "text": "Remains exactly constant regardless of technology node",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Increases, since the required on-resistance can be met with smaller transistors",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "Drops to zero",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Decreases significantly",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "90",
+    "text": "The approximate upper-bound formula for clocking frequency due to channel-charge injection shows that fclk is:",
+    "options": [
+      {
+        "text": "Directly proportional to L squared (channel length squared)",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Proportional only to the value of the sampling capacitor",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Completely independent of the channel length L",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Inversely proportional to L squared (channel length squared)",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "91",
+    "text": "Charge injection due to gate-source/gate-drain overlap capacitance (often called clock feedthrough) is:",
+    "options": [
+      {
+        "text": "Entirely absent in all MOS switches by definition",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "A phenomenon that occurs only in bipolar switches",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Exactly the same mechanism as channel charge injection and is always lumped together with it",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "A separate injection mechanism, frequently ignored in a simplified \"channel-charge-only\" analysis",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "92",
+    "text": "In a typical dc-offset estimate arising from channel-charge injection (as analyzed for the switches near a virtual-ground node), approximately what fraction of a switch's total channel charge is assumed to be delivered to the virtual-ground node?",
+    "options": [
+      {
+        "text": "One quarter of the channel charge",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Half of the channel charge",
+        "is_correct": true,
+        "id": "b"
+      },
+      {
+        "text": "None of the channel charge",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "All of the channel charge",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "b",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "93",
+    "text": "Correlated double sampling (CDS) is a technique primarily used in SC circuits to reduce the effects of:",
+    "options": [
+      {
+        "text": "Op-amp input-offset voltage, 1/f noise, and errors due to finite op-amp gain",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Clock frequency drift over temperature",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Random capacitor mismatch exclusively",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Switch on-resistance exclusively",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "94",
+    "text": "In a basic resettable SC gain circuit, the integrating feedback capacitor is discharged (reset):",
+    "options": [
+      {
+        "text": "Every clock cycle, typically during one of the two clock phases",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Only after every ten clock cycles",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Only once, at circuit start-up",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Never; it is designed to never fully discharge",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "95",
+    "text": "A significant drawback of the simple resettable SC gain circuit is that it:",
+    "options": [
+      {
+        "text": "Cannot be used to implement inverting gain stages",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Cannot provide any voltage gain",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Requires a very high slew-rate op-amp, since the output must swing close to 0 V during every reset phase",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Is completely insensitive to the op-amp's offset voltage",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "96",
+    "text": "The capacitive-reset SC gain circuit improves upon the simple resettable gain circuit primarily by:",
+    "options": [
+      {
+        "text": "Coupling the op-amp's output back through a capacitor during the reset phase, avoiding large output swings while still cancelling offset voltage",
+        "is_correct": true,
+        "id": "a"
+      },
+      {
+        "text": "Eliminating the requirement for any clock phases whatsoever",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Automatically doubling the achievable closed-loop gain",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Removing every capacitor from the signal path",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "a",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "97",
+    "text": "For low-frequency inputs, the errors in the capacitive-reset gain circuit due to a finite op-amp gain A are approximately proportional to:",
+    "options": [
+      {
+        "text": "A directly",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "1 / A",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "A squared",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "1 / A squared",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "98",
+    "text": "In a switched-capacitor amplitude modulator that uses a square-wave carrier instead of an ideal sinusoidal carrier, the output spectrum:",
+    "options": [
+      {
+        "text": "Is identical to the sinusoidal-carrier case, with power only at plus/minus the carrier frequency",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Contains no output power at all",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Contains additional, unwanted spectral power at odd harmonics of the carrier frequency",
+        "is_correct": true,
+        "id": "c"
+      },
+      {
+        "text": "Contains only even-order harmonics of the carrier frequency",
+        "is_correct": false,
+        "id": "d"
+      }
+    ],
+    "correct_option": "c",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "99",
+    "text": "In the op-amp-based SC peak-detector circuit (using feedback), when the input voltage exceeds the currently held output voltage, the circuit:",
+    "options": [
+      {
+        "text": "Immediately resets the stored output to zero volts",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Has no effect whatsoever on the stored output voltage",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Disables the feedback path entirely, holding the previous output value",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Turns on a feedback switch/transistor that lets the output track the (higher) input, updating the stored peak",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  },
+  {
+    "id": "100",
+    "text": "The switched-capacitor voltage-controlled oscillator (VCO) achieves frequency control primarily by:",
+    "options": [
+      {
+        "text": "Changing the open-loop gain of the internal comparator",
+        "is_correct": false,
+        "id": "a"
+      },
+      {
+        "text": "Using a mechanically variable resistor in the feedback path\n\n================================================================",
+        "is_correct": false,
+        "id": "b"
+      },
+      {
+        "text": "Directly varying the analog power-supply voltage",
+        "is_correct": false,
+        "id": "c"
+      },
+      {
+        "text": "Adding an extra input capacitor whose injected charge packets add to or subtract from the main integrating charge, depending on the control voltage",
+        "is_correct": true,
+        "id": "d"
+      }
+    ],
+    "correct_option": "d",
+    "explanation": "No explanation available."
+  }
+]

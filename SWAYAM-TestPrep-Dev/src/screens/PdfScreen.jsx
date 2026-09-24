@@ -23,7 +23,7 @@ export default function PdfScreen() {
                 <div key={pdf.id} className="bg-surface-container-lowest p-space-16 rounded-2xl shadow-sm border border-outline-variant/30 flex items-center justify-between gap-space-12 active:scale-98 transition-transform">
                   <div className="flex items-center gap-space-12 min-w-0">
                     <div className="w-11 h-11 rounded-xl bg-tertiary/10 text-tertiary flex items-center justify-center shrink-0">
-                      <span className="material-symbols-outlined text-[24px]">picture_as_pdf</span>
+                      <span className="material-symbols-outlined text-[24px]">{pdf.isDoc ? 'description' : 'picture_as_pdf'}</span>
                     </div>
                     <div className="flex flex-col min-w-0">
                       <span className="font-label-lg text-label-lg text-on-surface truncate font-semibold">{pdf.name}</span>

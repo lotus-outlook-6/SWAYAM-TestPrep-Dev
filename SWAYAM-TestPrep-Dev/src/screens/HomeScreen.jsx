@@ -8,7 +8,7 @@ export default function HomeScreen() {
   const data = subject.data;
 
   const [activeMode, setActiveMode] = useState(null);
-  const [completedModes, setCompletedModes] = useState({ assignment: false, nptel: false, practice: false, mock: false });
+  const [completedModes, setCompletedModes] = useState({});
   const [isShuffled, setIsShuffled] = useState(() => {
     return localStorage.getItem(`isShuffled_${subject.id}`) === 'true';
   });
@@ -39,13 +39,14 @@ export default function HomeScreen() {
       }
     };
 
-    setCompletedModes({
-      assignment: checkCompletion('assignment', data.assignment),
-      nptel: checkCompletion('nptel', data.nptel),
-      practice: checkCompletion('practice', data.practice),
-      mock: checkCompletion('mock', data.mock)
-    });
-  }, [subject.id, data]);
+    const completions = {};
+    if (subject.modes) {
+      subject.modes.forEach(modeObj => {
+        completions[modeObj.id] = checkCompletion(modeObj.id, data[modeObj.id]);
+      });
+    }
+    setCompletedModes(completions);
+  }, [subject.id, data, subject.modes]);
 
   const getCardStyle = (mode) => {
     const isActive = activeMode === mode;
@@ -101,77 +102,25 @@ export default function HomeScreen() {
         </div>
         
         <div className="flex flex-col gap-space-12" role="radiogroup">
-          {/* Assignment */}
-          <div 
-            onClick={() => setActiveMode('assignment')}
-            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.97] ${getCardStyle('assignment')}`}
-            role="radio" 
-            aria-checked={activeMode === 'assignment'}
-          >
-            <div className="flex items-center gap-space-16 min-w-0">
-              <div className={`w-12 h-12 rounded-xl flex items-center justify-center transition-colors flex-shrink-0 ${getIconStyle('assignment')}`}>
-                <span className="material-symbols-outlined text-[24px]">assignment</span>
+          {subject.modes && subject.modes.map(modeObj => (
+            <div 
+              key={modeObj.id}
+              onClick={() => setActiveMode(modeObj.id)}
+              className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.97] ${getCardStyle(modeObj.id)}`}
+              role="radio" 
+              aria-checked={activeMode === modeObj.id}
+            >
+              <div className="flex items-center gap-space-16 min-w-0">
+                <div className={`w-12 h-12 rounded-xl flex items-center justify-center transition-colors flex-shrink-0 ${getIconStyle(modeObj.id)}`}>
+                  <span className="material-symbols-outlined text-[24px]">{modeObj.icon}</span>
+                </div>
+                <h3 className="font-headline-sm text-headline-sm text-on-surface truncate">{modeObj.label}</h3>
               </div>
-              <h3 className="font-headline-sm text-headline-sm text-on-surface truncate">Assignment</h3>
-            </div>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${getTickStyle('assignment')}`}>
-              <span className={`material-symbols-outlined text-[16px] font-bold`}>check</span>
-            </div>
-          </div>
-          
-          {/* NPTEL Assignments (old) */}
-          <div 
-            onClick={() => setActiveMode('nptel')}
-            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.97] ${getCardStyle('nptel')}`}
-            role="radio" 
-            aria-checked={activeMode === 'nptel'}
-          >
-            <div className="flex items-center gap-space-16 min-w-0">
-              <div className={`w-12 h-12 rounded-xl flex items-center justify-center transition-colors flex-shrink-0 ${getIconStyle('nptel')}`}>
-                <span className="material-symbols-outlined text-[24px]">history_edu</span>
+              <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${getTickStyle(modeObj.id)}`}>
+                <span className={`material-symbols-outlined text-[16px] font-bold`}>check</span>
               </div>
-              <h3 className="font-headline-sm text-headline-sm text-on-surface truncate">NPTEL Assignments (old)</h3>
             </div>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${getTickStyle('nptel')}`}>
-              <span className={`material-symbols-outlined text-[16px] font-bold`}>check</span>
-            </div>
-          </div>
-          
-          {/* Practice Questions */}
-          <div 
-            onClick={() => setActiveMode('practice')}
-            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.97] ${getCardStyle('practice')}`}
-            role="radio" 
-            aria-checked={activeMode === 'practice'}
-          >
-            <div className="flex items-center gap-space-16 min-w-0">
-              <div className={`w-12 h-12 rounded-xl flex items-center justify-center transition-colors flex-shrink-0 ${getIconStyle('practice')}`}>
-                <span className="material-symbols-outlined text-[24px]">checklist</span>
-              </div>
-              <h3 className="font-headline-sm text-headline-sm text-on-surface truncate">Practice Questions</h3>
-            </div>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${getTickStyle('practice')}`}>
-              <span className={`material-symbols-outlined text-[16px] font-bold`}>check</span>
-            </div>
-          </div>
-          
-          {/* Mock Exam */}
-          <div 
-            onClick={() => setActiveMode('mock')}
-            className={`group relative flex items-center justify-between p-space-16 rounded-xl shadow-sm hover:shadow-md transition-all duration-200 cursor-pointer select-none active:scale-[0.97] ${getCardStyle('mock')}`}
-            role="radio" 
-            aria-checked={activeMode === 'mock'}
-          >
-            <div className="flex items-center gap-space-16 min-w-0">
-              <div className={`w-12 h-12 rounded-xl flex items-center justify-center transition-colors flex-shrink-0 ${getIconStyle('mock')}`}>
-                <span className="material-symbols-outlined text-[24px]">timer</span>
-              </div>
-              <h3 className="font-headline-sm text-headline-sm text-on-surface truncate">Mock Exam</h3>
-            </div>
-            <div className={`w-6 h-6 rounded-full flex items-center justify-center flex-shrink-0 transition-all duration-300 ease-[cubic-bezier(0.2,0,0,1)] ${getTickStyle('mock')}`}>
-              <span className={`material-symbols-outlined text-[16px] font-bold`}>check</span>
-            </div>
-          </div>
+          ))}
         </div>
 
         <div className="pt-space-24 mt-auto">

@@ -19,12 +19,12 @@ export default function MainLayout() {
   const toggleSidebar = () => setIsSidebarOpen(!isSidebarOpen);
 
   const [resetSubject, setResetSubject] = useState('rms');
-  const [resetSelections, setResetSelections] = useState({ rms: [], sh: [] });
+  const [resetSelections, setResetSelections] = useState(() => Object.keys(subjects).reduce((acc, key) => ({ ...acc, [key]: [] }), {}));
 
   useEffect(() => {
     if (showResetPopup) {
       setResetSubject(subjectId || 'rms');
-      setResetSelections({ rms: [], sh: [] });
+      setResetSelections(Object.keys(subjects).reduce((acc, key) => ({ ...acc, [key]: [] }), {}));
     }
   }, [showResetPopup, subjectId]);
 
@@ -40,8 +40,8 @@ export default function MainLayout() {
   };
 
   const handleReset = () => {
-    ['rms', 'sh'].forEach(subj => {
-      const modes = resetSelections[subj];
+    Object.keys(subjects).forEach(subj => {
+      const modes = resetSelections[subj] || [];
       modes.forEach(mode => {
         localStorage.removeItem(`answers_${mode}_${subj}`);
         localStorage.removeItem(`timeLeft_${mode}_${subj}`);
@@ -144,21 +144,31 @@ export default function MainLayout() {
           </div>
           
           <div className="flex-1 overflow-y-auto px-space-12 py-space-16 flex flex-col gap-space-4">
-            <span className="px-space-8 py-space-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Available Subjects</span>
-            
-            {Object.values(subjects).map((subject) => (
-              <button 
-                key={subject.id}
-                onClick={() => { toggleSidebar(); navigate(`/${subject.id}`); }}
-                className={`flex items-center justify-between px-space-12 py-space-12 rounded-xl transition-transform active:scale-[0.98] ${subjectId === subject.id ? 'bg-primary-fixed text-on-primary-fixed shadow-sm' : 'hover:bg-surface-container text-on-surface'}`}
-              >
-                <div className="flex items-center gap-space-12">
-                  <div className={`w-10 h-10 rounded-lg flex items-center justify-center ${subjectId === subject.id ? 'bg-primary text-on-primary shadow-sm' : 'bg-surface-container-high text-on-surface-variant'}`}>
-                    <span className="material-symbols-outlined text-[22px]">{subject.icon}</span>
-                  </div>
-                  <span className="font-headline-sm text-[16px] leading-tight text-left">{subject.name}</span>
-                </div>
-              </button>
+            {Object.entries(
+              Object.values(subjects).reduce((acc, subject) => {
+                const cat = subject.category || 'NPTEL Subjects';
+                if (!acc[cat]) acc[cat] = [];
+                acc[cat].push(subject);
+                return acc;
+              }, {})
+            ).map(([category, catSubjects]) => (
+              <React.Fragment key={category}>
+                <span className="px-space-8 py-space-4 font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider mt-2">{category}</span>
+                {catSubjects.map((subject) => (
+                  <button 
+                    key={subject.id}
+                    onClick={() => { toggleSidebar(); navigate(`/${subject.id}`); }}
+                    className={`flex items-center justify-between px-space-12 py-space-12 rounded-xl transition-transform active:scale-[0.98] ${subjectId === subject.id ? 'bg-primary-fixed text-on-primary-fixed shadow-sm' : 'hover:bg-surface-container text-on-surface'}`}
+                  >
+                    <div className="flex items-center gap-space-12">
+                      <div className={`w-10 h-10 rounded-lg flex items-center justify-center ${subjectId === subject.id ? 'bg-primary text-on-primary shadow-sm' : 'bg-surface-container-high text-on-surface-variant'}`}>
+                        <span className="material-symbols-outlined text-[22px]">{subject.icon}</span>
+                      </div>
+                      <span className="font-headline-sm text-[16px] leading-tight text-left">{subject.name}</span>
+                    </div>
+                  </button>
+                ))}
+              </React.Fragment>
             ))}
 
             <div className="my-space-8 border-t border-outline-variant/30"></div>
@@ -226,33 +236,28 @@ export default function MainLayout() {
             <div className="relative flex w-full p-1 bg-surface-container-low rounded-xl border border-outline-variant/50">
               {/* Sliding background */}
               <div 
-                className="absolute top-1 bottom-1 w-[calc(50%-4px)] bg-primary rounded-lg shadow-sm transition-transform duration-300 ease-in-out"
-                style={{ transform: resetSubject === 'rms' ? 'translateX(0)' : 'translateX(100%)' }}
+                className="absolute top-1 bottom-1 bg-primary rounded-lg shadow-sm transition-transform duration-300 ease-in-out"
+                style={{ 
+                  width: `calc(${100 / Object.keys(subjects).length}% - 4px)`,
+                  transform: `translateX(${Object.keys(subjects).indexOf(resetSubject) * 100}%)` 
+                }}
               ></div>
-              <button 
-                className={`relative z-10 flex-1 py-2 font-label-lg transition-colors duration-300 ${resetSubject === 'rms' ? 'text-on-primary' : 'text-on-surface-variant hover:text-on-surface/80'}`}
-                onClick={() => setResetSubject('rms')}
-              >
-                RMS
-              </button>
-              <button 
-                className={`relative z-10 flex-1 py-2 font-label-lg transition-colors duration-300 ${resetSubject === 'sh' ? 'text-on-primary' : 'text-on-surface-variant hover:text-on-surface/80'}`}
-                onClick={() => setResetSubject('sh')}
-              >
-                SH
-              </button>
+              {Object.keys(subjects).map((subjKey) => (
+                <button 
+                  key={subjKey}
+                  className={`relative z-10 flex-1 py-2 font-label-lg transition-colors duration-300 ${resetSubject === subjKey ? 'text-on-primary' : 'text-on-surface-variant hover:text-on-surface/80'}`}
+                  onClick={() => setResetSubject(subjKey)}
+                >
+                  {subjKey.toUpperCase()}
+                </button>
+              ))}
             </div>
 
             {/* Modes List */}
             <div className="flex flex-col w-full gap-space-12 px-space-8 mt-space-8">
-              {[
-                { id: 'assignment', label: 'Assignment' },
-                { id: 'nptel', label: 'NPTEL Assignments (old)' },
-                { id: 'practice', label: 'Practice' },
-                { id: 'mock', label: 'Mock Test' }
-              ].map(mode => {
+              {subjects[resetSubject]?.modes?.map(mode => {
                 const dataExists = hasData(mode.id, resetSubject);
-                const isSelected = resetSelections[resetSubject].includes(mode.id);
+                const isSelected = resetSelections[resetSubject]?.includes(mode.id);
                 return (
                   <button
                     key={mode.id}
@@ -299,9 +304,9 @@ export default function MainLayout() {
               </button>
               <button 
                 onClick={handleReset} 
-                disabled={resetSelections.rms.length === 0 && resetSelections.sh.length === 0}
+                disabled={Object.values(resetSelections).every(arr => arr.length === 0)}
                 className={`flex-1 h-12 rounded-full font-label-lg font-bold text-white transition-all shadow-md ${
-                  (resetSelections.rms.length > 0 || resetSelections.sh.length > 0)
+                  !Object.values(resetSelections).every(arr => arr.length === 0)
                     ? 'bg-[#FF3B30] hover:bg-[#FF3B30]/90 hover:shadow-lg' 
                     : 'bg-[#FF3B30]/50 cursor-not-allowed shadow-none'
                 }`}
