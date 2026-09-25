@@ -224,15 +224,47 @@ export default function QuizScreen() {
       if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
       
       if (e.key === 'ArrowLeft') {
+        e.preventDefault();
         handleBack();
       } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
         handleNext();
+      } else if (e.key === 'Enter') {
+        e.preventDefault();
+        if (!hasEvaluated && selectedOptionId) {
+          handleEvaluate();
+        } else if (hasEvaluated) {
+          handleNext();
+        }
+      } else if ((e.key === 'ArrowUp' || e.key === 'ArrowDown') && !hasEvaluated) {
+        e.preventDefault();
+        const options = currentQuestion.options;
+        if (!options || options.length === 0) return;
+        
+        const currentIndex = options.findIndex(o => o.id === selectedOptionId);
+        
+        let nextIndex;
+        if (e.key === 'ArrowDown') {
+          if (currentIndex === -1 || currentIndex === options.length - 1) {
+            nextIndex = 0;
+          } else {
+            nextIndex = currentIndex + 1;
+          }
+        } else if (e.key === 'ArrowUp') {
+          if (currentIndex === -1 || currentIndex === 0) {
+            nextIndex = options.length - 1;
+          } else {
+            nextIndex = currentIndex - 1;
+          }
+        }
+        
+        handleOptionSelect(options[nextIndex].id);
       }
     };
     
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  });
+  }, [isFinished, currentQuestion, currentIndex, selectedOptionId, hasEvaluated, handleBack, handleNext, handleEvaluate, handleOptionSelect]);
 
 
   if (!currentQuestion) {

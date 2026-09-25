@@ -101,12 +101,11 @@ function App() {
       document.documentElement.setAttribute('data-theme', getThemeForTime());
       
       if (easterEggType === 'assessment') {
-        const mod = rotationRef.current % 360;
-        let targetRot = rotationRef.current;
-        if (mod > 0 && mod < 360) {
-            if (mod < 180) targetRot -= mod;
-            else targetRot += (360 - mod);
-        }
+        const date = new Date();
+        const hours = date.getHours();
+        const minutes = date.getMinutes();
+        const seconds = date.getSeconds();
+        const targetRot = (hours * 30) + (minutes * 0.5) + (seconds * (0.5 / 60));
         rotationRef.current = targetRot;
         window.dispatchEvent(new CustomEvent('clockRotation', { detail: { angle: targetRot, spinning: false }}));
       }
@@ -153,6 +152,14 @@ function App() {
       // Don't override if easter egg is active
       if (document.documentElement.hasAttribute('data-easter-egg')) return;
       document.documentElement.setAttribute('data-theme', getThemeForTime());
+      
+      const date = new Date();
+      const hours = date.getHours();
+      const minutes = date.getMinutes();
+      const seconds = date.getSeconds();
+      const angle = (hours * 30) + (minutes * 0.5) + (seconds * (0.5 / 60));
+      rotationRef.current = angle;
+      window.dispatchEvent(new CustomEvent('clockRotation', { detail: { angle, spinning: false }}));
     };
     applyTheme();
     const themeInterval = setInterval(applyTheme, 60000); // Check every minute
